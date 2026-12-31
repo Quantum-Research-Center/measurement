@@ -5,15 +5,45 @@
  "why": "A measurement of one copy must blur observables that do not commute. Copies relax the conflict, and how fast they do so says what kind of conflict it was.",
  "first": "Reduce the two-copy problem to a single spin 1, where the constraint on a parent measurement is geometric.",
  "done": "Sharp general bounds on the gain with proofs, exact values for the symmetric sets, and a check in exact arithmetic of any example that decides a published question.",
- "stage": "question",
+ "stage": "review",
  "opened": "2026-12-31",
  "updated": "2026-12-31",
- "results": [],
- "open": [],
+ "results": [
+  {
+   "claim": "Two copies raise the sharpness by a factor of at most 3/2, and at most √2 for coplanar directions. Both constants are best possible.",
+   "status": "proved",
+   "evidence": "Theorems 3 and 4; checks/spin_one_bounds.py"
+  },
+  {
+   "claim": "All spin directions can be measured together on two copies up to sharpness 3/4, and all directions of a plane up to 2√2/π.",
+   "status": "proved",
+   "evidence": "Theorem 6; checks/symmetric_sets.py"
+  },
+  {
+   "claim": "The order of incompatibility on one copy persists on several identical copies (stated as a belief in arXiv:2602.22792).",
+   "status": "refuted",
+   "evidence": "Theorem 7, exact arithmetic in checks/exact_counterexample.py"
+  },
+  {
+   "claim": "Three orthogonal directions reach √3/2 on two copies, and three at 60° reach 2√2/3.",
+   "status": "known",
+   "evidence": "arXiv:1605.07551, arXiv:2602.22792; recovered in Corollary 5"
+  }
+ ],
+ "open": [
+  "A geometric formula for two copies and any set of directions.",
+  "The best sharpness for all directions on three or more copies. For three it lies between 3/4 and 9/10."
+ ],
  "log": [
   {
    "date": "2026-12-31",
    "text": "The question was chosen and the branch opened."
+  },
+  {
+   "date": "2026-12-31",
+   "text": "The gain is bounded and both bounds are attained. Two sets of three directions change order when a second copy is added, checked in exact arithmetic. The paper is written and waits for a reviewer."
   }
- ]
+ ],
+ "paper": "paper.pdf",
+ "summary": "A second copy raises the common sharpness by a factor of at most 3/2, and at most √2 when the directions lie in a plane. Both factors are reached. Because they differ, a second copy can reverse which of two sets is the more incompatible."
 }

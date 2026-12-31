@@ -1,0 +1,161 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern,microtype}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\1}{\mathbf 1}
+\DeclareMathOperator{\tr}{tr}\DeclareMathOperator{\sgn}{sgn}
+\newcommand{\ket}[1]{|#1\rangle}\newcommand{\proj}[1]{|#1\rangle\langle#1|}
+\title{What a second copy buys:\\ joint measurement of qubit observables on two identical copies}
+\author{Quantum Research Center}
+\date{31 December 2026\\[1ex]\normalsize Draft. Not yet reviewed by anyone other than its author.}
+\begin{document}\maketitle
+\begin{abstract}
+Spin observables of a qubit along different directions can be measured together only if they are made unsharp. Let $\eta_N(V)$ be the largest common sharpness at which the observables along a set $V$ of directions can be measured jointly on $N$ identical copies. We prove that a second copy raises the sharpness by a factor of at most $3/2$, that is $\eta_2(V)\le\tfrac32\eta_1(V)$, and by at most $\sqrt2$ if the directions lie in a plane. Both constants are best possible. The factor $3/2$ is reached exactly when some optimal single-copy measurement is isotropic to second order. It follows that all spin directions together can be measured on two copies up to sharpness $3/4$, compared with $1/2$ on one copy, and all directions of a plane up to $2\sqrt2/\pi$, compared with $2/\pi$. Because the two factors differ, a second copy can reverse the order of incompatibility of two sets of three observables. We give an example certified in rational arithmetic. It disproves the recently stated belief that the single-copy order persists for any number of identical copies.
+\end{abstract}
+
+\section{The question}
+A sharp measurement of one spin component of a qubit excludes a sharp measurement of another. Unsharp versions can be measured together, and the sharpness that must be given up is a standard measure of incompatibility \cite{Busch1986}. If two or more copies of the unknown state are available, less has to be given up, and with as many copies as observables nothing at all. Carmeli et al.\ introduced this multi-copy setting and studied three orthogonal qubit observables on two copies \cite{Carmeli2016}. Later work compared pairs of identical copies with pairs of opposite spins \cite{Patra2025,Agarwal2026} and derived a lower bound for any set of measurements from cloning \cite{Tendick2025}.
+
+We ask how large the gain from a second copy can be for a given set of observables. The known values are $1/\sqrt3\to\sqrt3/2$ for three orthogonal directions \cite{Carmeli2016,Agarwal2026} and $2/3\to2\sqrt2/3$ for three directions at $60^\circ$ in a plane \cite{Agarwal2026}. The first is a factor of $3/2$ and the second a factor of $\sqrt2$. We show that these are the two extreme cases of a general statement.
+
+\section{Setting and reductions}
+Let $V$ be a finite set of unit vectors in $\R^3$, no two of them parallel. The observable along $v$ with sharpness $\eta$ has the effects $\frac12(\1\pm\eta\,v\cdot\sigma)$. It is \emph{jointly measurable on $N$ copies} with the others if there are positive operators $G_\lambda$ on $(\C^2)^{\otimes N}$, $\lambda\in\{\pm1\}^V$, with $\sum_\lambda G_\lambda=\1$ and
+\begin{equation}\label{eq:marg}
+\sum_\lambda\lambda_v\tr(G_\lambda\rho^{\otimes N})=\eta\,\tr(\rho\,v\cdot\sigma)\qquad\text{for all states }\rho\text{ and all }v\in V .
+\end{equation}
+Let $\eta_N(V)\in[0,1]$ be the largest such $\eta$.
+
+\begin{lemma}[One copy]\label{lem:one}
+$\displaystyle \eta_1(V)=\min\Bigl\{\max_{\lambda}\Bigl|\sum_v\lambda_vy_v\Bigr| \;:\; y_v\in\R^3,\ \sum_v v\cdot y_v=1\Bigr\}.$
+If $V$ lies in a plane, the $y_v$ may be taken in that plane.
+\end{lemma}
+\begin{proof}
+Write $G_\lambda=g_\lambda\1+m_\lambda\cdot\sigma$. Positivity is $|m_\lambda|\le g_\lambda$, normalisation is $\sum g_\lambda=1$, $\sum m_\lambda=0$, and \eqref{eq:marg} is $\sum_\lambda\lambda_vm_\lambda=\eta v$. The condition $\sum m_\lambda=0$ costs nothing: replacing $(g_\lambda,m_\lambda)$ by the average of $(g_\lambda,m_\lambda)$ and $(g_{-\lambda},-m_{-\lambda})$ keeps the other conditions and enforces it. So $\eta_1(V)$ is the largest $\eta$ with $\eta(v)_{v\in V}\in K$, where $K$ is the convex hull of the points $(\lambda_vm)_{v}$ with $|m|\le1$. $K$ is compact, symmetric and has interior points in $(\R^3)^V$, since the vectors $\lambda$ span $\R^V$. Its support function at $(y_v)$ is $\max_\lambda|\sum_v\lambda_vy_v|$, and the separating hyperplane theorem gives the formula. Projecting the $y_v$ to a plane containing $V$ keeps $\sum v\cdot y_v$ and does not increase any norm.
+\end{proof}
+
+\begin{lemma}[Several copies]\label{lem:red}
+The condition \eqref{eq:marg} holds if and only if $\sum_\lambda\lambda_vG_\lambda$, averaged over the permutations of the copies, equals $\eta\,\frac2N\,v\cdot J$, where $J$ is the total spin. Hence $\eta$ is attainable on $N$ copies if and only if, for each spin $j=\frac N2,\frac N2-1,\dots$ that occurs, there are positive operators $G_\lambda$ on $\C^{2j+1}$ with $\sum G_\lambda=\1$ and $\sum_\lambda\lambda_vG_\lambda=\eta\frac2N\,v\cdot J^{(j)}$ for all $v\in V$.
+\end{lemma}
+\begin{proof}
+The operators $\rho^{\otimes N}$ span the permutation-invariant operators, so \eqref{eq:marg} fixes the average of $\sum_\lambda\lambda_vG_\lambda$ over permutations. The operator $\frac1N\sum_i v\cdot\sigma^{(i)}=\frac2Nv\cdot J$ is invariant and has the required expectation $\tr(\rho\,v\cdot\sigma)$. Averaging each $G_\lambda$ over permutations is allowed, and invariant operators are of the form $\bigoplus_jG^{(j)}_\lambda\otimes\1$ by Schur--Weyl duality.
+\end{proof}
+
+For $N=2$ the singlet ($j=0$) imposes nothing, so the problem lives on a single spin 1, with $\sum_\lambda\lambda_vG_\lambda=\eta\,v\cdot J$. The singlet does not contribute to $\rho\otimes\rho$ for pure $\rho$, so $\eta_2(V)$ is the same if only pure states are considered.
+
+\section{The gain from a second copy}
+\begin{theorem}\label{thm:main}
+For every finite set $V$ of directions
+\[\eta_1(V)\;\le\;\eta_2(V)\;\le\;\tfrac32\,\eta_1(V).\]
+If $V$ lies in a plane, then $\eta_2(V)\le\sqrt2\,\eta_1(V)$. More generally $\eta_N(V)\le\frac{3N}{N+2}\,\eta_1(V)$.
+\end{theorem}
+\begin{proof}
+The first inequality is clear, since a copy may be ignored. For the bound with $N$ copies use the block $j=N/2$ of Lemma~\ref{lem:red}. Let $y_v$ be optimal in Lemma~\ref{lem:one} and put $z_\lambda=\sum_v\lambda_vy_v$, so that $|z_\lambda|\le\eta_1(V)$. Since $\tr(J_aJ_b)=\delta_{ab}\,j(j+1)(2j+1)/3$ and $\sum v\cdot y_v=1$,
+\[
+\begin{aligned}\eta\,\tfrac{2}{N}\,\tfrac{j(j+1)(2j+1)}3&=\sum_v\tr\Bigl(\sum_\lambda\lambda_vG_\lambda\;y_v\cdot J\Bigr)=\sum_\lambda\tr(G_\lambda\,z_\lambda\cdot J)\\&\le j\,\eta_1(V)\sum_\lambda\tr G_\lambda=j(2j+1)\,\eta_1(V).\end{aligned}
+\]
+With $j=N/2$ this is $\eta\le\frac{3N}{N+2}\eta_1(V)$, and $\frac32$ for $N=2$.
+
+Now let $N=2$ and let $V$ lie in the plane orthogonal to the $z$ axis. Take the $y_v$, and hence the $z_\lambda$, in this plane. Let $P_0$ be the projector onto the state with $J_z=0$. For a unit vector $u$ in the plane
+\begin{equation}\label{eq:tan}
+u\cdot J\le\tfrac1{\sqrt2}(\1+P_0).
+\end{equation}
+Indeed, by rotation about $z$ take $u=x$. On the span of $\ket0$ and $\ket{+}=(\ket{1}+\ket{-1})/\sqrt2$ the operator $J_x$ is the off-diagonal matrix with entries $1$, and $\frac1{\sqrt2}(\1+P_0)-J_x$ has diagonal $\sqrt2,\frac1{\sqrt2}$ and determinant $1-1=0$, so it is positive. On the vector $(\ket1-\ket{-1})/\sqrt2$ it equals $\frac1{\sqrt2}$. As $\sum_\lambda\tr G_\lambda=3$ and $\sum_\lambda\tr G_\lambda P_0=1$,
+\[2\eta=\sum_\lambda\tr(G_\lambda z_\lambda\cdot J)\le\eta_1(V)\,\tfrac{1}{\sqrt2}(3+1)=2\sqrt2\,\eta_1(V).\qedhere\]
+\end{proof}
+
+The factor in \eqref{eq:tan} has a simple origin. A spin 1 is fully polarised along $u$ only in the coherent state of direction $u$. Averaged over a plane, coherent states put too little weight on $J_z=\pm1$ to add up to the identity.
+
+\begin{theorem}[When the bounds are reached]\label{thm:eq}
+Call a joint measurement on one copy, given by weights $g_\lambda$ and Bloch vectors $u_\lambda$ with $G_\lambda=g_\lambda(\1+u_\lambda\cdot\sigma)$, \emph{isotropic} if $|u_\lambda|=1$ whenever $g_\lambda>0$ and $\sum_\lambda g_\lambda u_\lambda u_\lambda^{T}=\frac13\1$.
+\begin{enumerate}
+\item $\eta_2(V)=\frac32\eta_1(V)$ if and only if some optimal joint measurement on one copy is isotropic.
+\item If $V$ lies in a plane and some optimal joint measurement has unit vectors $u_\lambda$ in that plane with $\sum_\lambda g_\lambda u_\lambda u_\lambda^{T}=\frac12\1$ on the plane, then $\eta_2(V)=\sqrt2\,\eta_1(V)$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+As in Lemma~\ref{lem:one}, averaging with $(g_{-\lambda},-u_{-\lambda})$ keeps an optimal measurement optimal and preserves both conditions, so assume $g_{-\lambda}=g_\lambda$, $u_{-\lambda}=-u_\lambda$.
+
+(1) Let $\ket{u}$ be the coherent state of spin 1 along $u$. Then $3\proj{u}=\1+\frac32u\cdot J+Q(u)$, where $Q(u)$ is linear in $uu^{T}-\frac13\1$. Put $G'_\lambda=3g_\lambda\proj{u_\lambda}$. The terms linear in $u$ cancel in $\sum G'_\lambda$ and the $Q$ terms vanish by isotropy, so $\sum G'_\lambda=\1$. In $\sum\lambda_vG'_\lambda$ the even terms cancel and $\frac32\sum_\lambda g_\lambda\lambda_vu_\lambda\cdot J=\frac32\eta_1(V)\,v\cdot J$ remains. Conversely, if $\eta_2=\frac32\eta_1$, equality holds in the first estimate of the previous proof. So for every $\lambda$ with $G_\lambda\ne0$ we have $|z_\lambda|=\eta_1(V)>0$ and $\tr(G_\lambda z_\lambda\cdot J)=|z_\lambda|\tr G_\lambda$. Hence $G_\lambda=3g_\lambda\proj{u_\lambda}$ with $u_\lambda=z_\lambda/|z_\lambda|$ and $\sum g_\lambda=1$. Comparing the quadrupole part of $\sum G_\lambda=\1$ gives $\sum g_\lambda u_\lambda u_\lambda^T=\frac13\1$, and taking the traces of $\sum\lambda_vG_\lambda=\eta_2v\cdot J$ with $J$ gives $\sum_\lambda\lambda_vg_\lambda u_\lambda=\frac23\eta_2v=\eta_1v$. The dipole part of $\sum G_\lambda=\1$ gives $\sum g_\lambda u_\lambda=0$. So $(g_\lambda,u_\lambda)$ is an optimal isotropic measurement on one copy.
+
+(2) For $u=(\cos\varphi,\sin\varphi,0)$ let $\ket{\psi_u}=(e^{-i\varphi}\ket1+\ket0+e^{i\varphi}\ket{-1})/\sqrt3$. Then
+\[3\proj{\psi_u}=\1+\sqrt2\,u\cdot J+\bigl(e^{-2i\varphi}\ket1\langle-1|+\text{h.c.}\bigr).\]
+Put $G'_\lambda=3g_\lambda\proj{\psi_{u_\lambda}}$. By symmetry the linear terms cancel in the sum, and $\sum g_\lambda e^{2i\varphi_\lambda}=0$ is the assumption on second moments, so $\sum G'_\lambda=\1$. In $\sum\lambda_vG'_\lambda$ only $\sqrt2\,\eta_1(V)\,v\cdot J$ remains.
+\end{proof}
+
+\begin{corollary}\label{cor:sets}
+\begin{enumerate}
+\item Three orthogonal directions: $\eta_1=1/\sqrt3$ and $\eta_2=\sqrt3/2$.
+\item $n\ge2$ directions in a plane at equal angles $\pi/n$: $\eta_1=\dfrac1{n\sin(\pi/2n)}$ and $\eta_2=\dfrac{\sqrt2}{n\sin(\pi/2n)}$.
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+In both cases take $y_v=v/n$ (with $n=3$ in the first) for an upper bound on $\eta_1$. For the lower bound take $u_\lambda=z_\lambda/|z_\lambda|$ with equal weights on those $\lambda$ for which $|z_\lambda|$ is largest. In the first case these are the eight corners of a cube and $|z_\lambda|=1/\sqrt3$. In the second they are the vertices of a regular $2n$-gon and $|z_\lambda|=1/(n\sin(\pi/2n))$. By the symmetry of the set $\sum_\lambda g_\lambda\lambda_vu_\lambda=cv$ with a constant $c$ independent of $v$, and $c=\sum_v y_v\cdot cv=\sum_\lambda g_\lambda u_\lambda\cdot z_\lambda=\max|z_\lambda|$. The second moments of a cube and of a regular polygon with at least four vertices are isotropic, so Theorem~\ref{thm:eq} applies.
+\end{proof}
+For $n=2$ the second formula gives $1/\sqrt2\to1$, as it must, and for $n=3$ the known $2/3\to2\sqrt2/3$.
+
+\begin{theorem}[All directions]\label{thm:all}
+\begin{enumerate}
+\item On two copies every finite set of directions is jointly measurable with sharpness $\frac34$, and no larger value has this property. On one copy the value is $\frac12$.
+\item For the directions of a plane the values are $\frac{2\sqrt2}\pi\approx0.900$ on two copies and $\frac2\pi\approx0.637$ on one.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+The single-copy values are the averages of $\sgn(u\cdot v)\,u\cdot v$ over the sphere and over the circle, attained by a random direction $u$ with the answer $\sgn(u\cdot v)$. That they cannot be exceeded follows from Lemma~\ref{lem:one} with $y_v=v/|V|$ for sets $V$ that become dense: $\max_\lambda\frac1{|V|}|\sum_v\lambda_vv|$ tends to $\max_e$ of the average of $|e\cdot v|$, which is $\frac12$ and $\frac2\pi$. By Theorem~\ref{thm:main} the values for two copies are at most $\frac34$ and $\frac{2\sqrt2}\pi$. They are attained by the measurements of Theorem~\ref{thm:eq} for the uniform distribution of $u$ over the sphere, with coherent states $\ket u$, and over the circle, with the states $\ket{\psi_u}$. The proof there applies word for word with integrals in place of sums.
+\end{proof}
+For comparison, cloning two copies to infinitely many and measuring the clones gives sharpness $\frac12$, the limit $N/(N+2)$ of the bound in \cite{Tendick2025}. A direct measurement does better by half.
+
+\section{A second copy can reverse the order}
+Agarwal et al.\ show that the order of incompatibility between sets of observables can change between identical and antiparallel copies. For identical copies they state the belief, supported by numerical evidence, that if $|V|\le|W|$ and $\eta_1(V)\ge\eta_1(W)$ then $\eta_k(V)\ge\eta_k(W)$ for all $k$, and ask for a proof or a counterexample \cite{Agarwal2026}. Theorem~\ref{thm:main} suggests where to look: a set just outside a plane may gain more than $\sqrt2$.
+
+\begin{theorem}\label{thm:counter}
+Let $V$ consist of three directions in a plane at $60^\circ$ to each other, and let $W=\{x,\,y,\,n\}$ with $n=(8,8,3)/\sqrt{137}$. Then
+\[\eta_1(V)=\tfrac23>\eta_1(W),\qquad \eta_2(V)=\tfrac{2\sqrt2}3<0.94281<0.9433\le\eta_2(W).\]
+So the order of the two sets on one copy is reversed on two.
+\end{theorem}
+\begin{proof}
+The values for $V$ are Corollary~\ref{cor:sets} with $n=3$. For $W$ we give certificates with rational entries. The bound $\eta_1(W)^2<0.44284<\frac49$ comes from explicit vectors $y_v$ in Lemma~\ref{lem:one}. The bound on $\eta_2(W)$ comes from an explicit joint measurement on spin 1. In the basis where $(J_a)_{bc}=-i\epsilon_{abc}$ its elements are $R_\lambda\pm j_\lambda\cdot J$ with rational symmetric matrices $R_\lambda$ and vectors $j_\lambda$, and by Lemma~\ref{lem:pos} positivity is an inequality between rational numbers. The file \texttt{checks/exact\_counterexample.py} verifies all conditions in exact arithmetic, with $\sqrt{137}$ replaced by rational bounds on the safe side. The entries are in \texttt{checks/counterexample.json}.
+\end{proof}
+
+\begin{lemma}\label{lem:pos}
+Let $R$ be a real symmetric positive definite $3\times3$ matrix, $j\in\R^3$, and $(J_a)_{bc}=-i\epsilon_{abc}$. Then $R+j\cdot J\ge0$ if and only if $j^{T}Rj\le\det R$.
+\end{lemma}
+\begin{proof}
+The matrix $j\cdot J$ is $\pm i$ times the matrix of the cross product with $j$. For symmetric invertible $M$ one has $M[j]_\times M=\det M\,[M^{-1}j]_\times$. With $M=R^{-1/2}$ the eigenvalues of $R^{-1/2}(j\cdot J)R^{-1/2}$ are $0$ and $\pm|R^{1/2}j|/\sqrt{\det R}$, and the claim is that they are at least $-1$.
+\end{proof}
+A numerical solution of the semidefinite program gives $\eta_1(W)\approx0.66545$ and $\eta_2(W)\approx0.94498$, a gain of about $1.420$. The reversal is small, as the factors $\sqrt2$ and $\frac32$ allow only a narrow range.
+
+\section{More copies}
+For $N\ge3$ the bound $\frac{3N}{N+2}\eta_1$ is still valid but no longer sharp for large sets: for all directions it gives $\frac9{10}$ at $N=3$ and nothing from $N=4$ on. Measurements with coherent states give lower bounds. The answer $\sgn(u\cdot v)$ then has to be corrected, since its higher multipoles would spoil \eqref{eq:marg}.
+
+\begin{proposition}
+On four copies every finite set of directions is jointly measurable with sharpness $\frac{\sqrt{26}-1}5\approx0.820$.
+\end{proposition}
+\begin{proof}
+For spin $j$ the operators $(2j+1)\proj u$, averaged over the sphere, form a measurement. The answer $f(u\cdot v)$ with $|f|\le1$, $f$ odd, gives the operator $c\,v\cdot J$ if $f$ is orthogonal on $[-1,1]$ to the Legendre polynomials $P_\ell$ with odd $\ell$ and $3\le\ell\le2j$. For $j=2$ only $P_3$ matters. Take $f(x)=-1$ for $0<x<s$ and $f(x)=1$ for $s<x\le1$. The condition $\int_0^1fP_3=0$ is $10s^4-12s^2+1=0$, so $s^2=\frac{6-\sqrt{26}}{10}$. As $f$ has the dipole part $\frac32(1-2s^2)x$ and the answer $x$ gives $\frac1{j+1}\,v\cdot J=\frac13v\cdot J$, we get $c=\frac12(1-2s^2)$ and $\eta=2c=1-2s^2=\frac{\sqrt{26}-1}5$. The block $j=1$ needs only $\frac\eta2v\cdot J$, and $\frac\eta2<\frac34$ is possible by Theorem~\ref{thm:all}. The block $j=0$ needs nothing.
+\end{proof}
+
+\section{What remains open}
+\begin{enumerate}
+\item For general $V$ the value of $\eta_2(V)$ is a semidefinite program on spin 1. Is there a geometric formula, as there is for coplanar directions on one copy \cite{Yoshino2026}?
+\item What is the best sharpness for all directions on $N\ge3$ copies? For $N=3$ it lies between $\frac34$ and $\frac9{10}$.
+\item Is the condition in part 2 of Theorem~\ref{thm:eq} necessary?
+\item How large can a reversal of order be for sets of equal size?
+\end{enumerate}
+
+\paragraph{Novelty.} The reduction in Lemma~\ref{lem:red} in substance, the values in part 1 of Corollary~\ref{cor:sets}, those for $n=3$ in part 2, and the single-copy values are known \cite{Busch1986,Carmeli2016,YuOh2013,Agarwal2026,Yoshino2026}. We found no earlier source for Theorems~\ref{thm:main}, \ref{thm:eq}, \ref{thm:counter} or the two-copy values in Theorem~\ref{thm:all}. The search covered the papers cited here, read in full where they concern several copies, and web searches on 31 December 2026.
+
+\paragraph{Use of AI.} The question, proofs, code and text were prepared by Claude, an AI system made by Anthropic, in the research pipeline of the Quantum Research Center. No person has checked them yet.
+
+\begin{thebibliography}{9}
+\bibitem{Busch1986} P. Busch, Unsharp reality and joint measurements for spin observables, Phys. Rev. D 33, 2253 (1986).
+\bibitem{Carmeli2016} C. Carmeli, T. Heinosaari, D. Reitzner, J. Schultz, A. Toigo, Quantum incompatibility in collective measurements, Mathematics 4, 54 (2016), arXiv:1605.07551.
+\bibitem{Patra2025} R. K. Patra, K. Agarwal, B. Paul, S. Roy Chowdhury, S. G. Naik, M. Banik, Quantum incompatibility in parallel versus antiparallel spins, arXiv:2504.04723.
+\bibitem{Agarwal2026} K. Agarwal, S. G. Naik, A. Chakraborty, G. Kar, R. K. Patra, S. Roy Chowdhury, M. Banik, No absolute hierarchy of quantum complementarity, arXiv:2602.22792.
+\bibitem{Tendick2025} L. Tendick, C. Budroni, M. T. Quintino, Strict hierarchy between $n$-wise measurement simulability, compatibility structures, and multi-copy compatibility, arXiv:2506.21223.
+\bibitem{YuOh2013} S. Yu, C. H. Oh, Quantum contextuality and joint measurement of three observables of a qubit, arXiv:1312.6470.
+\bibitem{Yoshino2026} Yoshino et al., Joint measurability of coplanar POVMs, arXiv:2609.38836.
+\end{thebibliography}
+\end{document}
