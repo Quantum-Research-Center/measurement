@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deciding joint measurability · Quantum measurement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=deciding-compatibility">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Joint measurability</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Joint measurability</div>
+<h1>Deciding joint measurability</h1>
+<p class="claim">Joint measurability of a given set can be decided by a semidefinite program, but its size grows exponentially with the number of measurements.</p>
+<div class="meta-row"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span><span class="hint">Settled in some cases only.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">For two or three observables a computer gives the answer at once, along with the optimal parent or a proof that none exists. For twenty two-outcome observables the parent already has a million outcomes.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>The parent needs one outcome for each combination of outcomes. Bluhm and Nechita recast the problem as an inclusion of free spectrahedra, which gives bounds. Porto and co-workers replaced the program by linear programs and handled several hundred qubit measurements.</p>
+<blockquote>Porto et al. report accurate bounds for several hundred qubit measurements on a laptop (Abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2009</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Partial</div>
+<p>The question is written as a semidefinite program.</p>
+<div class="src">Wolf, Perez-Garcia &amp; Fernandez (2009). <a href="https://doi.org/10.1103/PhysRevLett.103.230402" target="_blank" rel="noopener"><i>Measurements Incompatible in Quantum Theory Cannot Be Measured Jointly in Any Other No-Signaling Theory</i></a>. Physical Review Letters 103, 230402 (2009)</div>
+</div></li>
+<li>
+<div class="yr">2018</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>It is linked to the geometry of free spectrahedra.</p>
+<div class="src">Bluhm &amp; Nechita (2018). <a href="https://doi.org/10.1063/1.5049125" target="_blank" rel="noopener"><i>Joint measurability of quantum effects and the matrix diamond</i></a>. Journal of Mathematical Physics 59, 112202 (2018)</div>
+</div></li>
+<li>
+<div class="yr">2020</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>The link is extended to any number of outcomes.</p>
+<div class="src">Bluhm &amp; Nechita (2020). <a href="https://doi.org/10.1137/19M123837X" target="_blank" rel="noopener"><i>Compatibility of Quantum Measurements and Inclusion Constants for the Matrix Jewel</i></a>. SIAM Journal on Applied Algebra and Geometry 4, 255 (2020)</div>
+</div></li>
+<li>
+<div class="yr">2026</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Partial</div>
+<p>Linear programs make large qubit problems tractable.</p>
+<div class="src">Porto et al. (2026). <a href="https://doi.org/10.22331/q-2026-06-19-2141" target="_blank" rel="noopener"><i>Measurement incompatibility and quantum steering via linear programming</i></a>. Quantum 10, 2141 (2026)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>For dimensions above two the new method converges slowly. The computational complexity of the problem in general is not settled as far as we know.</p>
+<p class="note"><span class="lbl">What would move it</span> A method that scales in both dimension and number would open many-body problems.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Better algorithms would help almost every other question in this branch.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Use symmetry to reduce the program</h3><span class=kind>Computation</span></div>
+<p>Measurements related by a group allow a symmetric parent. Write a tool that takes the group and returns the reduced program, and test it on unbiased bases and on Pauli observables.</p>
+<div class="src">Start from: <a href="https://doi.org/10.22331/q-2026-06-19-2141" target="_blank" rel="noopener">Incompatibility by linear programming</a> (2026); <a href="https://arxiv.org/abs/2612.36545" target="_blank" rel="noopener">Most incompatible qubit measurements</a> (2026)</div>
+</li>
+<li>
+<div class="dhead"><h3>Settle the complexity</h3><span class=kind>Theory</span></div>
+<p>Find out whether deciding compatibility of many two-outcome measurements is hard when they are given as explicit matrices. The link to spectrahedral inclusion suggests a route.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1063/1.5049125" target="_blank" rel="noopener">Matrix diamond</a> (2018)</div>
+</li>
+<li>
+<div class="dhead"><h3>Publish an open benchmark</h3><span class=kind>Synthesis</span></div>
+<p>Collect sets of measurements with known robustness, and compare the available methods for accuracy and time.</p>
+<div class="src">Start from: <a href="https://doi.org/10.22331/q-2026-06-19-2141" target="_blank" rel="noopener">Incompatibility by linear programming</a> (2026); <a href="https://doi.org/10.1103/PhysRevA.96.022110" target="_blank" rel="noopener">Most incompatible measurements</a> (2017)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../joint-measurability/parent-measurement.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>What joint measurement means</span><small>Joint measurability</small></a></li>
+<li><a href="../joint-measurability/higher-dimensions.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Many observables in high dimension</span><small>Joint measurability</small></a></li>
+<li><a href="../joint-measurability/most-incompatible.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>The most incompatible measurements</span><small>Joint measurability</small></a></li>
+<li><a href="../joint-measurability/robustness-measures.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>How incompatible is a set?</span><small>Joint measurability</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Wolf, Perez-Garcia &amp; Fernandez (2009). <a href="https://doi.org/10.1103/PhysRevLett.103.230402" target="_blank" rel="noopener"><i>Measurements Incompatible in Quantum Theory Cannot Be Measured Jointly in Any Other No-Signaling Theory</i></a>. Physical Review Letters 103, 230402 (2009)</li>
+<li>Bluhm &amp; Nechita (2018). <a href="https://doi.org/10.1063/1.5049125" target="_blank" rel="noopener"><i>Joint measurability of quantum effects and the matrix diamond</i></a>. Journal of Mathematical Physics 59, 112202 (2018)</li>
+<li>Bluhm &amp; Nechita (2020). <a href="https://doi.org/10.1137/19M123837X" target="_blank" rel="noopener"><i>Compatibility of Quantum Measurements and Inclusion Constants for the Matrix Jewel</i></a>. SIAM Journal on Applied Algebra and Geometry 4, 255 (2020)</li>
+<li>Porto et al. (2026). <a href="https://doi.org/10.22331/q-2026-06-19-2141" target="_blank" rel="noopener"><i>Measurement incompatibility and quantum steering via linear programming</i></a>. Quantum 10, 2141 (2026)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mutually unbiased bases · Quantum measurement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=unbiased-bases">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Joint measurability</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Joint measurability</div>
+<h1>Mutually unbiased bases</h1>
+<p class="claim">The noise needed to make mutually unbiased bases jointly measurable is known exactly for pairs and for complete sets; between these there are bounds.</p>
+<div class="meta-row"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span><span class="hint">Settled in some cases only.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">If a system is prepared in a state of one basis, a measurement in an unbiased one gives a completely random result. Such bases are the standard example of complementary observables. They are close to the most incompatible but, by some measures, not the most.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Designolle and co-workers gave upper and lower bounds for k bases in dimension d, tight in several cases including complete sets in prime-power dimensions. For a pair in dimension d the critical visibility is (2 + √d) / (2(1 + √d)). They also found sets of the same size that differ in robustness.</p>
+<blockquote>Designolle et al. obtain tight bounds for complete sets when d is a prime power (Abstract).</blockquote>
+<h3>How it got here</h3>
+<p class="path"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span> <span class="arr">→</span> <span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span></p>
+<ol class="traj">
+<li>
+<div class="yr">1989</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>Complete sets are constructed in prime-power dimensions.</p>
+<div class="src">Wootters &amp; Fields (1989). <a href="https://doi.org/10.1016/0003-4916(89)90322-9" target="_blank" rel="noopener"><i>Optimal state-determination by mutually unbiased measurements</i></a>. Annals of Physics 191, 363 (1989)</div>
+</div></li>
+<li>
+<div class="yr">2019</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Partial</div>
+<p>Their incompatibility is quantified.</p>
+<div class="src">Designolle et al. (2019). <a href="https://doi.org/10.1103/PhysRevLett.122.050402" target="_blank" rel="noopener"><i>Quantifying Measurement Incompatibility of Mutually Unbiased Bases</i></a>. Physical Review Letters 122, 050402 (2019)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Intermediate numbers of bases are open in general. In dimensions such as six even the number of unbiased bases is unknown.</p>
+<p class="note"><span class="lbl">What would move it</span> A finer invariant that separates inequivalent sets would explain the differences in robustness.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Incompatibility may be a new tool for old questions about unbiased bases.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Use incompatibility to study dimension six</h3><span class=kind>Computation</span></div>
+<p>Compute the robustness of the known triples of bases in dimension six, and of approximate quadruples. Look for a value that a fourth basis would need and cannot reach.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.122.050402" target="_blank" rel="noopener">Incompatibility of unbiased bases</a> (2019)</div>
+</li>
+<li>
+<div class="dhead"><h3>Explain the inequivalent sets</h3><span class=kind>Theory</span></div>
+<p>Relate the robustness of k bases to the triple products of their vectors, and find which sets are extremal.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.122.050402" target="_blank" rel="noopener">Incompatibility of unbiased bases</a> (2019); <a href="https://doi.org/10.1038/srep14317" target="_blank" rel="noopener">Information complementarity</a> (2015)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../joint-measurability/robustness-measures.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>How incompatible is a set?</span><small>Joint measurability</small></a></li>
+<li><a href="../joint-measurability/most-incompatible.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>The most incompatible measurements</span><small>Joint measurability</small></a></li>
+<li><a href="../joint-measurability/higher-dimensions.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Many observables in high dimension</span><small>Joint measurability</small></a></li>
+<li><a href="../several-observables/entropic-many.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Uncertainty for many observables</span><small>Measuring several observables</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Wootters &amp; Fields (1989). <a href="https://doi.org/10.1016/0003-4916(89)90322-9" target="_blank" rel="noopener"><i>Optimal state-determination by mutually unbiased measurements</i></a>. Annals of Physics 191, 363 (1989)</li>
+<li>Designolle et al. (2019). <a href="https://doi.org/10.1103/PhysRevLett.122.050402" target="_blank" rel="noopener"><i>Quantifying Measurement Incompatibility of Mutually Unbiased Bases</i></a>. Physical Review Letters 122, 050402 (2019)</li>
+<li>Designolle, Farkas &amp; Kaniewski (2019). <a href="https://doi.org/10.1088/1367-2630/ab5020" target="_blank" rel="noopener"><i>Incompatibility robustness of quantum measurements: a unified framework</i></a>. New Journal of Physics 21, 113053 (2019)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>

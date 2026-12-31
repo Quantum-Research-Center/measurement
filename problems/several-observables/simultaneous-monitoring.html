@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Continuous monitoring of incompatible observables · Quantum measurement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=simultaneous-monitoring">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Measuring several observables</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Measuring several observables</div>
+<h1>Continuous monitoring of incompatible observables</h1>
+<p class="claim">Two non-commuting observables can be monitored continuously at the same time, and the state then wanders instead of collapsing.</p>
+<div class="meta-row"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span><span class="hint">Settled in some cases only.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">If one observable is watched, the state settles on one of its eigenstates. If two that do not commute are watched with equal strength, neither wins and the state never settles. This is collapse without a final outcome, and a clear picture of what incompatibility does.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Hacohen-Gourgy and co-workers monitored two spin components of a superconducting qubit and tracked its state. Colangelo and co-workers tracked the angle and amplitude of an atomic spin together beyond classical limits by keeping the back-action out of the measured variables.</p>
+<blockquote>Hacohen-Gourgy et al. apply two continuous non-demolition probes of non-commuting observables to one qubit (Abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2016</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Two quadratures of fluorescence are recorded.</p>
+<div class="src">Campagne-Ibarcq et al. (2016). <a href="https://doi.org/10.1103/PhysRevX.6.011002" target="_blank" rel="noopener"><i>Observing Quantum State Diffusion by Heterodyne Detection of Fluorescence</i></a>. Physical Review X 6, 011002 (2016)</div>
+</div></li>
+<li>
+<div class="yr">2016</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Partial</div>
+<p>Two spin components are monitored at once.</p>
+<div class="src">Hacohen-Gourgy et al. (2016). <a href="https://doi.org/10.1038/nature19762" target="_blank" rel="noopener"><i>Quantum dynamics of simultaneously measured non-commuting observables</i></a>. Nature 538, 491 (2016)</div>
+</div></li>
+<li>
+<div class="yr">2017</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Partial</div>
+<p>Back-action is evaded for two spin variables.</p>
+<div class="src">Colangelo et al. (2017). <a href="https://doi.org/10.1038/nature21434" target="_blank" rel="noopener"><i>Simultaneous tracking of spin angle and amplitude beyond classical limits</i></a>. Nature 543, 525 (2017)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Three observables, and systems of many qubits, have hardly been explored in experiments. The best use of the record for estimation is open.</p>
+<p class="note"><span class="lbl">What would move it</span> A third channel is a matter of engineering.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">This is the point at which experiments on collapse and on joint measurement meet.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Monitor all three spin components</h3><span class=kind>Experiment</span></div>
+<p>Add a third readout channel. At equal rates the state should diffuse evenly over the sphere. Check whether the integrated record reaches the optimal sharpness of 1/√3.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/nature19762" target="_blank" rel="noopener">Simultaneous non-commuting probes</a> (2016); <a href="https://arxiv.org/abs/1312.6470" target="_blank" rel="noopener">Three qubit observables</a> (2013)</div>
+</li>
+<li>
+<div class="dhead"><h3>Derive the joint measurement of a long record</h3><span class=kind>Theory</span></div>
+<p>Integrate the equations for n observables with given rates, and find the effective joint measurement as a function of time. Compare it with the compatibility bound.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/nature19762" target="_blank" rel="noopener">Simultaneous non-commuting probes</a> (2016); <a href="https://doi.org/10.1103/PhysRevX.6.011002" target="_blank" rel="noopener">Quantum state diffusion</a> (2016)</div>
+</li>
+<li>
+<div class="dhead"><h3>Look for transitions with many qubits</h3><span class=kind>Computation</span></div>
+<p>Simulate a chain in which competing sets of observables are monitored, and follow how entanglement depends on the ratio of the rates.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/nature19762" target="_blank" rel="noopener">Simultaneous non-commuting probes</a> (2016)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../measurement-theory/continuous-trajectories.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Watching a collapse</span><small>Theory of measurement</small></a></li>
+<li><a href="../measurement-theory/zeno-effect.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>The quantum Zeno effect</span><small>Theory of measurement</small></a></li>
+<li><a href="../experimental-tests/quantum-jump-dynamics.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Quantum jumps take time</span><small>Experimental tests</small></a></li>
+<li><a href="../several-observables/arthurs-kelly.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Position and momentum together</span><small>Measuring several observables</small></a></li>
+<li><a href="../measurement-theory/weak-values.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Weak measurements and weak values</span><small>Theory of measurement</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Hacohen-Gourgy et al. (2016). <a href="https://doi.org/10.1038/nature19762" target="_blank" rel="noopener"><i>Quantum dynamics of simultaneously measured non-commuting observables</i></a>. Nature 538, 491 (2016)</li>
+<li>Campagne-Ibarcq et al. (2016). <a href="https://doi.org/10.1103/PhysRevX.6.011002" target="_blank" rel="noopener"><i>Observing Quantum State Diffusion by Heterodyne Detection of Fluorescence</i></a>. Physical Review X 6, 011002 (2016)</li>
+<li>Colangelo et al. (2017). <a href="https://doi.org/10.1038/nature21434" target="_blank" rel="noopener"><i>Simultaneous tracking of spin angle and amplitude beyond classical limits</i></a>. Nature 543, 525 (2017)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>

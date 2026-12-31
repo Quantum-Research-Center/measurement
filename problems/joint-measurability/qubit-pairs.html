@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two observables of a qubit · Quantum measurement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=qubit-pairs">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Joint measurability</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Joint measurability</div>
+<h1>Two observables of a qubit</h1>
+<p class="claim">A single inequality decides whether two two-outcome observables of a qubit are jointly measurable.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">This is the model case for the whole field. The condition says that the four vectors ±a ± b must fit into a figure of limited size, and it has an explicit joint measurement with four outcomes.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>For unbiased observables with Bloch vectors a and b, Busch’s condition is |a + b| + |a − b| ≤ 2. For orthogonal directions of equal sharpness η it gives η ≤ 1/√2. The general case with bias was solved around 2008 by several groups.</p>
+<blockquote>Yu et al. present one inequality as the necessary and sufficient condition (Abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1986</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>The unbiased case is solved.</p>
+<div class="src">Busch (1986). <a href="https://doi.org/10.1103/PhysRevD.33.2253" target="_blank" rel="noopener"><i>Unsharp reality and joint measurements for spin observables</i></a>. Physical Review D 33, 2253 (1986)</div>
+</div></li>
+<li>
+<div class="yr">2005</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>The limit is connected with the absence of signalling.</p>
+<div class="src">Andersson, Barnett &amp; Aspect (2005). <a href="https://doi.org/10.1103/PhysRevA.72.042104" target="_blank" rel="noopener"><i>Joint measurements of spin, operational locality, and uncertainty</i></a>. Physical Review A 72, 042104 (2005)</div>
+</div></li>
+<li>
+<div class="yr">2008</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>The general condition is found.</p>
+<div class="src">Stano, Reitzner &amp; Heinosaari (2008). <a href="https://doi.org/10.1103/PhysRevA.78.012315" target="_blank" rel="noopener"><i>Coexistence of qubit effects</i></a>. Physical Review A 78, 012315 (2008)</div>
+</div></li>
+<li>
+<div class="yr">2010</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Established</div>
+<p>It is put in the form of a single inequality.</p>
+<div class="src">Yu et al. (2010). <a href="https://doi.org/10.1103/PhysRevA.81.062116" target="_blank" rel="noopener"><i>Joint measurement of two unsharp observables of a qubit</i></a>. Physical Review A 81, 062116 (2010)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>The pair of two-outcome observables is solved. Observables with more outcomes need numerical methods in general.</p>
+<p class="note"><span class="lbl">What would move it</span> The result now serves as a building block for larger problems.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Use the solution as a test for methods aimed at harder cases.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Solve pairs with three outcomes</h3><span class=kind>Theory</span></div>
+<p>Look for a closed condition for two three-outcome qubit observables. Start with the coplanar case, where a geometric condition is claimed.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.81.062116" target="_blank" rel="noopener">Two unsharp qubit observables</a> (2010); <a href="https://arxiv.org/abs/2609.38836" target="_blank" rel="noopener">Coplanar qubit measurements</a> (2026)</div>
+</li>
+<li>
+<div class="dhead"><h3>Use the condition to benchmark a processor</h3><span class=kind>Experiment</span></div>
+<p>Implement the optimal four-outcome measurement with one ancilla and report how close the marginals come to the boundary.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.81.062116" target="_blank" rel="noopener">Two unsharp qubit observables</a> (2010); <a href="https://arxiv.org/abs/2206.08912" target="_blank" rel="noopener">Hamiltonians from joint measurements</a> (2023)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../joint-measurability/parent-measurement.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>What joint measurement means</span><small>Joint measurability</small></a></li>
+<li><a href="../joint-measurability/qubit-triples.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Three observables of a qubit</span><small>Joint measurability</small></a></li>
+<li><a href="../joint-measurability/coplanar-measurements.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-3.2" y="-3.2" width="6.4" height="6.4" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Any number of coplanar qubit measurements</span><small>Joint measurability</small></a></li>
+<li><a href="../several-observables/arthurs-kelly.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Position and momentum together</span><small>Measuring several observables</small></a></li>
+<li><a href="../several-observables/binary-error-tradeoffs.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-3.2" y="-3.2" width="6.4" height="6.4" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Optimal errors for two-outcome observables</span><small>Measuring several observables</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Busch (1986). <a href="https://doi.org/10.1103/PhysRevD.33.2253" target="_blank" rel="noopener"><i>Unsharp reality and joint measurements for spin observables</i></a>. Physical Review D 33, 2253 (1986)</li>
+<li>Andersson, Barnett &amp; Aspect (2005). <a href="https://doi.org/10.1103/PhysRevA.72.042104" target="_blank" rel="noopener"><i>Joint measurements of spin, operational locality, and uncertainty</i></a>. Physical Review A 72, 042104 (2005)</li>
+<li>Stano, Reitzner &amp; Heinosaari (2008). <a href="https://doi.org/10.1103/PhysRevA.78.012315" target="_blank" rel="noopener"><i>Coexistence of qubit effects</i></a>. Physical Review A 78, 012315 (2008)</li>
+<li>Busch &amp; Heinosaari (2008). <a href="https://doi.org/10.26421/QIC8.8-9-9" target="_blank" rel="noopener"><i>Approximate joint measurements of qubit observables</i></a>. Quantum Information and Computation 8, 797 (2008)</li>
+<li>Yu et al. (2010). <a href="https://doi.org/10.1103/PhysRevA.81.062116" target="_blank" rel="noopener"><i>Joint measurement of two unsharp observables of a qubit</i></a>. Physical Review A 81, 062116 (2010)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>

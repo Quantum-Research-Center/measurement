@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The gap at finite copies · Quantum measurement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=finite-copy-gap">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Measuring several observables</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Measuring several observables</div>
+<h1>The gap at finite copies</h1>
+<p class="claim">If a full-rank state does not reach the ultimate bound with one copy, no finite number of copies reaches it.</p>
+<div class="meta-row"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span><span class="hint">Settled in some cases only.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Two bounds bracket every experiment. One holds for copies measured separately, the other for unlimited collective measurements. The distance between them says how much an entangling measurement can gain.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Conlon and co-workers prove this gap persistence theorem and show that the precision approaches the limit at a rate of at least one over the square root of the number of copies. The bound for separate measurements can be computed efficiently.</p>
+<blockquote>Conlon et al. prove the theorem for full-rank states (Abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2021</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Partial</div>
+<p>The bound for separate measurements becomes computable.</p>
+<div class="src">Conlon et al. (2021). <a href="https://doi.org/10.1038/s41534-021-00414-1" target="_blank" rel="noopener"><i>Efficient computation of the Nagaoka–Hayashi bound for multiparameter estimation with separable measurements</i></a>. npj Quantum Information 7, 110 (2021)</div>
+</div></li>
+<li>
+<div class="yr">2021</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>Uncertainty relations give trade-offs that are tight for pure states.</p>
+<div class="src">Lu &amp; Wang (2021). <a href="https://doi.org/10.1103/PhysRevLett.126.120503" target="_blank" rel="noopener"><i>Incorporating Heisenberg’s Uncertainty Principle into Quantum Multiparameter Estimation</i></a>. Physical Review Letters 126, 120503 (2021)</div>
+</div></li>
+<li>
+<div class="yr">2022</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Partial</div>
+<p>The gap is shown to persist.</p>
+<div class="src">Conlon et al. (2022). <a href="https://arxiv.org/abs/2208.07386" target="_blank" rel="noopener"><i>The gap persistence theorem for quantum multiparameter estimation</i></a>. arXiv:2208.07386 (preprint, 2022)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>States without full rank can behave differently. The exact rate of approach is not known in general.</p>
+<p class="note"><span class="lbl">What would move it</span> Sharp rates would tell how many copies are worth measuring together.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Practical questions concern two, three or four copies.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Find the gain from the first few copies</h3><span class=kind>Computation</span></div>
+<p>For the three components of a qubit’s Bloch vector, compute the best precision with one to five copies measured together, and fit the rate of approach.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/2208.07386" target="_blank" rel="noopener">Gap persistence theorem</a> (2022); <a href="https://doi.org/10.1038/s41534-021-00414-1" target="_blank" rel="noopener">Computing the Nagaoka–Hayashi bound</a> (2021)</div>
+</li>
+<li>
+<div class="dhead"><h3>Settle states of low rank</h3><span class=kind>Theory</span></div>
+<p>Classify the rank-deficient states for which a finite number of copies is enough.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/2208.07386" target="_blank" rel="noopener">Gap persistence theorem</a> (2022)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../several-observables/holevo-bound.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Estimating several parameters</span><small>Measuring several observables</small></a></li>
+<li><a href="../several-observables/collective-measurements.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-3.2" y="-3.2" width="6.4" height="6.4" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Collective measurements in the laboratory</span><small>Measuring several observables</small></a></li>
+<li><a href="../several-observables/optimal-estimation-measurements.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Finding the best joint measurement</span><small>Measuring several observables</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Conlon et al. (2021). <a href="https://doi.org/10.1038/s41534-021-00414-1" target="_blank" rel="noopener"><i>Efficient computation of the Nagaoka–Hayashi bound for multiparameter estimation with separable measurements</i></a>. npj Quantum Information 7, 110 (2021)</li>
+<li>Lu &amp; Wang (2021). <a href="https://doi.org/10.1103/PhysRevLett.126.120503" target="_blank" rel="noopener"><i>Incorporating Heisenberg’s Uncertainty Principle into Quantum Multiparameter Estimation</i></a>. Physical Review Letters 126, 120503 (2021)</li>
+<li>Conlon et al. (2022). <a href="https://arxiv.org/abs/2208.07386" target="_blank" rel="noopener"><i>The gap persistence theorem for quantum multiparameter estimation</i></a>. arXiv:2208.07386 (preprint, 2022)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>

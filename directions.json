@@ -1,0 +1,1599 @@
+{
+ "three-measurement-problems": {
+  "summary": "The logical structure is settled. Effort is best spent on comparing answers by the same criteria.",
+  "directions": [
+   {
+    "title": "Score the interpretations against all three problems",
+    "text": "For each interpretation, record which statement it gives up, what it adds to the theory, and how it treats outcomes, statistics and effect. Mark where its supporters disagree. The result is a table that shows which answers are complete.",
+    "kind": "synthesis",
+    "builds_on": [
+     "maudlin1995",
+     "tomaz2025"
+    ]
+   },
+   {
+    "title": "State the trilemma for generalised measurements",
+    "text": "The usual argument assumes an ideal measurement from a pure apparatus state. Write it for arbitrary instruments and mixed apparatus states, and list the assumptions that are really needed.",
+    "kind": "theory",
+    "builds_on": [
+     "maudlin1995",
+     "ozawa1984"
+    ]
+   }
+  ]
+ },
+ "projection-postulate": {
+  "summary": "Turn the question of the boundary into one about size, time and energy that experiments can answer.",
+  "directions": [
+   {
+    "title": "Bound the scale of the boundary from existing experiments",
+    "text": "Collect every experiment in which a system that could serve as a pointer was kept coherent. Express each as an excluded region of mass, separation and time, so that the remaining room for a physical boundary is visible at a glance.",
+    "kind": "synthesis",
+    "builds_on": [
+     "nimmrichter2013",
+     "pedalino2026",
+     "bild2023"
+    ]
+   },
+   {
+    "title": "Test the update rule for degenerate observables",
+    "text": "Compare the Lüders update with finer updates that give the same outcome statistics, using a measurement of a two-qubit parity. The outcome should be the coherence that remains within one parity.",
+    "kind": "experiment",
+    "builds_on": [
+     "luders1951",
+     "davies-lewis1970"
+    ]
+   }
+  ]
+ },
+ "preferred-basis": {
+  "summary": "The physics of pointer states is well developed. The open part is where the subsystems come from.",
+  "directions": [
+   {
+    "title": "Find the pointer states without choosing the subsystems",
+    "text": "Take a small spin system with a known Hamiltonian and search over all ways of dividing it into parts. Ask for which divisions stable pointer states exist, and whether the division is unique.",
+    "kind": "theory",
+    "builds_on": [
+     "zurek1981",
+     "zurek2003"
+    ]
+   },
+   {
+    "title": "Follow pointer states when two observables are monitored",
+    "text": "An environment coupled to two non-commuting observables selects neither basis. Work out which states are the most stable as the ratio of the couplings changes, and compare them with the data on simultaneously measured qubits.",
+    "kind": "theory",
+    "builds_on": [
+     "hacohen2016",
+     "zurek2003"
+    ]
+   }
+  ]
+ },
+ "definite-outcomes": {
+  "summary": "Look for assumptions that can be tested, and stop debating those that cannot.",
+  "directions": [
+   {
+    "title": "Weaken the assumptions behind the outcome problem",
+    "text": "Show how close to a single outcome a linear theory can come if the apparatus starts in a mixed or metastable state. A quantitative bound would replace the usual argument from ideal cases.",
+    "kind": "theory",
+    "builds_on": [
+     "adler2003",
+     "allahverdyan2013"
+    ]
+   },
+   {
+    "title": "List what would count as evidence",
+    "text": "For each kind of answer, write down an observation that would count against it. Those with an empty entry are interpretations in the strict sense, and should be judged by other criteria.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bassi2013",
+     "bong2020"
+    ]
+   }
+  ]
+ },
+ "wigners-friend": {
+  "summary": "The theorem is secure. The value lies in better experiments and in understanding what each interpretation gives up.",
+  "directions": [
+   {
+    "title": "Check the deterministic argument independently",
+    "text": "Verify that the three-party argument uses only absolute events, local agency and free choice, and find how much noise it tolerates before a test becomes inconclusive.",
+    "kind": "theory",
+    "builds_on": [
+     "xiang2026",
+     "bong2020"
+    ]
+   },
+   {
+    "title": "Relate the friend to joint measurability",
+    "text": "A joint distribution for all observed events is what the theorem denies. State the condition as one on the compatibility of the superobserver’s measurements, and find the least incompatibility needed for a violation.",
+    "kind": "theory",
+    "builds_on": [
+     "bong2020",
+     "fine1982"
+    ]
+   }
+  ]
+ },
+ "frauchiger-renner": {
+  "summary": "Work on the rules of reasoning is more useful than another reading of the original argument.",
+  "directions": [
+   {
+    "title": "Find the smallest rule that restores consistency",
+    "text": "Compare the restrictions on combining conclusions that have been proposed. Identify the weakest one that blocks the contradiction, and test it on other scenarios with several agents.",
+    "kind": "theory",
+    "builds_on": [
+     "frauchiger-renner2018"
+    ]
+   },
+   {
+    "title": "Run the protocol as a circuit",
+    "text": "Write the four agents as registers and gates, and track which records still exist at each step. This makes explicit which inference refers to a record that has been undone.",
+    "kind": "computation",
+    "builds_on": [
+     "frauchiger-renner2018",
+     "zeng2025"
+    ]
+   }
+  ]
+ },
+ "psi-ontology": {
+  "summary": "The role of entangled joint measurements in the proof deserves more study.",
+  "directions": [
+   {
+    "title": "Measure how entangled the joint measurement must be",
+    "text": "Find the least entangled measurement for which the argument still works, as a function of the angle between the states and the number of copies.",
+    "kind": "theory",
+    "builds_on": [
+     "pbr2012"
+    ]
+   },
+   {
+    "title": "Bound the overlap that noise allows",
+    "text": "For realistic noise, compute the largest overlap of physical states consistent with the data, and design the test that makes it smallest.",
+    "kind": "computation",
+    "builds_on": [
+     "pbr2012"
+    ]
+   }
+  ]
+ },
+ "interpretation-independent": {
+  "summary": "This is where the two halves of this map meet, and it is a good subject for theory.",
+  "directions": [
+   {
+    "title": "Test the definition on theories with a clear answer",
+    "text": "Apply it to Bohmian mechanics, to collapse models and to a classical theory with restricted measurements. A good definition should find no problem in the first two and explain its verdict on the third.",
+    "kind": "theory",
+    "builds_on": [
+     "soulas2026",
+     "fine1982"
+    ]
+   },
+   {
+    "title": "Separate the outcome problem from incompatibility",
+    "text": "Study a theory in which all measurements are compatible but the evolution is linear and reversible. Decide whether it has a measurement problem. The answer shows whether incompatibility is the root of the problem or a second ingredient.",
+    "kind": "theory",
+    "builds_on": [
+     "soulas2026",
+     "guhne2023"
+    ]
+   }
+  ]
+ },
+ "decoherence-not-enough": {
+  "summary": "The mechanism is understood. Its limits as an explanation should be stated precisely.",
+  "directions": [
+   {
+    "title": "Undo the decoherence of a pointer",
+    "text": "Let a small engineered environment decohere a pointer, then reverse the interaction and restore the interference. Record how the cost grows with the size of the environment.",
+    "kind": "experiment",
+    "builds_on": [
+     "brune1996",
+     "minev2019"
+    ]
+   },
+   {
+    "title": "Say what decoherence leaves over in each interpretation",
+    "text": "List the extra assumption each interpretation adds to decoherence to obtain outcomes and probabilities.",
+    "kind": "synthesis",
+    "builds_on": [
+     "schlosshauer2004",
+     "tomaz2025"
+    ]
+   }
+  ]
+ },
+ "everettian-branching": {
+  "summary": "The assumptions behind the probability argument are the place to work.",
+  "directions": [
+   {
+    "title": "Isolate the assumption that does the work",
+    "text": "Rewrite the decision-theoretic argument with each axiom stated separately. Remove them one at a time and find the alternative probability rules that become possible.",
+    "kind": "theory",
+    "builds_on": [
+     "deutsch1999",
+     "wallace2012"
+    ]
+   },
+   {
+    "title": "Treat unsharp and joint measurements in branches",
+    "text": "An unsharp joint measurement gives overlapping records and not cleanly separated branches. Work out whether the probability argument still holds in that case.",
+    "kind": "theory",
+    "builds_on": [
+     "wallace2012",
+     "arthurs-kelly1965"
+    ]
+   }
+  ]
+ },
+ "bohmian-mechanics": {
+  "summary": "Use the theory as a worked example in which every joint measurement can be followed in detail.",
+  "directions": [
+   {
+    "title": "Follow trajectories in a joint spin measurement",
+    "text": "Simulate a particle in an apparatus that measures two spin components unsharply. Show how the initial position fixes both readings, and how the error arises from the trajectories.",
+    "kind": "computation",
+    "builds_on": [
+     "bohm1952",
+     "busch1986",
+     "arthurs-kelly1965"
+    ]
+   },
+   {
+    "title": "Compare proposals for fields",
+    "text": "Summarise how existing proposals choose the basic variables for fields, and test each against a local measurement scheme for quantum field theory.",
+    "kind": "synthesis",
+    "builds_on": [
+     "dgz1992",
+     "fewster2020"
+    ]
+   }
+  ]
+ },
+ "spontaneous-collapse": {
+  "summary": "The models must now either be derived from something deeper or be excluded.",
+  "directions": [
+   {
+    "title": "Agree on a list of models worth testing",
+    "text": "Coloured noise and dissipation weaken some of the bounds. List a small set of well-defined variants, and state for each which experiments still apply.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bassi2013",
+     "carlesso2022"
+    ]
+   },
+   {
+    "title": "Study the collapse of incompatible observables",
+    "text": "Collapse in position competes with dynamics that favour another observable. Compare the equations with those for two observables measured continuously at the same time.",
+    "kind": "theory",
+    "builds_on": [
+     "csl1990",
+     "hacohen2016"
+    ]
+   }
+  ]
+ },
+ "gravitational-collapse": {
+  "summary": "Direct tests are worth more than further indirect bounds, since they do not depend on the dynamics.",
+  "directions": [
+   {
+    "title": "Design a test that does not depend on radiation",
+    "text": "Compute the predicted lifetime for states that oscillators can already reach, and find the mass and separation at which it would beat known noise.",
+    "kind": "experiment",
+    "builds_on": [
+     "penrose1996",
+     "bild2023"
+    ]
+   },
+   {
+    "title": "State a dynamics for the proposal of Penrose",
+    "text": "List the dynamics that give the decay time without heating or radiation, and check each for signalling.",
+    "kind": "theory",
+    "builds_on": [
+     "penrose1996",
+     "diosi1987"
+    ]
+   }
+  ]
+ },
+ "relativistic-collapse": {
+  "summary": "Check the new framework before building on it.",
+  "directions": [
+   {
+    "title": "Test the new framework on an exactly solvable field",
+    "text": "Characterise the space of allowed states for a field in one dimension of space, and check that all probabilities remain positive.",
+    "kind": "theory",
+    "builds_on": [
+     "piccione2026"
+    ]
+   },
+   {
+    "title": "Look for a no-go theorem",
+    "text": "List the requirements of no signalling, no preferred frame, a stable vacuum and finite heating. Find out which subsets are consistent.",
+    "kind": "theory",
+    "builds_on": [
+     "tumulka2006",
+     "borsten2021"
+    ]
+   }
+  ]
+ },
+ "relational-qbist": {
+  "summary": "Agreement between observers is the point to work on.",
+  "directions": [
+   {
+    "title": "Derive agreement in a model with two observers",
+    "text": "Let two observers read the same system and then compare notes. State the conditions under which their records agree, and compare them with those of quantum Darwinism.",
+    "kind": "theory",
+    "builds_on": [
+     "rovelli1996",
+     "zurek2009"
+    ]
+   },
+   {
+    "title": "Express joint measurements for an agent",
+    "text": "Incompatibility should appear as a limit on the beliefs that an agent can hold together. Derive the condition for joint measurability in these terms for a qubit.",
+    "kind": "theory",
+    "builds_on": [
+     "fuchs-schack2013",
+     "guhne2023"
+    ]
+   }
+  ]
+ },
+ "histories-framework": {
+  "summary": "Methods from joint measurability have not been applied here as far as we know, which makes this an opening.",
+  "directions": [
+   {
+    "title": "Treat consistent sets as compatible measurements",
+    "text": "Represent each history set as a sequential measurement. Compare consistency with joint measurability, and find which patterns of compatible sets can occur.",
+    "kind": "theory",
+    "builds_on": [
+     "griffiths1984",
+     "kunjwal2014"
+    ]
+   },
+   {
+    "title": "Quantify how incompatible two sets are",
+    "text": "Use noise robustness to measure how far two history sets are from having a common refinement, for a spin that precesses and is measured several times.",
+    "kind": "computation",
+    "builds_on": [
+     "griffiths1984",
+     "designolle2019"
+    ]
+   }
+  ]
+ },
+ "measurement-dynamics": {
+  "summary": "Extend the models to apparatus that measures several observables, where little has been done.",
+  "directions": [
+   {
+    "title": "Model a magnet that registers two spin components",
+    "text": "Couple one spin to two magnets that favour non-commuting components. Find the regimes in which one, both or neither forms a stable record, and compare the errors with the joint measurability bound.",
+    "kind": "computation",
+    "builds_on": [
+     "allahverdyan2013",
+     "arthurs-kelly1965"
+    ]
+   },
+   {
+    "title": "Time the stages of a measurement",
+    "text": "Use a superconducting qubit and a resonator with a tunable bath to separate the loss of coherence from the formation of a stable record.",
+    "kind": "experiment",
+    "builds_on": [
+     "schwarzhans2025",
+     "murch2013"
+    ]
+   }
+  ]
+ },
+ "quantum-darwinism": {
+  "summary": "The relation to joint measurability is precise and largely unexplored in experiments.",
+  "directions": [
+   {
+    "title": "Ask what many observers can learn together",
+    "text": "Several observers who each hold a fragment of the environment perform a joint measurement on the system. Bound the set of observables that they can learn, as a function of the number of fragments.",
+    "kind": "theory",
+    "builds_on": [
+     "zurek2009",
+     "heinosaari2016"
+    ]
+   },
+   {
+    "title": "Send two observables to one environment",
+    "text": "Couple a qubit to a few environment qubits through two non-commuting observables. Measure how the redundancy of each falls as the other is increased.",
+    "kind": "experiment",
+    "builds_on": [
+     "zurek2009",
+     "hacohen2016"
+    ]
+   }
+  ]
+ },
+ "matter-wave-interference": {
+  "summary": "Increase mass and time together, since the excluded region depends on both.",
+  "directions": [
+   {
+    "title": "Plan the next factor of ten in mass",
+    "text": "List the limits from vacuum, vibration, gravity and grating charge for sodium clusters. Identify which one stops the next step and what removing it would cost.",
+    "kind": "experiment",
+    "builds_on": [
+     "pedalino2026",
+     "nimmrichter2013"
+    ]
+   },
+   {
+    "title": "Compare all records on one scale",
+    "text": "Recompute the macroscopicity of recent interference and oscillator experiments with one code and publish the inputs, so that new results can be added.",
+    "kind": "computation",
+    "builds_on": [
+     "nimmrichter2013",
+     "kovachy2015",
+     "bild2023"
+    ]
+   }
+  ]
+ },
+ "macroscopic-superpositions": {
+  "summary": "Choose the state for the question. Different collapse models are sensitive to different states.",
+  "directions": [
+   {
+    "title": "Match states to models",
+    "text": "For each collapse model, compute the oscillator state that loses coherence fastest at fixed energy, and compare it with the cat states already prepared.",
+    "kind": "computation",
+    "builds_on": [
+     "bild2023",
+     "bassi2013"
+    ]
+   },
+   {
+    "title": "Expand a levitated particle",
+    "text": "Cool a levitated nanoparticle and let its wave function expand to more than its own size. This is the step missing for interference at a much larger mass.",
+    "kind": "experiment",
+    "builds_on": [
+     "nimmrichter2013",
+     "bild2023"
+    ]
+   }
+  ]
+ },
+ "radiation-bounds": {
+  "summary": "Remove the dependence on the noise spectrum before improving the numbers.",
+  "directions": [
+   {
+    "title": "Give the bounds as a function of the noise cut-off",
+    "text": "Recompute the exclusion for coloured noise with a range of cut-off frequencies, and show where bounds from mechanical experiments take over.",
+    "kind": "computation",
+    "builds_on": [
+     "xenon2026",
+     "carlesso2022"
+    ]
+   },
+   {
+    "title": "Use the shape of the spectrum",
+    "text": "Cancellation between charges changes the spectrum in a way that depends on the element. Compare xenon with germanium data to separate a signal from background.",
+    "kind": "experiment",
+    "builds_on": [
+     "xenon2026"
+    ]
+   }
+  ]
+ },
+ "force-noise-bounds": {
+  "summary": "Look for a signature that no ordinary noise shares.",
+  "directions": [
+   {
+    "title": "Modulate the collapse signal",
+    "text": "Rotate or exchange layered and uniform masses of equal weight, so that only a collapse signal changes with the geometry.",
+    "kind": "experiment",
+    "builds_on": [
+     "vinante2020"
+    ]
+   },
+   {
+    "title": "Combine the data of all experiments",
+    "text": "Build one likelihood for cantilevers, LISA Pathfinder, atoms and radiation, with a common model of the noise spectrum.",
+    "kind": "computation",
+    "builds_on": [
+     "altamura2025",
+     "carlesso2022"
+    ]
+   }
+  ]
+ },
+ "csl-parameter-space": {
+  "summary": "Both edges need attention, and the lower one has had much less.",
+  "directions": [
+   {
+    "title": "Make the lower edge precise",
+    "text": "State the smallest and fastest record that must be definite, for example a latent image or a spike in a nerve, and compute the collapse strength that it requires.",
+    "kind": "theory",
+    "builds_on": [
+     "bassi2013",
+     "allahverdyan2013"
+    ]
+   },
+   {
+    "title": "Find the experiment that closes the most area",
+    "text": "For planned experiments, compute the area each would exclude for white and coloured noise, and rank them by area for a given cost.",
+    "kind": "computation",
+    "builds_on": [
+     "carlesso2022",
+     "altamura2025"
+    ]
+   }
+  ]
+ },
+ "lf-with-observers": {
+  "summary": "Define a scale for friends and climb it.",
+  "directions": [
+   {
+    "title": "Define a scale for observers",
+    "text": "Combine the number of record qubits, the redundancy of the record and the ability to act on it into measures that can be computed for a circuit.",
+    "kind": "theory",
+    "builds_on": [
+     "zeng2025",
+     "zurek2009"
+    ]
+   },
+   {
+    "title": "Test a friend with an error-corrected memory",
+    "text": "Store the friend’s record in logical qubits and undo the measurement. Compare the violation with that for physical qubits of the same number.",
+    "kind": "experiment",
+    "builds_on": [
+     "zeng2025",
+     "xiang2026"
+    ]
+   }
+  ]
+ },
+ "quantum-jump-dynamics": {
+  "summary": "The single-observable case is settled. Two competing observables are the natural next step.",
+  "directions": [
+   {
+    "title": "Catch a jump under two competing measurements",
+    "text": "Monitor a three-level system in two non-commuting observables. Find out whether a jump still has a repeatable path and how its duration depends on the ratio of the rates.",
+    "kind": "experiment",
+    "builds_on": [
+     "minev2019",
+     "hacohen2016"
+    ]
+   },
+   {
+    "title": "Bound extra randomness from the data",
+    "text": "Use the measured coherence during a jump to bound any added collapse noise in a superconducting circuit.",
+    "kind": "computation",
+    "builds_on": [
+     "minev2019",
+     "bassi2013"
+    ]
+   }
+  ]
+ },
+ "macrorealism-tests": {
+  "summary": "Joint measurability gives a way to quantify the disturbance that the tests have to exclude.",
+  "directions": [
+   {
+    "title": "Treat the tests as a compatibility problem",
+    "text": "Write measurements at two times as a sequential instrument. Find the relation between a violation and the incompatibility of the observables at the two times.",
+    "kind": "theory",
+    "builds_on": [
+     "leggett-garg1985",
+     "heinosaari-wolf2010"
+    ]
+   },
+   {
+    "title": "Repeat the controlled test on an oscillator",
+    "text": "Apply the control procedure to the motion of a massive oscillator prepared in a cat state.",
+    "kind": "experiment",
+    "builds_on": [
+     "knee2016",
+     "bild2023"
+    ]
+   }
+  ]
+ },
+ "quantum-instruments": {
+  "summary": "Use the framework to state problems about real devices.",
+  "directions": [
+   {
+    "title": "Characterise the instruments of a joint measurement",
+    "text": "For a compatible pair, many joint measurements can exist and each has many instruments. Find the one that disturbs the system least, starting with two unsharp qubit observables.",
+    "kind": "theory",
+    "builds_on": [
+     "ozawa1984",
+     "guhne2023"
+    ]
+   },
+   {
+    "title": "Reconstruct the instrument of a qubit readout",
+    "text": "Measure outcome statistics and final states of a superconducting readout together, and express the difference from the ideal case in terms of a probe model.",
+    "kind": "experiment",
+    "builds_on": [
+     "ozawa1984",
+     "murch2013"
+    ]
+   }
+  ]
+ },
+ "conservation-laws": {
+  "summary": "Extend the bound from one observable to several.",
+  "directions": [
+   {
+    "title": "Bound joint measurements under conservation of angular momentum",
+    "text": "Three spin components conflict with one another and with the conserved total. Derive the smallest joint error for an apparatus of given spin, and compare it with the bound without conservation.",
+    "kind": "theory",
+    "builds_on": [
+     "ozawa2002",
+     "busch1986"
+    ]
+   },
+   {
+    "title": "Observe the limit with a small apparatus",
+    "text": "Use a few-spin apparatus with a symmetric interaction and measure how the error changes with its size.",
+    "kind": "experiment",
+    "builds_on": [
+     "ozawa2002"
+    ]
+   }
+  ]
+ },
+ "projective-cost": {
+  "summary": "Costs of joint measurements are a promising open subject.",
+  "directions": [
+   {
+    "title": "Compare the cost of joint and separate measurements",
+    "text": "Compute the energy needed to measure two unsharp qubit observables with one pointer and with two. Find out whether joint measurability lowers the cost.",
+    "kind": "theory",
+    "builds_on": [
+     "guryanova2020",
+     "busch1986"
+    ]
+   },
+   {
+    "title": "Relate cost and speed for a real readout",
+    "text": "Model a dispersive readout with a finite-temperature resonator and plot error against energy and time.",
+    "kind": "computation",
+    "builds_on": [
+     "guryanova2020",
+     "murch2013"
+    ]
+   }
+  ]
+ },
+ "zeno-effect": {
+  "summary": "The case of competing measurements is the interesting one.",
+  "directions": [
+   {
+    "title": "Map the regimes for two watched observables",
+    "text": "Two strong measurements of non-commuting observables cannot both freeze the state. Compute the diffusion of a qubit as the two rates change, and mark the transition from freezing to diffusion.",
+    "kind": "computation",
+    "builds_on": [
+     "itano1990",
+     "hacohen2016"
+    ]
+   },
+   {
+    "title": "Use the effect to implement a joint measurement",
+    "text": "Alternate weak measurements of two observables and find the joint measurement that results in the limit, and whether it can be optimal.",
+    "kind": "theory",
+    "builds_on": [
+     "misra-sudarshan1977",
+     "yu2010"
+    ]
+   }
+  ]
+ },
+ "weak-values": {
+  "summary": "Treat weak measurements as a special case of joint unsharp measurement.",
+  "directions": [
+   {
+    "title": "Place weak measurements on the compatibility boundary",
+    "text": "Write a weak measurement followed by a sharp one as a joint measurement of two unsharp observables, and find when it is optimal.",
+    "kind": "theory",
+    "builds_on": [
+     "aav1988",
+     "yu2010"
+    ]
+   },
+   {
+    "title": "Compare ensemble costs",
+    "text": "For a fixed number of copies, compare weak sequential measurements with randomised sharp ones for estimating several non-commuting observables.",
+    "kind": "computation",
+    "builds_on": [
+     "aav1988",
+     "huang2020"
+    ]
+   }
+  ]
+ },
+ "continuous-trajectories": {
+  "summary": "Detection of two quadratures is already a joint measurement and can be analysed as one.",
+  "directions": [
+   {
+    "title": "Identify the joint measurement behind heterodyne detection",
+    "text": "Integrate the record over time and derive the effective joint measurement of two spin components. Compare its sharpness with the maximum allowed.",
+    "kind": "theory",
+    "builds_on": [
+     "campagne2016",
+     "arthurs-kelly1965"
+    ]
+   },
+   {
+    "title": "Test for deviations from the standard equation",
+    "text": "Fit trajectory data with an added collapse term and report the bound.",
+    "kind": "computation",
+    "builds_on": [
+     "murch2013",
+     "bassi2013"
+    ]
+   }
+  ]
+ },
+ "measurement-in-qft": {
+  "summary": "Joint measurements are the test case that shows what the framework can do.",
+  "directions": [
+   {
+    "title": "Extend the joint distribution to unsharp field observables",
+    "text": "The known result covers commuting observables. Study smeared field amplitudes that do not commute and find the noise that a local probe must add.",
+    "kind": "theory",
+    "builds_on": [
+     "fewster2026",
+     "guhne2023"
+    ]
+   },
+   {
+    "title": "Define compatibility with locality built in",
+    "text": "Call observables locally compatible if a local scheme measures them together. Find commuting observables that are compatible but not locally compatible.",
+    "kind": "theory",
+    "builds_on": [
+     "borsten2021",
+     "heinosaari2016"
+    ]
+   }
+  ]
+ },
+ "projective-simulable": {
+  "summary": "Apply the question to the optimal joint measurements known in the literature.",
+  "directions": [
+   {
+    "title": "Decide which optimal joint measurements need an ancilla",
+    "text": "For two, three and more coplanar qubit observables on the compatibility boundary, test whether the joint measurement can be simulated by projective ones.",
+    "kind": "computation",
+    "builds_on": [
+     "oszmaniec2017",
+     "yu2010",
+     "yoshino2026"
+    ]
+   },
+   {
+    "title": "Find criteria for three qubits or qutrits",
+    "text": "Use symmetry to reduce the problem for measurements invariant under a group.",
+    "kind": "theory",
+    "builds_on": [
+     "oszmaniec2017"
+    ]
+   }
+  ]
+ },
+ "parent-measurement": {
+  "summary": "The definition is a tool. Work belongs on criteria and constructions.",
+  "directions": [
+   {
+    "title": "Keep a catalogue of explicit parent measurements",
+    "text": "Collect the known optimal joint measurements for qubits, unbiased bases and spins in one notation, with code that checks each. No such list exists as far as we know.",
+    "kind": "synthesis",
+    "builds_on": [
+     "guhne2023",
+     "yu2010"
+    ]
+   },
+   {
+    "title": "Study the freedom in the parent",
+    "text": "On the boundary of compatibility the parent is sometimes unique. Find when this holds, since uniqueness allows a device to be certified from its marginals.",
+    "kind": "theory",
+    "builds_on": [
+     "heinosaari2016"
+    ]
+   }
+  ]
+ },
+ "coexistence": {
+  "summary": "A small and well-defined subject that suits a short project.",
+  "directions": [
+   {
+    "title": "Find the largest gap",
+    "text": "Search qutrit observables with three outcomes for the largest difference in noise robustness between the two notions.",
+    "kind": "computation",
+    "builds_on": [
+     "reeb2013",
+     "porto2026lp"
+    ]
+   },
+   {
+    "title": "Demonstrate the gap",
+    "text": "Realise a coexistent pair that is not jointly measurable, with both facts certified from data.",
+    "kind": "experiment",
+    "builds_on": [
+     "reeb2013"
+    ]
+   }
+  ]
+ },
+ "qubit-pairs": {
+  "summary": "Use the solution as a test for methods aimed at harder cases.",
+  "directions": [
+   {
+    "title": "Solve pairs with three outcomes",
+    "text": "Look for a closed condition for two three-outcome qubit observables. Start with the coplanar case, where a geometric condition is claimed.",
+    "kind": "theory",
+    "builds_on": [
+     "yu2010",
+     "yoshino2026"
+    ]
+   },
+   {
+    "title": "Use the condition to benchmark a processor",
+    "text": "Implement the optimal four-outcome measurement with one ancilla and report how close the marginals come to the boundary.",
+    "kind": "experiment",
+    "builds_on": [
+     "yu2010",
+     "mcnulty2023"
+    ]
+   }
+  ]
+ },
+ "qubit-triples": {
+  "summary": "This is a good first problem for work on more than two observables.",
+  "directions": [
+   {
+    "title": "Find the condition with bias",
+    "text": "Bias turns the condition for pairs into a quartic inequality. Derive the dual semidefinite program for three biased observables, solve cases with symmetry exactly, and look for the general form.",
+    "kind": "theory",
+    "builds_on": [
+     "yu-oh2013",
+     "yu2010"
+    ]
+   },
+   {
+    "title": "Map the region of pairwise but not triple compatibility",
+    "text": "Compute the volume of this region over all triples of directions. Find the triple for which it is the largest.",
+    "kind": "computation",
+    "builds_on": [
+     "yu-oh2013",
+     "porto2026lp"
+    ]
+   },
+   {
+    "title": "Measure all three spin components at once",
+    "text": "Implement the eight-outcome joint measurement at the boundary value 1/√3, and compare its errors with separate measurements on split ensembles.",
+    "kind": "experiment",
+    "builds_on": [
+     "yu-oh2013",
+     "ma2017"
+    ]
+   }
+  ]
+ },
+ "coplanar-measurements": {
+  "summary": "This is the most promising recent lead for joint measurement of many observables.",
+  "directions": [
+   {
+    "title": "Check the perimeter law independently",
+    "text": "Generate random coplanar sets, compute their robustness by linear programming, and compare it with 4 divided by the perimeter.",
+    "kind": "computation",
+    "builds_on": [
+     "yoshino2026",
+     "porto2026lp"
+    ]
+   },
+   {
+    "title": "Look for the law in three dimensions",
+    "text": "The perimeter of a convex plane figure is π times its mean width. Test whether a mean width or a zonoid condition gives a necessary or sufficient criterion for Bloch vectors in space.",
+    "kind": "theory",
+    "builds_on": [
+     "yoshino2026",
+     "bluhm2018",
+     "chitambar2026"
+    ]
+   },
+   {
+    "title": "Build the joint device",
+    "text": "Realise the joint measurement for five or more coplanar directions, using path or time-bin encoding for the outcomes.",
+    "kind": "experiment",
+    "builds_on": [
+     "yoshino2026"
+    ]
+   }
+  ]
+ },
+ "all-qubit-measurements": {
+  "summary": "The methods for qubits are now strong enough to try on harder systems.",
+  "directions": [
+   {
+    "title": "Attack the qutrit",
+    "text": "Find the noise at which all generalised measurements of a qutrit become compatible, or bounds that separate it from the projective value.",
+    "kind": "theory",
+    "builds_on": [
+     "renner2024",
+     "zhang-chitambar2024"
+    ]
+   },
+   {
+    "title": "Treat noise that shifts the mixed state",
+    "text": "For non-unital channels only a sufficient condition is claimed. Test how far it is from the numerical boundary for amplitude damping.",
+    "kind": "theory",
+    "builds_on": [
+     "zhang2026unital"
+    ]
+   }
+  ]
+ },
+ "measurement-structures": {
+  "summary": "The perimeter law makes systematic searches possible for coplanar measurements.",
+  "directions": [
+   {
+    "title": "Use the perimeter law to enumerate patterns",
+    "text": "With an exact condition for coplanar measurements, compute all patterns that up to six measurements can produce in a plane, and list those that are missing.",
+    "kind": "computation",
+    "builds_on": [
+     "yoshino2026",
+     "andrejic2020"
+    ]
+   },
+   {
+    "title": "Look for a pattern that a qubit cannot realise",
+    "text": "The set of qubit measurements has few parameters, while the number of patterns grows very fast with the number of observables. A counting argument should bound the number of realisable patterns.",
+    "kind": "theory",
+    "builds_on": [
+     "kunjwal2014",
+     "andrejic2020"
+    ]
+   },
+   {
+    "title": "Bound the dimension that is needed",
+    "text": "Improve the dimension in the general construction and prove a lower bound for some family.",
+    "kind": "theory",
+    "builds_on": [
+     "kunjwal2014"
+    ]
+   }
+  ]
+ },
+ "deciding-compatibility": {
+  "summary": "Better algorithms would help almost every other question in this branch.",
+  "directions": [
+   {
+    "title": "Use symmetry to reduce the program",
+    "text": "Measurements related by a group allow a symmetric parent. Write a tool that takes the group and returns the reduced program, and test it on unbiased bases and on Pauli observables.",
+    "kind": "computation",
+    "builds_on": [
+     "porto2026lp",
+     "nechita2026"
+    ]
+   },
+   {
+    "title": "Settle the complexity",
+    "text": "Find out whether deciding compatibility of many two-outcome measurements is hard when they are given as explicit matrices. The link to spectrahedral inclusion suggests a route.",
+    "kind": "theory",
+    "builds_on": [
+     "bluhm2018"
+    ]
+   },
+   {
+    "title": "Publish an open benchmark",
+    "text": "Collect sets of measurements with known robustness, and compare the available methods for accuracy and time.",
+    "kind": "synthesis",
+    "builds_on": [
+     "porto2026lp",
+     "bavaresco2017"
+    ]
+   }
+  ]
+ },
+ "robustness-measures": {
+  "summary": "Choose the measure by the task and say so.",
+  "directions": [
+   {
+    "title": "Match measures with estimation tasks",
+    "text": "Find the measure that gives the sample cost of estimating a given set of observables by a joint measurement, in place of state discrimination.",
+    "kind": "theory",
+    "builds_on": [
+     "skrzypczyk2019",
+     "mcnulty2023"
+    ]
+   },
+   {
+    "title": "Test the ranking with two states",
+    "text": "Compare a pair of unbiased bases with the pair claimed to be the most incompatible for two test states, using a photonic qubit.",
+    "kind": "experiment",
+    "builds_on": [
+     "sudo2026"
+    ]
+   }
+  ]
+ },
+ "most-incompatible": {
+  "summary": "The new technique is concrete and can be pushed further.",
+  "directions": [
+   {
+    "title": "Solve five and seven measurements",
+    "text": "Apply the cut polytope method to the missing numbers. The number of facets grows quickly, so begin with configurations found by numerical search.",
+    "kind": "theory",
+    "builds_on": [
+     "nechita2026"
+    ]
+   },
+   {
+    "title": "Find candidates numerically up to twenty",
+    "text": "Use linear programs inside a search over directions, and publish the best sets with their robustness.",
+    "kind": "computation",
+    "builds_on": [
+     "porto2026lp",
+     "nechita2026"
+    ]
+   },
+   {
+    "title": "Study the limit of many measurements",
+    "text": "The robustness must approach one half. Find how fast, and which arrangements approach it slowest.",
+    "kind": "theory",
+    "builds_on": [
+     "nechita2026",
+     "renner2024"
+    ]
+   }
+  ]
+ },
+ "unbiased-bases": {
+  "summary": "Incompatibility may be a new tool for old questions about unbiased bases.",
+  "directions": [
+   {
+    "title": "Use incompatibility to study dimension six",
+    "text": "Compute the robustness of the known triples of bases in dimension six, and of approximate quadruples. Look for a value that a fourth basis would need and cannot reach.",
+    "kind": "computation",
+    "builds_on": [
+     "designolle-mub2019"
+    ]
+   },
+   {
+    "title": "Explain the inequivalent sets",
+    "text": "Relate the robustness of k bases to the triple products of their vectors, and find which sets are extremal.",
+    "kind": "theory",
+    "builds_on": [
+     "designolle-mub2019",
+     "zhu2015"
+    ]
+   }
+  ]
+ },
+ "higher-dimensions": {
+  "summary": "Structure is the key. General criteria can wait.",
+  "directions": [
+   {
+    "title": "Solve Pauli observables on n qubits",
+    "text": "The commutation graph of a set of Pauli observables should determine much of its robustness. Express the critical noise through graph invariants, and test it on small graphs.",
+    "kind": "theory",
+    "builds_on": [
+     "bluhm2018",
+     "king2025",
+     "mcnulty2023"
+    ]
+   },
+   {
+    "title": "Compare necessary conditions",
+    "text": "For random sets in dimensions three to eight, measure how far the known necessary and sufficient conditions are apart.",
+    "kind": "computation",
+    "builds_on": [
+     "zhu2015",
+     "porto2026lp"
+    ]
+   },
+   {
+    "title": "Find the generic behaviour",
+    "text": "Determine the typical robustness of g random projective measurements in dimension d. Random matrix theory should give the limit of large d.",
+    "kind": "theory",
+    "builds_on": [
+     "bluhm2018"
+    ]
+   }
+  ]
+ },
+ "steering-equivalence": {
+  "summary": "Use the map to import results in both directions.",
+  "directions": [
+   {
+    "title": "Define compatibility for several untrusted parties",
+    "text": "Find the property of two sets of measurements that is equivalent to genuine three-party steering with two uncharacterised parties.",
+    "kind": "theory",
+    "builds_on": [
+     "porto2026steer",
+     "uola2015"
+    ]
+   },
+   {
+    "title": "Certify a joint device by steering",
+    "text": "Use steering tests to show that a set of measurements lies just inside or just outside the compatible region, without trusting the device.",
+    "kind": "experiment",
+    "builds_on": [
+     "uola2015",
+     "yoshino2026"
+    ]
+   }
+  ]
+ },
+ "bell-not-equivalent": {
+  "summary": "Look for the extra ingredient that turns incompatibility into nonlocality.",
+  "directions": [
+   {
+    "title": "Characterise the local incompatible sets for coplanar measurements",
+    "text": "In a plane the compatible region is claimed to be known exactly. Compute the region of Bell-local sets and describe the gap.",
+    "kind": "computation",
+    "builds_on": [
+     "bene2018",
+     "yoshino2026"
+    ]
+   },
+   {
+    "title": "Test for activation with several copies",
+    "text": "Two copies of an incompatibility-breaking channel can preserve incompatibility. Ask whether sets that are always local become useful when used in parallel.",
+    "kind": "theory",
+    "builds_on": [
+     "hirsch2018",
+     "chitambar2026"
+    ]
+   }
+  ]
+ },
+ "contextuality-incompatibility": {
+  "summary": "The measurement problem and joint measurability can learn from each other here.",
+  "directions": [
+   {
+    "title": "Extend the graph theorem to unsharp measurements",
+    "text": "Replace the graph by the full pattern of compatible subsets, and find which patterns allow contextuality for generalised measurements.",
+    "kind": "theory",
+    "builds_on": [
+     "xu-cabello2019",
+     "kunjwal2014"
+    ]
+   },
+   {
+    "title": "Relate the degree of contextuality to noise",
+    "text": "For three qubit observables, compute the violation as a function of sharpness between 1/√3 and 1/√2, and identify the best triple.",
+    "kind": "computation",
+    "builds_on": [
+     "yu-oh2013",
+     "tavakoli2020"
+    ]
+   }
+  ]
+ },
+ "incompatibility-channels": {
+  "summary": "A fast-moving subject. Check first, then extend.",
+  "directions": [
+   {
+    "title": "Verify the activation numerically",
+    "text": "Construct the measurements on two qubits that remain incompatible, and confirm with a semidefinite program that no parent exists.",
+    "kind": "computation",
+    "builds_on": [
+     "chitambar2026",
+     "porto2026lp"
+    ]
+   },
+   {
+    "title": "Relate the decay of incompatibility to the emergence of classical facts",
+    "text": "Compute the time at which decoherence makes all measurements of a qubit compatible, and compare it with the time at which the environment holds redundant records.",
+    "kind": "theory",
+    "builds_on": [
+     "zurek2009",
+     "zhang2026unital"
+    ]
+   }
+  ]
+ },
+ "multicopy-compatibility": {
+  "summary": "A young subject with clear small problems.",
+  "directions": [
+   {
+    "title": "Find the threshold for n parallel copies",
+    "text": "For three orthogonal spin components, find the largest common sharpness on n parallel copies. Symmetry reduces the problem to the symmetric subspace. Study how fast it approaches one.",
+    "kind": "theory",
+    "builds_on": [
+     "patra2026",
+     "agarwal2026"
+    ]
+   },
+   {
+    "title": "Mix parallel and antiparallel copies",
+    "text": "For a total of n spins, compute which number of flipped spins allows the sharpest joint measurement of a given set of observables.",
+    "kind": "computation",
+    "builds_on": [
+     "agarwal2026"
+    ]
+   },
+   {
+    "title": "Demonstrate the exact joint prediction",
+    "text": "Prepare antiparallel polarisation pairs and perform the entangled measurement. Report the error for all three components, including the effect of imperfect flips.",
+    "kind": "experiment",
+    "builds_on": [
+     "patra2026",
+     "hou2018"
+    ]
+   }
+  ]
+ },
+ "preparation-vs-measurement": {
+  "summary": "Clear teaching material would have a lasting effect.",
+  "directions": [
+   {
+    "title": "Write a lesson with one experiment for each kind",
+    "text": "Use polarised light to show the spread of separate measurements and the error of a joint one side by side, with the same two observables.",
+    "kind": "synthesis",
+    "builds_on": [
+     "robertson1929",
+     "ringbauer2014"
+    ]
+   },
+   {
+    "title": "Compare the two bounds for spin",
+    "text": "Plot the preparation and measurement bounds for all three spin components as the spin grows, and show where they coincide.",
+    "kind": "computation",
+    "builds_on": [
+     "dammeier2015"
+    ]
+   }
+  ]
+ },
+ "error-disturbance": {
+  "summary": "Extend the tight relations beyond pairs.",
+  "directions": [
+   {
+    "title": "Derive a tight relation for three spin components",
+    "text": "Find the optimal trade-off among three errors for a given qubit state. Begin with orthogonal components and pure states.",
+    "kind": "theory",
+    "builds_on": [
+     "branciard2013",
+     "cai2026three"
+    ]
+   },
+   {
+    "title": "Translate between definitions",
+    "text": "For qubits, express each definition of error through the parameters of the measuring device, and give a table that tells an experimenter which relation to use.",
+    "kind": "synthesis",
+    "builds_on": [
+     "ozawa2003",
+     "blw2013"
+    ]
+   }
+  ]
+ },
+ "arthurs-kelly": {
+  "summary": "The step from two to many observables is natural for continuous variables as well.",
+  "directions": [
+   {
+    "title": "Measure three quadratures together",
+    "text": "Position, momentum and their combined quadrature have a known preparation bound. Derive the smallest noise of a joint measurement of all three and check whether heterodyne detection reaches it.",
+    "kind": "theory",
+    "builds_on": [
+     "kechrimparis2014",
+     "blw2013"
+    ]
+   },
+   {
+    "title": "Test it with light",
+    "text": "Split a coherent or squeezed state on a three-way splitter and measure three quadratures 120° apart.",
+    "kind": "experiment",
+    "builds_on": [
+     "kechrimparis2014"
+    ]
+   }
+  ]
+ },
+ "binary-error-tradeoffs": {
+  "summary": "The results are precise enough to check and to extend.",
+  "directions": [
+   {
+    "title": "Check the surface for three observables",
+    "text": "Minimise weighted errors by semidefinite programming for random weights and angles, and compare with the claimed surface.",
+    "kind": "computation",
+    "builds_on": [
+     "cai2026three",
+     "porto2026lp"
+    ]
+   },
+   {
+    "title": "Solve three oblique spin directions",
+    "text": "Remove the condition that two pairs anticommute. The known condition for joint measurability of three unbiased observables fixes the allowed region.",
+    "kind": "theory",
+    "builds_on": [
+     "cai2026three",
+     "yu-oh2013"
+    ]
+   },
+   {
+    "title": "Test the advantage of coupling two copies of a block",
+    "text": "Realise the measurement that couples the copies and show the lower third error on an entangled input.",
+    "kind": "experiment",
+    "builds_on": [
+     "cai2026three"
+    ]
+   }
+  ]
+ },
+ "entropic-many": {
+  "summary": "Compute first, then look for structure.",
+  "directions": [
+   {
+    "title": "Relate entropic bounds to joint measurability",
+    "text": "If a set is compatible at noise level η, the entropies of its members are constrained by one parent. Derive the resulting bound and compare it with the best known ones.",
+    "kind": "theory",
+    "builds_on": [
+     "coles2017",
+     "guhne2023"
+    ]
+   },
+   {
+    "title": "Compute certified bounds for small sets",
+    "text": "For three to five observables in dimensions up to five, compute upper and lower bounds on the least total entropy and publish the table.",
+    "kind": "computation",
+    "builds_on": [
+     "dammeier2015"
+    ]
+   }
+  ]
+ },
+ "holevo-bound": {
+  "summary": "The finite case is where the work is.",
+  "directions": [
+   {
+    "title": "Treat many parameters",
+    "text": "Trade-off relations are mostly for pairs of parameters. Derive one for n parameters that is not a sum over pairs, using joint measurability of n observables.",
+    "kind": "theory",
+    "builds_on": [
+     "lu-wang2021",
+     "ragy2016"
+    ]
+   },
+   {
+    "title": "Bound the loss for sensor networks",
+    "text": "Compute the price of incompatibility for field gradients measured by several spins, and find the arrangement that removes it.",
+    "kind": "computation",
+    "builds_on": [
+     "holevo1973",
+     "conlon2021"
+    ]
+   }
+  ]
+ },
+ "finite-copy-gap": {
+  "summary": "Practical questions concern two, three or four copies.",
+  "directions": [
+   {
+    "title": "Find the gain from the first few copies",
+    "text": "For the three components of a qubit’s Bloch vector, compute the best precision with one to five copies measured together, and fit the rate of approach.",
+    "kind": "computation",
+    "builds_on": [
+     "conlon2022gap",
+     "conlon2021"
+    ]
+   },
+   {
+    "title": "Settle states of low rank",
+    "text": "Classify the rank-deficient states for which a finite number of copies is enough.",
+    "kind": "theory",
+    "builds_on": [
+     "conlon2022gap"
+    ]
+   }
+  ]
+ },
+ "optimal-estimation-measurements": {
+  "summary": "Go from bounds to devices.",
+  "directions": [
+   {
+    "title": "Compare the algorithms on common problems",
+    "text": "Collect ten small estimation problems with known answers. Compare the new algorithm with simple alternating optimisation for accuracy, speed and number of outcomes.",
+    "kind": "computation",
+    "builds_on": [
+     "liu-nurdin2026",
+     "conlon2021"
+    ]
+   },
+   {
+    "title": "Limit the circuit instead of the measurement",
+    "text": "Search only over circuits with few entangling gates, and plot precision against depth with realistic noise.",
+    "kind": "computation",
+    "builds_on": [
+     "liu-nurdin2026",
+     "conlon2023"
+    ]
+   },
+   {
+    "title": "Decide when the bound is reached",
+    "text": "Find a condition on the optimal solution of the convex problem that guarantees a physical measurement with the same error.",
+    "kind": "theory",
+    "builds_on": [
+     "conlon2021",
+     "liu-nurdin2026"
+    ]
+   }
+  ]
+ },
+ "collective-measurements": {
+  "summary": "The effect is clear. Show that it is useful.",
+  "directions": [
+   {
+    "title": "Go to four or more copies",
+    "text": "Use a trapped-ion or superconducting processor to perform the symmetric measurement on four copies, and find where noise cancels the gain.",
+    "kind": "experiment",
+    "builds_on": [
+     "yung2026",
+     "massar-popescu1995"
+    ]
+   },
+   {
+    "title": "Use collective measurement in a sensor",
+    "text": "Estimate a three-component magnetic field with pairs of spins and compare the time needed with the best separate strategy, including preparation and readout.",
+    "kind": "experiment",
+    "builds_on": [
+     "hou2020",
+     "conlon2023"
+    ]
+   }
+  ]
+ },
+ "simultaneous-monitoring": {
+  "summary": "This is the point at which experiments on collapse and on joint measurement meet.",
+  "directions": [
+   {
+    "title": "Monitor all three spin components",
+    "text": "Add a third readout channel. At equal rates the state should diffuse evenly over the sphere. Check whether the integrated record reaches the optimal sharpness of 1/√3.",
+    "kind": "experiment",
+    "builds_on": [
+     "hacohen2016",
+     "yu-oh2013"
+    ]
+   },
+   {
+    "title": "Derive the joint measurement of a long record",
+    "text": "Integrate the equations for n observables with given rates, and find the effective joint measurement as a function of time. Compare it with the compatibility bound.",
+    "kind": "theory",
+    "builds_on": [
+     "hacohen2016",
+     "campagne2016"
+    ]
+   },
+   {
+    "title": "Look for transitions with many qubits",
+    "text": "Simulate a chain in which competing sets of observables are monitored, and follow how entanglement depends on the ratio of the rates.",
+    "kind": "computation",
+    "builds_on": [
+     "hacohen2016"
+    ]
+   }
+  ]
+ },
+ "classical-shadows": {
+  "summary": "Read shadow methods as joint measurements and ask whether they are optimal.",
+  "directions": [
+   {
+    "title": "Find the best parent for a given set of observables",
+    "text": "Shadows use a fixed random ensemble. For a set of Pauli observables, compute the parent measurement with the least noise and compare it with local shadows.",
+    "kind": "theory",
+    "builds_on": [
+     "huang2020",
+     "guhne2023"
+    ]
+   },
+   {
+    "title": "Compare strategies on one Hamiltonian",
+    "text": "For a small molecule, compare grouping, shadows and joint measurement at equal numbers of copies and equal circuit depth.",
+    "kind": "computation",
+    "builds_on": [
+     "zhao2020",
+     "mcnulty2023",
+     "huang2020"
+    ]
+   }
+  ]
+ },
+ "two-copy-learning": {
+  "summary": "The counterexample shows where the difficulty is.",
+  "directions": [
+   {
+    "title": "Find a replacement for the disproved conjecture",
+    "text": "The counterexamples are built by products of graphs. Decide whether excluding such structure, or allowing three copies, restores an efficient protocol.",
+    "kind": "theory",
+    "builds_on": [
+     "stempin2026",
+     "king2025"
+    ]
+   },
+   {
+    "title": "Map which physical sets are easy",
+    "text": "Compute the commutation graphs of common lattice and molecular Hamiltonians and test the colouring bound on them.",
+    "kind": "computation",
+    "builds_on": [
+     "king2025"
+    ]
+   }
+  ]
+ },
+ "fermionic-joint": {
+  "summary": "This is the clearest practical use of joint measurability.",
+  "directions": [
+   {
+    "title": "Tailor the joint measurement to the Hamiltonian",
+    "text": "Give more sharpness to the terms with large coefficients. Optimise the parent within a family of shallow circuits and report the number of shots for small molecules.",
+    "kind": "computation",
+    "builds_on": [
+     "mcnulty2023",
+     "majsak2025"
+    ]
+   },
+   {
+    "title": "Use symmetry of the state",
+    "text": "When particle number is fixed, some observables become easier to combine. Find the optimal noise in a fixed sector.",
+    "kind": "theory",
+    "builds_on": [
+     "mcnulty2025",
+     "king2025"
+    ]
+   },
+   {
+    "title": "Run it on hardware",
+    "text": "Compare the fermionic joint measurement with fermionic shadows on the same device, with the same error mitigation.",
+    "kind": "experiment",
+    "builds_on": [
+     "majsak2025"
+    ]
+   }
+  ]
+ },
+ "tomography-tcopy": {
+  "summary": "Fill the space between all observables and a few.",
+  "directions": [
+   {
+    "title": "Interpolate between tomography and shadows",
+    "text": "For M observables and t copies per measurement, find how the number of samples depends on both.",
+    "kind": "theory",
+    "builds_on": [
+     "nayak2026",
+     "huang2020",
+     "chen2022memory"
+    ]
+   },
+   {
+    "title": "Test the square-root law",
+    "text": "Simulate the proposed measurement for small d and t and compare the constant with that of separate measurements.",
+    "kind": "computation",
+    "builds_on": [
+     "nayak2026"
+    ]
+   }
+  ]
+ },
+ "partial-joint-measurability": {
+  "summary": "Here incompatibility has a direct practical meaning.",
+  "directions": [
+   {
+    "title": "Compute thresholds for coplanar measurements",
+    "text": "For n evenly spaced qubit measurements in a plane, find the efficiency at which they become partially jointly measurable, and compare it with the threshold for full joint measurability.",
+    "kind": "computation",
+    "builds_on": [
+     "lobo2026",
+     "yoshino2026"
+    ]
+   },
+   {
+    "title": "Audit the use of postselection",
+    "text": "List experiments that discard rounds without a detection, and check whether their efficiency lies above the threshold.",
+    "kind": "synthesis",
+    "builds_on": [
+     "lobo2026",
+     "masini2024"
+    ]
+   }
+  ]
+ }
+}

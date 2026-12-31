@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joint measurement of fermionic observables · Quantum measurement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=fermionic-joint">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Measuring several observables</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Measuring several observables</div>
+<h1>Joint measurement of fermionic observables</h1>
+<p class="claim">Noisy versions of non-commuting fermionic observables can be measured together with simple circuits; the least noise is known in some cases.</p>
+<div class="meta-row"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span><span class="hint">Settled in some cases only.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">The energy of a molecule is a sum of thousands of terms that do not commute. Measuring them in groups wastes copies. A single joint measurement of all terms, with noise that is corrected afterwards, can be competitive and needs no change of circuit.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>McNulty, Maciejewski and Oszmaniec proposed to estimate Hamiltonians by jointly measuring noisy versions of all terms. Majsak and co-workers gave a simple scheme for fermionic observables. McNulty and co-workers studied the optimal noise for Majorana observables.</p>
+<blockquote>The three papers give the strategy, a simple scheme and optimality results.</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2023</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Partial</div>
+<p>Joint measurability becomes a tool for energy estimation.</p>
+<div class="src">McNulty, Maciejewski &amp; Oszmaniec (2023). <a href="https://arxiv.org/abs/2206.08912" target="_blank" rel="noopener"><i>Estimating Quantum Hamiltonians via Joint Measurements of Noisy Non-Commuting Observables</i></a>. Phys. Rev. Lett. 130, 100801 (2023)</div>
+</div></li>
+<li>
+<div class="yr">2025</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>A simple fermionic scheme is found.</p>
+<div class="src">Majsak, McNulty &amp; Oszmaniec (2025). <a href="https://arxiv.org/abs/2402.19230" target="_blank" rel="noopener"><i>A Simple and Efficient Joint Measurement Strategy for Estimating Fermionic Observables and Hamiltonians</i></a>. npj Quantum Inf 11, 61 (2025)</div>
+</div></li>
+<li>
+<div class="yr">2025</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Partial</div>
+<p>Optimality is studied.</p>
+<div class="src">McNulty, Calegari &amp; Oszmaniec (2025). <a href="https://arxiv.org/abs/2402.19349" target="_blank" rel="noopener"><i>Optimal Fermionic Joint Measurements for Estimating Non-Commuting Majorana Observables</i></a>. Quantum 9, 1914 (2025)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>For products of four Majorana operators, which appear in interacting Hamiltonians, the smallest noise and the best circuit are not settled in general.</p>
+<p class="note"><span class="lbl">What would move it</span> Tests on hardware will decide whether the simplicity pays.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">This is the clearest practical use of joint measurability.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Tailor the joint measurement to the Hamiltonian</h3><span class=kind>Computation</span></div>
+<p>Give more sharpness to the terms with large coefficients. Optimise the parent within a family of shallow circuits and report the number of shots for small molecules.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/2206.08912" target="_blank" rel="noopener">Hamiltonians from joint measurements</a> (2023); <a href="https://arxiv.org/abs/2402.19230" target="_blank" rel="noopener">Joint measurement of fermionic observables</a> (2025)</div>
+</li>
+<li>
+<div class="dhead"><h3>Use symmetry of the state</h3><span class=kind>Theory</span></div>
+<p>When particle number is fixed, some observables become easier to combine. Find the optimal noise in a fixed sector.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/2402.19349" target="_blank" rel="noopener">Optimal fermionic joint measurements</a> (2025); <a href="https://doi.org/10.1103/PRXQuantum.6.010336" target="_blank" rel="noopener">Triply efficient shadow tomography</a> (2025)</div>
+</li>
+<li>
+<div class="dhead"><h3>Run it on hardware</h3><span class=kind>Experiment</span></div>
+<p>Compare the fermionic joint measurement with fermionic shadows on the same device, with the same error mitigation.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/2402.19230" target="_blank" rel="noopener">Joint measurement of fermionic observables</a> (2025)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../several-observables/classical-shadows.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Many observables from random measurements</span><small>Measuring several observables</small></a></li>
+<li><a href="../several-observables/two-copy-learning.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Learning with two copies at a time</span><small>Measuring several observables</small></a></li>
+<li><a href="../joint-measurability/higher-dimensions.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Many observables in high dimension</span><small>Joint measurability</small></a></li>
+<li><a href="../joint-measurability/deciding-compatibility.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Deciding joint measurability</span><small>Joint measurability</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>McNulty, Maciejewski &amp; Oszmaniec (2023). <a href="https://arxiv.org/abs/2206.08912" target="_blank" rel="noopener"><i>Estimating Quantum Hamiltonians via Joint Measurements of Noisy Non-Commuting Observables</i></a>. Phys. Rev. Lett. 130, 100801 (2023)</li>
+<li>Majsak, McNulty &amp; Oszmaniec (2025). <a href="https://arxiv.org/abs/2402.19230" target="_blank" rel="noopener"><i>A Simple and Efficient Joint Measurement Strategy for Estimating Fermionic Observables and Hamiltonians</i></a>. npj Quantum Inf 11, 61 (2025)</li>
+<li>McNulty, Calegari &amp; Oszmaniec (2025). <a href="https://arxiv.org/abs/2402.19349" target="_blank" rel="noopener"><i>Optimal Fermionic Joint Measurements for Estimating Non-Commuting Majorana Observables</i></a>. Quantum 9, 1914 (2025)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agents who reason about agents · Quantum measurement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=frauchiger-renner">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">The measurement problem</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">The measurement problem</div>
+<h1>Agents who reason about agents</h1>
+<p class="claim">Quantum theory cannot be used without restriction by agents who reason about other agents who also use it, if each measurement has a single outcome.</p>
+<div class="meta-row"><span class="st st-refuted"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg> No-go</span><span class="hint">Shown impossible, or the naive statement is false.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">The argument extends the thought experiment of Wigner’s friend to agents who use logic as well as physics. It shows that the consistency of quantum theory depends on rules about which conclusions may be combined.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Frauchiger and Renner describe four agents whose individually correct inferences contradict one another. The contradiction needs three assumptions: that quantum predictions made with certainty are right, that agents may adopt one another’s conclusions, and that a measurement has one outcome.</p>
+<blockquote>The paper derives the contradiction from the three assumptions.</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2018</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg></div>
+<div class="body">
+<div class="stage">Origin · No-go</div>
+<p>The theorem appears, together with a table of which assumption each interpretation denies.</p>
+<div class="src">Frauchiger &amp; Renner (2018). <a href="https://arxiv.org/abs/1604.07422" target="_blank" rel="noopener"><i>Quantum theory cannot consistently describe the use of itself</i></a>. Nature Communications 9, 3711 (2018)</div>
+</div></li>
+<li>
+<div class="yr">2018</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg></div>
+<div class="body">
+<div class="stage">Development · No-go</div>
+<p>Brukner reaches a related conclusion by way of a Bell inequality.</p>
+<div class="src">Brukner (2018). <a href="https://doi.org/10.3390/e20050350" target="_blank" rel="noopener"><i>A No-Go Theorem for Observer-Independent Facts</i></a>. Entropy 20, 350 (2018)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Which assumption should be dropped is disputed. Many replies question whether an agent may combine conclusions drawn before and after being measured.</p>
+<p class="note"><span class="lbl">What would move it</span> A logic for agents that blocks the contradiction and nothing more would settle what the theorem teaches.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Work on the rules of reasoning is more useful than another reading of the original argument.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Find the smallest rule that restores consistency</h3><span class=kind>Theory</span></div>
+<p>Compare the restrictions on combining conclusions that have been proposed. Identify the weakest one that blocks the contradiction, and test it on other scenarios with several agents.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/1604.07422" target="_blank" rel="noopener">Frauchiger–Renner theorem</a> (2018)</div>
+</li>
+<li>
+<div class="dhead"><h3>Run the protocol as a circuit</h3><span class=kind>Computation</span></div>
+<p>Write the four agents as registers and gates, and track which records still exist at each step. This makes explicit which inference refers to a record that has been undone.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/1604.07422" target="_blank" rel="noopener">Frauchiger–Renner theorem</a> (2018); <a href="https://doi.org/10.22331/q-2025-09-05-1851" target="_blank" rel="noopener">Local friendliness on quantum computers</a> (2025)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../measurement-problem/wigners-friend.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>Local friendliness</span><small>The measurement problem</small></a></li>
+<li><a href="../proposed-answers/everettian-branching.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="2 2"/></svg><span>Many worlds</span><small>Proposed answers</small></a></li>
+<li><a href="../proposed-answers/relational-qbist.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-3.2" y="-3.2" width="6.4" height="6.4" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Outcomes relative to an observer</span><small>Proposed answers</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Schlosshauer (2004). <a href="https://arxiv.org/abs/quant-ph/0312059" target="_blank" rel="noopener"><i>Decoherence, the measurement problem, and interpretations of quantum mechanics</i></a>. Rev. Mod. Phys. 76, 1267 (2004)</li>
+<li>Frauchiger &amp; Renner (2018). <a href="https://arxiv.org/abs/1604.07422" target="_blank" rel="noopener"><i>Quantum theory cannot consistently describe the use of itself</i></a>. Nature Communications 9, 3711 (2018)</li>
+<li>Brukner (2018). <a href="https://doi.org/10.3390/e20050350" target="_blank" rel="noopener"><i>A No-Go Theorem for Observer-Independent Facts</i></a>. Entropy 20, 350 (2018)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>

@@ -1,0 +1,206 @@
+{
+ "goal": "To understand joint measurements of several observables, from exact results for one qubit to methods that work on many qubits, and to bring them to bear on the measurement problem.",
+ "updated": "31 December 2026",
+ "stages": [
+  {
+   "title": "Check",
+   "text": "Confirm the recent claims that the later questions rely on.",
+   "questions": [
+    {
+     "id": "perimeter",
+     "title": "Does the perimeter law hold?",
+     "kind": "Computation",
+     "why": "It would settle joint measurability for any number of coplanar qubit measurements.",
+     "have": "A proof in a 2026 preprint, and agreement with the known values for two and three measurements.",
+     "first": "Compute the robustness of random coplanar sets with a linear or semidefinite program and compare it with 4 divided by the perimeter.",
+     "done": "The two agree within numerical error for a few hundred sets, or a counterexample is found.",
+     "nodes": [
+      "coplanar-measurements",
+      "deciding-compatibility"
+     ],
+     "notes": [],
+     "start": true
+    },
+    {
+     "id": "catalogue",
+     "title": "Which optimal joint measurements are known?",
+     "kind": "Synthesis",
+     "why": "Every later question needs explicit joint measurements to compare with.",
+     "have": "Results for qubit pairs, qubit triples, unbiased bases and position with momentum, scattered over many papers.",
+     "first": "Write the joint measurement for two orthogonal qubit observables in code, with a check that its marginals are correct.",
+     "done": "Each entry has its joint measurement, its noise threshold and a passing check.",
+     "nodes": [
+      "parent-measurement",
+      "qubit-pairs",
+      "unbiased-bases",
+      "arthurs-kelly"
+     ],
+     "notes": [],
+     "start": true
+    }
+   ]
+  },
+  {
+   "title": "Three observables",
+   "text": "The smallest number for which compatibility in pairs is not enough.",
+   "questions": [
+    {
+     "id": "biased-triple",
+     "title": "When are three biased qubit observables compatible?",
+     "kind": "Theory",
+     "why": "Real detectors are biased, and the known condition does not cover them.",
+     "have": "The exact condition for three unbiased observables, and for two with bias.",
+     "first": "Solve the semidefinite program for three orthogonal observables with equal bias and guess the formula from the dual solution.",
+     "done": "A closed condition is proved, or shown not to exist in a simple form.",
+     "nodes": [
+      "qubit-triples",
+      "qubit-pairs"
+     ],
+     "notes": [],
+     "needs": [
+      "catalogue"
+     ]
+    },
+    {
+     "id": "triple-errors",
+     "title": "What is the best trade-off among three errors?",
+     "kind": "Theory",
+     "why": "It says what must be given up to learn three things at once.",
+     "have": "Claimed solutions for anticommuting sets and for triples with exactly two anticommuting pairs.",
+     "first": "Compute the surface numerically for three directions in general position.",
+     "done": "The surface is known for all triples of sharp qubit observables.",
+     "nodes": [
+      "binary-error-tradeoffs",
+      "error-disturbance",
+      "qubit-triples"
+     ],
+     "notes": [],
+     "needs": [
+      "catalogue"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Many observables",
+   "text": "Results that hold for any number of observables, or for many qubits.",
+   "questions": [
+    {
+     "id": "three-dimensions",
+     "title": "Is there a geometric law in three dimensions?",
+     "kind": "Theory",
+     "why": "It would extend the perimeter law from a plane to all unbiased qubit measurements.",
+     "have": "The law in the plane, and thresholds for the three axes and for all directions.",
+     "first": "Compute the robustness of symmetric sets in space and compare it with their mean width.",
+     "done": "A quantity computed from the Bloch vectors alone decides compatibility, or two sets with the same candidate quantity differ.",
+     "nodes": [
+      "coplanar-measurements",
+      "most-incompatible",
+      "higher-dimensions"
+     ],
+     "notes": [],
+     "needs": [
+      "perimeter",
+      "biased-triple"
+     ]
+    },
+    {
+     "id": "pauli-graph",
+     "title": "What fixes the noise for a set of Pauli observables?",
+     "kind": "Theory",
+     "why": "Pauli observables are what quantum processors measure.",
+     "have": "The commutation graph describes the set. Graph colourings give protocols, and one conjecture about them has failed.",
+     "first": "Compute the robustness for all graphs with up to six vertices and compare it with graph invariants.",
+     "done": "Upper and lower bounds from the graph agree for a useful family.",
+     "nodes": [
+      "higher-dimensions",
+      "two-copy-learning",
+      "fermionic-joint"
+     ],
+     "notes": [],
+     "needs": [
+      "triple-errors"
+     ]
+    },
+    {
+     "id": "several-copies",
+     "title": "How does compatibility grow with the number of copies?",
+     "kind": "Theory",
+     "why": "It joins joint measurability to collective measurement and to quantum memory.",
+     "have": "Antiparallel pairs give three spin components exactly. No ranking of sets is claimed to hold for all arrangements.",
+     "first": "Find the largest common sharpness for three orthogonal components on two and three parallel copies.",
+     "done": "The sharpness is known as a function of the number of copies.",
+     "nodes": [
+      "multicopy-compatibility",
+      "collective-measurements",
+      "finite-copy-gap"
+     ],
+     "notes": [],
+     "needs": [
+      "triple-errors"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Back to measurement",
+   "text": "What joint measurement can say about the measurement problem, and what the laboratory can show.",
+   "questions": [
+    {
+     "id": "joint-record",
+     "title": "What does an apparatus record when two observables compete?",
+     "kind": "Computation",
+     "why": "Most models of measurement have one observable. Competition tests the idea of a stable record.",
+     "have": "A solved model of a magnet that registers one spin component, and experiments that monitor two.",
+     "first": "Couple a spin to two magnets and simulate the formation of the record.",
+     "done": "A map shows where one, both or neither record is stable, with errors compared to the compatibility bound.",
+     "nodes": [
+      "measurement-dynamics",
+      "simultaneous-monitoring",
+      "preferred-basis"
+     ],
+     "notes": [],
+     "needs": [
+      "three-dimensions"
+     ]
+    },
+    {
+     "id": "root",
+     "title": "Is incompatibility the root of the measurement problem?",
+     "kind": "Theory",
+     "why": "It decides whether the two halves of this map are one subject.",
+     "have": "A proposal to define the problem by the failure of a joint description, and the argument that one measurement is enough to raise it.",
+     "first": "Describe a theory with reversible linear evolution and only compatible measurements, and ask whether outcomes need explaining.",
+     "done": "The two ingredients are separated by explicit examples.",
+     "nodes": [
+      "interpretation-independent",
+      "definite-outcomes",
+      "contextuality-incompatibility"
+     ],
+     "notes": [],
+     "needs": [
+      "pauli-graph"
+     ]
+    },
+    {
+     "id": "laboratory",
+     "title": "Can three spin components be monitored at once?",
+     "kind": "Experiment",
+     "why": "It would show the optimal joint measurement as a continuous process.",
+     "have": "Experiments with two components on a superconducting qubit.",
+     "first": "Simulate three equal channels with realistic efficiency and predict the sharpness of the integrated record.",
+     "done": "The measured sharpness is compared with 1/√3.",
+     "nodes": [
+      "simultaneous-monitoring",
+      "continuous-trajectories",
+      "qubit-triples"
+     ],
+     "notes": [],
+     "needs": [
+      "several-copies"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1958 @@
+{
+ "three-measurement-problems": {
+  "overview": "A measuring device is made of atoms, so quantum theory should describe it. If it does, and the evolution is linear, then a device that measures a superposition ends in a superposition of readings. We only ever see one reading. The measurement problem is the task of explaining this, and it helps to say exactly which part of it an answer addresses.",
+  "steps": [
+   {
+    "year": 1935,
+    "paper": "schrodinger1935",
+    "ref": null,
+    "stage": "origin",
+    "text": "Schrödinger lets a radioactive atom decide the fate of a cat, and points out that the wave function then contains both outcomes.",
+    "status": "open"
+   },
+   {
+    "year": 1990,
+    "paper": "bell1990",
+    "ref": null,
+    "stage": "development",
+    "text": "Bell argues that measurement should not appear among the axioms of a fundamental theory, because the axioms do not say which interactions count.",
+    "status": "open"
+   },
+   {
+    "year": 1995,
+    "paper": "maudlin1995",
+    "ref": null,
+    "stage": "current",
+    "text": "Maudlin splits the problem into three and states the first as three claims that contradict one another.",
+    "status": "established"
+   }
+  ],
+  "outlook": "An experiment that found a limit to linear evolution, or a theorem that ruled out one of the three options, would shorten the list."
+ },
+ "projection-postulate": {
+  "overview": "The textbook has a smooth, reversible rule for isolated systems and a sudden, random one for measurements. The movable boundary explains why this works in the laboratory. It also shows why the ordinary use of the theory cannot tell us where the boundary is.",
+  "steps": [
+   {
+    "year": 1928,
+    "paper": "bohr1928",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bohr insists that the experimental arrangement is part of the definition of a phenomenon, and that it must be described classically.",
+    "status": "open"
+   },
+   {
+    "year": 1932,
+    "paper": "neumann1932",
+    "ref": null,
+    "stage": "development",
+    "text": "Von Neumann states both rules and models measurement as an interaction with an apparatus.",
+    "status": "partial"
+   },
+   {
+    "year": 1951,
+    "paper": "luders1951",
+    "ref": null,
+    "stage": "current",
+    "text": "Lüders corrects the update rule when several states share an outcome.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Interference of a system large enough to count as an apparatus would push the boundary outwards. A failure of interference would locate it."
+ },
+ "preferred-basis": {
+  "overview": "If two entangled terms have equal weight, the same state can be written in many bases, as if many different observables had been measured. Something has to single out one of them. Decoherence gives a physical answer, provided that the parts of the world are given.",
+  "steps": [
+   {
+    "year": 1981,
+    "paper": "zurek1981",
+    "ref": null,
+    "stage": "origin",
+    "text": "Zurek shows that the environment selects the observable which the apparatus records.",
+    "status": "partial"
+   },
+   {
+    "year": 2003,
+    "paper": "zurek2003",
+    "ref": null,
+    "stage": "development",
+    "text": "The review collects models in which the selected states are worked out.",
+    "status": "partial"
+   },
+   {
+    "year": 2004,
+    "paper": "schlosshauer2004",
+    "ref": null,
+    "stage": "current",
+    "text": "Schlosshauer separates the basis problem, which decoherence addresses, from the problem of outcomes, which it does not.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A criterion that finds the subsystems from the Hamiltonian alone would remove the remaining assumption."
+ },
+ "definite-outcomes": {
+  "overview": "This is the core of the measurement problem. It is not about noise or lack of knowledge of the apparatus: linearity alone carries the superposition from the system to the reading, whatever the details.",
+  "steps": [
+   {
+    "year": 1935,
+    "paper": "schrodinger1935",
+    "ref": null,
+    "stage": "origin",
+    "text": "The cat makes the difficulty vivid.",
+    "status": "open"
+   },
+   {
+    "year": 1990,
+    "paper": "bell1990",
+    "ref": null,
+    "stage": "development",
+    "text": "Bell argues that an average that looks like a mixture is not the same as one or the other result occurring.",
+    "status": "open"
+   },
+   {
+    "year": 2003,
+    "paper": "adler2003",
+    "ref": null,
+    "stage": "current",
+    "text": "Adler repeats the point in answer to the claim that decoherence has solved the problem.",
+    "status": "open"
+   }
+  ],
+  "outlook": "Since most answers agree on ordinary predictions, progress will come from the few that do not, and from theorems about the rest."
+ },
+ "wigners-friend": {
+  "overview": "Wigner imagined a friend who measures a system inside a closed laboratory while he describes the whole laboratory by a quantum state. The friend sees a result, but Wigner assigns a superposition. The modern version adds a second laboratory and turns the disagreement into inequalities that can be tested.",
+  "steps": [
+   {
+    "year": 2018,
+    "paper": "brukner2018",
+    "ref": null,
+    "stage": "origin",
+    "text": "Brukner derives a first no-go theorem for facts shared by all observers.",
+    "status": "claimed"
+   },
+   {
+    "year": 2019,
+    "paper": "proietti2019",
+    "ref": null,
+    "stage": "evidence",
+    "text": "An experiment with six photons violates the corresponding inequality.",
+    "status": "claimed"
+   },
+   {
+    "year": 2020,
+    "paper": "bong2020",
+    "ref": null,
+    "stage": "development",
+    "text": "The assumptions are weakened to absolute events and local agency, which makes the theorem stronger than that of Bell.",
+    "status": "refuted"
+   },
+   {
+    "year": 2026,
+    "paper": "xiang2026",
+    "ref": null,
+    "stage": "current",
+    "text": "A preprint combines the argument with GHZ correlations and obtains a contradiction without statistics.",
+    "status": "refuted"
+   }
+  ],
+  "outlook": "Experiments with larger friends, and theorems with weaker assumptions, would both narrow the choice."
+ },
+ "frauchiger-renner": {
+  "overview": "The argument extends the thought experiment of Wigner’s friend to agents who use logic as well as physics. It shows that the consistency of quantum theory depends on rules about which conclusions may be combined.",
+  "steps": [
+   {
+    "year": 2018,
+    "paper": "frauchiger-renner2018",
+    "ref": null,
+    "stage": "origin",
+    "text": "The theorem appears, together with a table of which assumption each interpretation denies.",
+    "status": "refuted"
+   },
+   {
+    "year": 2018,
+    "paper": "brukner2018",
+    "ref": null,
+    "stage": "development",
+    "text": "Brukner reaches a related conclusion by way of a Bell inequality.",
+    "status": "refuted"
+   }
+  ],
+  "outlook": "A logic for agents that blocks the contradiction and nothing more would settle what the theorem teaches."
+ },
+ "psi-ontology": {
+  "overview": "If the state were only information, collapse would be no more mysterious than learning the result of a coin toss. The theorem closes this way out for a large class of models.",
+  "steps": [
+   {
+    "year": 2012,
+    "paper": "pbr2012",
+    "ref": null,
+    "stage": "origin",
+    "text": "The theorem is proved, with a joint measurement on independently prepared systems as its main tool.",
+    "status": "partial"
+   },
+   {
+    "year": 2013,
+    "paper": "fuchs-schack2013",
+    "ref": null,
+    "stage": "current",
+    "text": "QBism keeps the state as belief by rejecting the underlying physical state that the theorem assumes.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A proof from weaker assumptions, or an explicit model that shows they are needed, would close the question for models with an underlying state."
+ },
+ "interpretation-independent": {
+  "overview": "Different interpretations describe different problems, which makes them hard to compare. A formulation in terms of data would be common ground. It would also tie the measurement problem directly to the joint measurement of several observables, since both concern the existence of a joint distribution.",
+  "steps": [
+   {
+    "year": 1967,
+    "paper": "kochen-specker1967",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Kochen and Specker rule out values that do not depend on the context of measurement.",
+    "status": "established"
+   },
+   {
+    "year": 1982,
+    "paper": "fine1982",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Fine connects Bell inequalities with the existence of a joint distribution.",
+    "status": "established"
+   },
+   {
+    "year": 2026,
+    "paper": "soulas2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Soulas proposes the failure of a joint description as the definition of the measurement problem.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "The proposal would gain support if it sorted the known interpretations correctly without extra assumptions."
+ },
+ "decoherence-not-enough": {
+  "overview": "No macroscopic object is isolated. Scattered light and air carry away information about where it is, and the interference between its positions is lost to local observation. This is ordinary quantum theory and has been tested. It is part of every serious answer to the measurement problem, but not a complete answer.",
+  "steps": [
+   {
+    "year": 1970,
+    "paper": "zeh1970",
+    "ref": null,
+    "stage": "origin",
+    "text": "Zeh points out that macroscopic systems cannot be treated as closed.",
+    "status": "partial"
+   },
+   {
+    "year": 1985,
+    "paper": "joos-zeh1985",
+    "ref": null,
+    "stage": "development",
+    "text": "Decoherence rates are calculated for objects from molecules to dust grains.",
+    "status": "partial"
+   },
+   {
+    "year": 1996,
+    "paper": "brune1996",
+    "ref": null,
+    "stage": "evidence",
+    "text": "The decoherence of a mesoscopic field is observed as it happens.",
+    "status": "partial"
+   },
+   {
+    "year": 2003,
+    "paper": "adler2003",
+    "ref": null,
+    "stage": "current",
+    "text": "Adler sets out why the problem of outcomes remains.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Controlled experiments in which decoherence is reversed show that the superposition is still there, and larger versions would make the point more strongly."
+ },
+ "everettian-branching": {
+  "overview": "This answer keeps the equations and changes the picture of the world. It makes no predictions that differ from standard quantum theory without collapse, so it would be refuted by any observed breakdown of linear evolution.",
+  "steps": [
+   {
+    "year": 1957,
+    "paper": "everett1957",
+    "ref": null,
+    "stage": "origin",
+    "text": "Everett proposes that the universal wave function never collapses.",
+    "status": "conjectured"
+   },
+   {
+    "year": 1999,
+    "paper": "deutsch1999",
+    "ref": null,
+    "stage": "development",
+    "text": "Deutsch argues for the Born rule from decision theory.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2012,
+    "paper": "wallace2012",
+    "ref": null,
+    "stage": "current",
+    "text": "Wallace combines decoherence with a more complete decision-theoretic argument.",
+    "status": "conjectured"
+   }
+  ],
+  "outlook": "Evidence for collapse would refute it. Otherwise the open issue is probability, which is a matter for argument."
+ },
+ "bohmian-mechanics": {
+  "overview": "The problem of outcomes disappears because the particles are always somewhere. The price is nonlocal guidance and a preferred role for position. Joint measurements are instructive here: two spin components are not two hidden values that disturb each other, but two different experiments on the same particle.",
+  "steps": [
+   {
+    "year": 1952,
+    "paper": "bohm1952",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bohm completes the pilot-wave theory and applies it to measurement.",
+    "status": "partial"
+   },
+   {
+    "year": 1992,
+    "paper": "dgz1992",
+    "ref": null,
+    "stage": "development",
+    "text": "The statistical predictions are derived from typicality.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A relativistic version that covers interacting fields would remove the main objection."
+ },
+ "spontaneous-collapse": {
+  "overview": "This answer changes the theory so that superpositions of large objects do not last. It is the main answer that experiments can refute, which is why it has a branch of its own in the experimental part of this map.",
+  "steps": [
+   {
+    "year": 1986,
+    "paper": "grw1986",
+    "ref": null,
+    "stage": "origin",
+    "text": "The first consistent model is published.",
+    "status": "claimed"
+   },
+   {
+    "year": 1990,
+    "paper": "csl1990",
+    "ref": null,
+    "stage": "development",
+    "text": "The continuous version treats identical particles correctly.",
+    "status": "claimed"
+   },
+   {
+    "year": 2013,
+    "paper": "bassi2013",
+    "ref": null,
+    "stage": "development",
+    "text": "A review maps out the possible experiments.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "xenon2026",
+    "ref": null,
+    "stage": "current",
+    "text": "The originally proposed CSL parameters are excluded by the XENONnT detector.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "Detection of the predicted noise or radiation would change physics. Continued absence confines the models to a shrinking region."
+ },
+ "gravitational-collapse": {
+  "overview": "The idea is attractive because it uses a known force and no new constant, at least at first. The simplest form has been ruled out, and the remaining forms need a length that is not explained.",
+  "steps": [
+   {
+    "year": 1987,
+    "paper": "diosi1987",
+    "ref": null,
+    "stage": "origin",
+    "text": "Diósi writes down a master equation.",
+    "status": "claimed"
+   },
+   {
+    "year": 1996,
+    "paper": "penrose1996",
+    "ref": null,
+    "stage": "development",
+    "text": "Penrose argues for the same time scale from general relativity.",
+    "status": "claimed"
+   },
+   {
+    "year": 2020,
+    "paper": "donadi2020",
+    "ref": null,
+    "stage": "setback",
+    "text": "The simplest version is excluded by the absence of radiation.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "xenon2026",
+    "ref": null,
+    "stage": "current",
+    "text": "XENONnT improves the bound by a factor of five.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "A direct test needs a superposition of a mass large enough for the predicted time to be shorter than ordinary decoherence."
+ },
+ "relativistic-collapse": {
+  "overview": "Collapse happens everywhere at once, which fits badly with relativity. Early attempts produced infinite energy from the vacuum. A model that solved this would remove the main theoretical objection to collapse.",
+  "steps": [
+   {
+    "year": 2006,
+    "paper": "tumulka2006",
+    "ref": null,
+    "stage": "origin",
+    "text": "A relativistic model is found for particles that do not interact.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "piccione2026",
+    "ref": null,
+    "stage": "current",
+    "text": "A framework for fields is proposed. The author leaves part of it open.",
+    "status": "open"
+   }
+  ],
+  "outlook": "A complete model with interactions, or a theorem that none exists, would settle the matter."
+ },
+ "relational-qbist": {
+  "overview": "These answers give up the assumption that an outcome is a fact for everyone. The local friendliness theorem has made them more relevant, since it shows that something close to this assumption is in conflict with quantum theory.",
+  "steps": [
+   {
+    "year": 1996,
+    "paper": "rovelli1996",
+    "ref": null,
+    "stage": "origin",
+    "text": "Relational quantum mechanics is proposed.",
+    "status": "claimed"
+   },
+   {
+    "year": 2013,
+    "paper": "fuchs-schack2013",
+    "ref": null,
+    "stage": "development",
+    "text": "QBism is given a mathematical form based on symmetric measurements.",
+    "status": "claimed"
+   },
+   {
+    "year": 2020,
+    "paper": "bong2020",
+    "ref": null,
+    "stage": "current",
+    "text": "The local friendliness theorem supports the denial of absolute events, but does not prove it.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "A precise account of agreement between observers would make the views easier to assess."
+ },
+ "histories-framework": {
+  "overview": "The rule that histories from different sets must not be combined resembles the rule that incompatible observables have no joint distribution. This makes the approach a natural bridge between the measurement problem and joint measurability.",
+  "steps": [
+   {
+    "year": 1984,
+    "paper": "griffiths1984",
+    "ref": null,
+    "stage": "origin",
+    "text": "The framework is introduced.",
+    "status": "partial"
+   },
+   {
+    "year": 2004,
+    "paper": "schlosshauer2004",
+    "ref": null,
+    "stage": "current",
+    "text": "The review discusses decoherence as a way to select sets, and the limits of doing so.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A physical selection rule for the sets would turn the framework into a complete answer."
+ },
+ "measurement-dynamics": {
+  "overview": "A real apparatus is large, metastable and far from equilibrium. Working through its dynamics shows how long a measurement takes and what it costs, whatever one thinks about interpretation.",
+  "steps": [
+   {
+    "year": 2013,
+    "paper": "allahverdyan2013",
+    "ref": null,
+    "stage": "origin",
+    "text": "A detailed solution follows the loss of coherence and the registration of the result.",
+    "status": "claimed"
+   },
+   {
+    "year": 2025,
+    "paper": "schwarzhans2025",
+    "ref": null,
+    "stage": "current",
+    "text": "Measurement is linked to the tendency of closed systems to equilibrate.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "A time-resolved experiment on a mesoscopic detector could confirm the predicted stages."
+ },
+ "quantum-darwinism": {
+  "overview": "We rarely touch what we look at. We intercept light that has already met it, and others intercept other parts of the same light. That everybody gets the same answer is a physical fact with a physical explanation.",
+  "steps": [
+   {
+    "year": 2003,
+    "paper": "zurek2003",
+    "ref": null,
+    "stage": "origin",
+    "text": "The environment is described as a witness.",
+    "status": "partial"
+   },
+   {
+    "year": 2009,
+    "paper": "zurek2009",
+    "ref": null,
+    "stage": "current",
+    "text": "The programme is summarised under its present name.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Experiments that read separate parts of a controlled environment can test the predicted redundancy."
+ },
+ "matter-wave-interference": {
+  "overview": "If quantum theory fails above some size, interference should disappear there. Each heavier particle that still interferes moves this limit up. The experiments test every kind of collapse directly, without assumptions about its side effects.",
+  "steps": [
+   {
+    "year": 1999,
+    "paper": "arndt1999",
+    "ref": null,
+    "stage": "origin",
+    "text": "Fullerenes interfere.",
+    "status": "partial"
+   },
+   {
+    "year": 2019,
+    "paper": "fein2019",
+    "ref": null,
+    "stage": "development",
+    "text": "Molecules of about 2,000 atoms interfere.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "pedalino2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Metal nanoparticles interfere and set a new mark for macroscopicity.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Heavier clusters and longer flight times, perhaps in free fall, are the way forward."
+ },
+ "macroscopic-superpositions": {
+  "overview": "Large can mean heavy, far apart or long-lived. An atom over half a metre and a heavy crystal moving by less than the size of a nucleus are both extreme, in different ways. A single number for macroscopicity helps, but hides these differences.",
+  "steps": [
+   {
+    "year": 2013,
+    "paper": "nimmrichter2013",
+    "ref": null,
+    "stage": "precursor",
+    "text": "A common measure of macroscopicity is defined.",
+    "status": "partial"
+   },
+   {
+    "year": 2015,
+    "paper": "kovachy2015",
+    "ref": null,
+    "stage": "origin",
+    "text": "Atoms interfere after a separation of half a metre.",
+    "status": "partial"
+   },
+   {
+    "year": 2023,
+    "paper": "bild2023",
+    "ref": null,
+    "stage": "current",
+    "text": "Cat states are prepared in a mechanical oscillator.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Levitated particles may combine useful mass with useful separation."
+ },
+ "radiation-bounds": {
+  "overview": "A collapse is a small random kick. For a charged particle a kick means radiation, so a quiet detector limits the rate of collapse. Detectors built to search for dark matter are the quietest available.",
+  "steps": [
+   {
+    "year": 2020,
+    "paper": "donadi2020",
+    "ref": null,
+    "stage": "origin",
+    "text": "An underground search rules out the simplest gravitational model.",
+    "status": "established"
+   },
+   {
+    "year": 2026,
+    "paper": "xenon2026",
+    "ref": null,
+    "stage": "current",
+    "text": "A dark matter detector excludes the original CSL parameters.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Larger detectors will improve the numbers. The assumption about the noise is the weaker point."
+ },
+ "force-noise-bounds": {
+  "overview": "The bounds from noise depend less on the spectrum of the collapse noise than those from radiation, because the frequencies are low. They are the best evidence against models with a low cut-off.",
+  "steps": [
+   {
+    "year": 2020,
+    "paper": "vinante2020",
+    "ref": null,
+    "stage": "origin",
+    "text": "A layered test mass narrows the allowed region.",
+    "status": "partial"
+   },
+   {
+    "year": 2025,
+    "paper": "altamura2025",
+    "ref": null,
+    "stage": "development",
+    "text": "Rotational noise of LISA Pathfinder gives better bounds.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "zhu-bragg2026",
+    "ref": null,
+    "stage": "current",
+    "text": "An atom interferometer with high contrast improves on others of its kind.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A sensor whose response to collapse can be switched on and off would separate it from other noise."
+ },
+ "csl-parameter-space": {
+  "overview": "A model that solves the measurement problem cannot have collapse that is too weak. This makes the models refutable in principle. The question is how far the two edges are apart and what is needed to join them.",
+  "steps": [
+   {
+    "year": 2013,
+    "paper": "bassi2013",
+    "ref": null,
+    "stage": "origin",
+    "text": "The parameter space is mapped out.",
+    "status": "open"
+   },
+   {
+    "year": 2022,
+    "paper": "carlesso2022",
+    "ref": null,
+    "stage": "development",
+    "text": "Indirect tests are found to give the strongest bounds.",
+    "status": "open"
+   },
+   {
+    "year": 2026,
+    "paper": "xenon2026",
+    "ref": null,
+    "stage": "current",
+    "text": "The original parameters fall.",
+    "status": "open"
+   }
+  ],
+  "outlook": "The question will be answered for the simplest models first. Those with more parameters may never be closed."
+ },
+ "lf-with-observers": {
+  "overview": "The theorem says that something must give if observers obey quantum theory. A photon that records a polarisation is hardly an observer. A series of experiments with larger and larger friends asks the question in earnest, and would also detect a collapse that depends on complexity.",
+  "steps": [
+   {
+    "year": 2020,
+    "paper": "bong2020",
+    "ref": null,
+    "stage": "origin",
+    "text": "The first violation uses photons as friends.",
+    "status": "open"
+   },
+   {
+    "year": 2023,
+    "paper": "wiseman2023",
+    "ref": null,
+    "stage": "development",
+    "text": "Requirements for a convincing friend are written down.",
+    "status": "open"
+   },
+   {
+    "year": 2025,
+    "paper": "zeng2025",
+    "ref": null,
+    "stage": "current",
+    "text": "Quantum computers are used to increase the size of the friend.",
+    "status": "open"
+   }
+  ],
+  "outlook": "Progress will follow the size of circuits that can be reversed."
+ },
+ "quantum-jump-dynamics": {
+  "overview": "Bohr and Schrödinger disagreed on whether quantum jumps are real. Experiments show that the state conditioned on the record changes smoothly, even when the record looks abrupt. The collapse of the textbook is the limit of a process with a duration.",
+  "steps": [
+   {
+    "year": 1986,
+    "paper": "nagourney1986",
+    "ref": null,
+    "stage": "origin",
+    "text": "Jumps of one ion are observed.",
+    "status": "established"
+   },
+   {
+    "year": 2007,
+    "paper": "guerlin2007",
+    "ref": null,
+    "stage": "development",
+    "text": "Collapse is seen to be gradual.",
+    "status": "established"
+   },
+   {
+    "year": 2019,
+    "paper": "minev2019",
+    "ref": null,
+    "stage": "current",
+    "text": "A jump is caught and reversed.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The same methods can now be used on systems monitored in more than one observable."
+ },
+ "macrorealism-tests": {
+  "overview": "Bell tests use distance to exclude influence between measurements. Tests in time cannot do so, and have to show that the measurement does not disturb. The inequalities again express the existence of a joint distribution, here for values at different times.",
+  "steps": [
+   {
+    "year": 1985,
+    "paper": "leggett-garg1985",
+    "ref": null,
+    "stage": "origin",
+    "text": "The inequalities are proposed for a superconducting ring.",
+    "status": "partial"
+   },
+   {
+    "year": 2016,
+    "paper": "knee2016",
+    "ref": null,
+    "stage": "current",
+    "text": "A flux qubit is tested with controls for disturbance.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Larger variables and better control of disturbance are both needed."
+ },
+ "quantum-instruments": {
+  "overview": "This is the language in which the rest of the map is written. A measurement gives a classical result and leaves the system in some state. A joint measurement of several observables is simply an instrument whose result is a list.",
+  "steps": [
+   {
+    "year": 1970,
+    "paper": "davies-lewis1970",
+    "ref": null,
+    "stage": "origin",
+    "text": "Instruments are defined.",
+    "status": "established"
+   },
+   {
+    "year": 1984,
+    "paper": "ozawa1984",
+    "ref": null,
+    "stage": "current",
+    "text": "All physical instruments are characterised.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Limits from finite resources are the living part of the subject."
+ },
+ "conservation-laws": {
+  "overview": "An apparatus that measures the horizontal spin component must exchange angular momentum with the spin. If the total is conserved and the apparatus is small, the exchange leaves a trace that spoils the measurement. Large devices hide the problem but do not remove it.",
+  "steps": [
+   {
+    "year": 1960,
+    "paper": "araki-yanase1960",
+    "ref": null,
+    "stage": "origin",
+    "text": "The theorem is proved in general form.",
+    "status": "established"
+   },
+   {
+    "year": 2002,
+    "paper": "ozawa2002",
+    "ref": null,
+    "stage": "development",
+    "text": "The error is bounded in terms of the size of the apparatus.",
+    "status": "established"
+   },
+   {
+    "year": 2011,
+    "paper": "busch-loveridge2011",
+    "ref": null,
+    "stage": "current",
+    "text": "Position and momentum are treated.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Small quantum devices are approaching the sizes at which the limit matters."
+ },
+ "projective-cost": {
+  "overview": "The projection rule is an idealisation. It is related to the third law of thermodynamics, since the pointer must start in a pure state. Every real measurement is therefore unsharp to some degree, which is one more reason to work with generalised measurements.",
+  "steps": [
+   {
+    "year": 2020,
+    "paper": "guryanova2020",
+    "ref": null,
+    "stage": "origin",
+    "text": "The theorem is proved with an explicit pointer model.",
+    "status": "refuted"
+   },
+   {
+    "year": 2025,
+    "paper": "schwarzhans2025",
+    "ref": null,
+    "stage": "current",
+    "text": "A unitary model shows how the ideal case can be approached by large observer systems.",
+    "status": "refuted"
+   }
+  ],
+  "outlook": "A tight relation between energy, time and error would be useful for the design of readouts."
+ },
+ "zeno-effect": {
+  "overview": "A watched pot does not boil, if it is watched well enough. Short-time evolution is quadratic, so many early measurements each find almost no change.",
+  "steps": [
+   {
+    "year": 1977,
+    "paper": "misra-sudarshan1977",
+    "ref": null,
+    "stage": "origin",
+    "text": "The paradox is formulated.",
+    "status": "established"
+   },
+   {
+    "year": 1990,
+    "paper": "itano1990",
+    "ref": null,
+    "stage": "current",
+    "text": "The effect is observed.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The effect is now a tool for control."
+ },
+ "weak-values": {
+  "overview": "A weak measurement trades information for gentleness. Repeated many times on an ensemble, it gives averages of quantities that could not be measured together sharply. This makes it a tool in the study of disturbance, as well as a source of argument.",
+  "steps": [
+   {
+    "year": 1988,
+    "paper": "aav1988",
+    "ref": null,
+    "stage": "origin",
+    "text": "Weak values are defined.",
+    "status": "established"
+   },
+   {
+    "year": 2012,
+    "paper": "rozema2012",
+    "ref": null,
+    "stage": "current",
+    "text": "Weak measurements are used to test a relation between error and disturbance.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The formalism is settled. Agreement on meaning is unlikely."
+ },
+ "continuous-trajectories": {
+  "overview": "Collapse in this setting is Bayesian updating with quantum back-action. It is not a competitor of the interpretations but gives them all something concrete to describe.",
+  "steps": [
+   {
+    "year": 2007,
+    "paper": "guerlin2007",
+    "ref": null,
+    "stage": "precursor",
+    "text": "A field is followed through a gradual collapse.",
+    "status": "established"
+   },
+   {
+    "year": 2013,
+    "paper": "murch2013",
+    "ref": null,
+    "stage": "origin",
+    "text": "Trajectories of a qubit are reconstructed and checked.",
+    "status": "established"
+   },
+   {
+    "year": 2016,
+    "paper": "campagne2016",
+    "ref": null,
+    "stage": "current",
+    "text": "Two quadratures are measured at once.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Better efficiency would allow tests of pure-state dynamics."
+ },
+ "measurement-in-qft": {
+  "overview": "In non-relativistic theory any self-adjoint operator is assumed to be measurable. Relativity contradicts this. For joint measurements it means that commuting is not enough: the way in which the observables are combined must also be local.",
+  "steps": [
+   {
+    "year": 2020,
+    "paper": "fewster2020",
+    "ref": null,
+    "stage": "origin",
+    "text": "A local and covariant scheme is constructed.",
+    "status": "partial"
+   },
+   {
+    "year": 2021,
+    "paper": "borsten2021",
+    "ref": null,
+    "stage": "development",
+    "text": "Observables that can signal are characterised.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "fewster2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Joint measurements and state updates are worked out for certain field observables.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A characterisation of locally measurable observables is the goal."
+ },
+ "projective-simulable": {
+  "overview": "Joint measurements of several observables are generalised measurements, and usually cannot be made by choosing at random among projective ones. The gap between the two sets shows where an ancilla is needed.",
+  "steps": [
+   {
+    "year": 2017,
+    "paper": "oszmaniec2017",
+    "ref": null,
+    "stage": "origin",
+    "text": "The question is defined and solved for small dimensions.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Simple criteria for families of measurements that matter in experiments would be useful."
+ },
+ "parent-measurement": {
+  "overview": "Textbooks say that observables that do not commute cannot be measured together. That holds for exact measurements. If each observable may be measured with some error, a single device can report on all of them. The question becomes how much error is needed.",
+  "steps": [
+   {
+    "year": 1986,
+    "paper": "busch1986",
+    "ref": null,
+    "stage": "origin",
+    "text": "Busch shows that unsharp spin components can be measured together.",
+    "status": "established"
+   },
+   {
+    "year": 2003,
+    "paper": "lahti2003",
+    "ref": null,
+    "stage": "development",
+    "text": "The relations among commuting, coexistent and jointly measurable observables are set out.",
+    "status": "established"
+   },
+   {
+    "year": 2023,
+    "paper": "guhne2023",
+    "ref": null,
+    "stage": "current",
+    "text": "A review collects the theory and its uses.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The definition has been carried over to channels and instruments, where less is known."
+ },
+ "coexistence": {
+  "overview": "The two notions were long suspected to agree, since they do for the simplest observables. The counterexample shows that joint measurability of all the parts does not give joint measurability of the whole.",
+  "steps": [
+   {
+    "year": 2003,
+    "paper": "lahti2003",
+    "ref": null,
+    "stage": "origin",
+    "text": "The question whether the two notions agree is discussed.",
+    "status": "open"
+   },
+   {
+    "year": 2013,
+    "paper": "reeb2013",
+    "ref": null,
+    "stage": "current",
+    "text": "A counterexample answers it.",
+    "status": "refuted"
+   }
+  ],
+  "outlook": "An experiment that shows the gap would be a clean demonstration."
+ },
+ "qubit-pairs": {
+  "overview": "This is the model case for the whole field. The condition says that the four vectors ±a ± b must fit into a figure of limited size, and it has an explicit joint measurement with four outcomes.",
+  "steps": [
+   {
+    "year": 1986,
+    "paper": "busch1986",
+    "ref": null,
+    "stage": "origin",
+    "text": "The unbiased case is solved.",
+    "status": "established"
+   },
+   {
+    "year": 2005,
+    "paper": "andersson2005",
+    "ref": null,
+    "stage": "development",
+    "text": "The limit is connected with the absence of signalling.",
+    "status": "established"
+   },
+   {
+    "year": 2008,
+    "paper": "stano2008",
+    "ref": null,
+    "stage": "development",
+    "text": "The general condition is found.",
+    "status": "established"
+   },
+   {
+    "year": 2010,
+    "paper": "yu2010",
+    "ref": null,
+    "stage": "current",
+    "text": "It is put in the form of a single inequality.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The result now serves as a building block for larger problems."
+ },
+ "qubit-triples": {
+  "overview": "With three observables something new appears. Each pair can have a joint measurement although no single measurement gives all three. This cannot happen for sharp observables, where compatibility in pairs implies compatibility of all.",
+  "steps": [
+   {
+    "year": 1986,
+    "paper": "busch1986",
+    "ref": null,
+    "stage": "precursor",
+    "text": "The orthogonal case is studied.",
+    "status": "established"
+   },
+   {
+    "year": 2011,
+    "paper": "liang2011",
+    "ref": null,
+    "stage": "origin",
+    "text": "Three observables that are only pairwise compatible are connected with contextuality.",
+    "status": "partial"
+   },
+   {
+    "year": 2013,
+    "paper": "yu-oh2013",
+    "ref": null,
+    "stage": "current",
+    "text": "The unbiased case is solved.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "The biased case is a well-posed problem in geometry."
+ },
+ "coplanar-measurements": {
+  "overview": "One number decides the matter for an entire plane of measurements. In the limit of all directions the hull becomes a disc of circumference 2πη, which gives η ≤ 2/π. Such a simple law suggests that there is a geometric answer in three dimensions as well.",
+  "steps": [
+   {
+    "year": 2020,
+    "paper": "andrejic2020",
+    "ref": null,
+    "stage": "origin",
+    "text": "A joint device is conjectured for measurements on a circle.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2026,
+    "paper": "yoshino2026",
+    "ref": null,
+    "stage": "current",
+    "text": "The conjecture is confirmed as a corollary of the perimeter condition.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "An independent check of the proof, and then the step to three dimensions."
+ },
+ "all-qubit-measurements": {
+  "overview": "One device can answer any question about a qubit, asked after the measurement is over, if the answer may be wrong with a certain frequency. The threshold is the same as the one below which a noisy singlet cannot show steering.",
+  "steps": [
+   {
+    "year": 2014,
+    "paper": "quintino2014",
+    "ref": null,
+    "stage": "precursor",
+    "text": "The link between steering and joint measurability carries results from one to the other.",
+    "status": "established"
+   },
+   {
+    "year": 2024,
+    "paper": "zhang-chitambar2024",
+    "ref": null,
+    "stage": "origin",
+    "text": "The gap between projective and generalised measurements is closed.",
+    "status": "established"
+   },
+   {
+    "year": 2024,
+    "paper": "renner2024",
+    "ref": null,
+    "stage": "evidence",
+    "text": "An independent proof appears in the same issue.",
+    "status": "established"
+   },
+   {
+    "year": 2026,
+    "paper": "zhang2026unital",
+    "ref": null,
+    "stage": "current",
+    "text": "The boundary is claimed for all unital qubit channels.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Dimension three is the next case."
+ },
+ "measurement-structures": {
+  "overview": "Draw a point for each observable and mark every subset that can be measured together. The result is a hypergraph in which subsets of a marked set are marked too. The question asks which of these can be drawn in a given dimension.",
+  "steps": [
+   {
+    "year": 2011,
+    "paper": "liang2011",
+    "ref": null,
+    "stage": "origin",
+    "text": "The first non-trivial pattern, three in pairs only, is studied for a qubit.",
+    "status": "open"
+   },
+   {
+    "year": 2014,
+    "paper": "kunjwal2014",
+    "ref": null,
+    "stage": "development",
+    "text": "All patterns are realised without a limit on dimension.",
+    "status": "established"
+   },
+   {
+    "year": 2020,
+    "paper": "andrejic2020",
+    "ref": null,
+    "stage": "current",
+    "text": "Families of patterns are realised with a qubit.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "One pattern that no qubit can realise would already be a breakthrough."
+ },
+ "deciding-compatibility": {
+  "overview": "For two or three observables a computer gives the answer at once, along with the optimal parent or a proof that none exists. For twenty two-outcome observables the parent already has a million outcomes.",
+  "steps": [
+   {
+    "year": 2009,
+    "paper": "wolf2009",
+    "ref": null,
+    "stage": "origin",
+    "text": "The question is written as a semidefinite program.",
+    "status": "partial"
+   },
+   {
+    "year": 2018,
+    "paper": "bluhm2018",
+    "ref": null,
+    "stage": "development",
+    "text": "It is linked to the geometry of free spectrahedra.",
+    "status": "partial"
+   },
+   {
+    "year": 2020,
+    "paper": "bluhm2020",
+    "ref": null,
+    "stage": "development",
+    "text": "The link is extended to any number of outcomes.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "porto2026lp",
+    "ref": null,
+    "stage": "current",
+    "text": "Linear programs make large qubit problems tractable.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A method that scales in both dimension and number would open many-body problems."
+ },
+ "robustness-measures": {
+  "overview": "One would like to say that one set of observables is harder to measure together than another. To do so one adds noise until a joint measurement exists. The amount depends on whether the noise is white, or chosen freely, or another measurement.",
+  "steps": [
+   {
+    "year": 2015,
+    "paper": "heinosaari-kiukas2015",
+    "ref": null,
+    "stage": "origin",
+    "text": "Noise robustness is studied in detail.",
+    "status": "partial"
+   },
+   {
+    "year": 2019,
+    "paper": "designolle2019",
+    "ref": null,
+    "stage": "development",
+    "text": "The common measures are compared in one framework.",
+    "status": "partial"
+   },
+   {
+    "year": 2019,
+    "paper": "skrzypczyk2019",
+    "ref": null,
+    "stage": "development",
+    "text": "One measure is given a meaning as an advantage in discrimination.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "sudo2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Measures for a limited number of test states are introduced.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Measures tied to a task are the ones likely to last."
+ },
+ "most-incompatible": {
+  "overview": "The answer for four is a surprise. One would expect the four directions of a cube’s diagonals, spread evenly in space. Even spacing is not what makes measurements hard to combine.",
+  "steps": [
+   {
+    "year": 2017,
+    "paper": "bavaresco2017",
+    "ref": null,
+    "stage": "origin",
+    "text": "Numerical bounds show that symmetric sets are not always the best.",
+    "status": "partial"
+   },
+   {
+    "year": 2019,
+    "paper": "designolle2019",
+    "ref": null,
+    "stage": "development",
+    "text": "Unbiased bases are proved to be among the best pairs for one measure in every dimension.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "nechita2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Four and six qubit measurements are solved with the cut polytope.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "The method may reach larger numbers with the help of a computer."
+ },
+ "unbiased-bases": {
+  "overview": "If a system is prepared in a state of one basis, a measurement in an unbiased one gives a completely random result. Such bases are the standard example of complementary observables. They are close to the most incompatible but, by some measures, not the most.",
+  "steps": [
+   {
+    "year": 1989,
+    "paper": "wootters-fields1989",
+    "ref": null,
+    "stage": "origin",
+    "text": "Complete sets are constructed in prime-power dimensions.",
+    "status": "established"
+   },
+   {
+    "year": 2019,
+    "paper": "designolle-mub2019",
+    "ref": null,
+    "stage": "current",
+    "text": "Their incompatibility is quantified.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A finer invariant that separates inequivalent sets would explain the differences in robustness."
+ },
+ "higher-dimensions": {
+  "overview": "Quantum processors act on spaces of enormous dimension, and the observables of interest number in the thousands. For them the criteria that work for one qubit say nothing. This is the largest gap in the theory of joint measurement.",
+  "steps": [
+   {
+    "year": 2015,
+    "paper": "zhu2015",
+    "ref": null,
+    "stage": "origin",
+    "text": "Necessary conditions are found from information about the state.",
+    "status": "open"
+   },
+   {
+    "year": 2018,
+    "paper": "bluhm2018",
+    "ref": null,
+    "stage": "development",
+    "text": "Bounds follow from the matrix diamond.",
+    "status": "open"
+   },
+   {
+    "year": 2020,
+    "paper": "bluhm2020",
+    "ref": null,
+    "stage": "current",
+    "text": "The method is extended to more outcomes.",
+    "status": "open"
+   }
+  ],
+  "outlook": "Progress is likely for structured families first, such as Pauli observables, fermions and observables with symmetry."
+ },
+ "steering-equivalence": {
+  "overview": "In a steering experiment one party’s choice of measurement changes the set of states prepared for another. If the choices could all be answered by one parent measurement, the set would have a classical explanation. Results about steering and about joint measurement are therefore the same results.",
+  "steps": [
+   {
+    "year": 2007,
+    "paper": "wiseman2007",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Steering is defined as a task.",
+    "status": "established"
+   },
+   {
+    "year": 2014,
+    "paper": "quintino2014",
+    "ref": null,
+    "stage": "origin",
+    "text": "The equivalence is proved.",
+    "status": "established"
+   },
+   {
+    "year": 2015,
+    "paper": "uola2015",
+    "ref": null,
+    "stage": "development",
+    "text": "It becomes a one-to-one map.",
+    "status": "established"
+   },
+   {
+    "year": 2026,
+    "paper": "porto2026steer",
+    "ref": null,
+    "stage": "current",
+    "text": "A preprint studies the case of many parties.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The many-party case will need a new notion of compatibility."
+ },
+ "bell-not-equivalent": {
+  "overview": "Compatible measurements never violate a Bell inequality, as Fine’s theorem implies. The converse is true for the simplest case, which made it plausible in general. It is false.",
+  "steps": [
+   {
+    "year": 1982,
+    "paper": "fine1982",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Bell inequalities are shown to express a joint distribution.",
+    "status": "established"
+   },
+   {
+    "year": 2009,
+    "paper": "wolf2009",
+    "ref": null,
+    "stage": "origin",
+    "text": "The converse is proved for pairs with two outcomes.",
+    "status": "partial"
+   },
+   {
+    "year": 2018,
+    "paper": "bene2018",
+    "ref": null,
+    "stage": "setback",
+    "text": "A counterexample with three measurements appears, with a related result by another group.",
+    "status": "refuted"
+   },
+   {
+    "year": 2024,
+    "paper": "yadavalli2024",
+    "ref": null,
+    "stage": "current",
+    "text": "At the level of patterns, a violation is always possible.",
+    "status": "refuted"
+   }
+  ],
+  "outlook": "A characterisation of the useless sets is the next goal."
+ },
+ "contextuality-incompatibility": {
+  "overview": "Contextuality means that the result of a measurement cannot be a property that exists regardless of what else is measured. It is where the theory of joint measurement touches the measurement problem most directly.",
+  "steps": [
+   {
+    "year": 1967,
+    "paper": "kochen-specker1967",
+    "ref": null,
+    "stage": "origin",
+    "text": "Values independent of context are ruled out.",
+    "status": "established"
+   },
+   {
+    "year": 2011,
+    "paper": "liang2011",
+    "ref": null,
+    "stage": "development",
+    "text": "Unsharp measurements with pairwise compatibility enter the subject.",
+    "status": "partial"
+   },
+   {
+    "year": 2019,
+    "paper": "xu-cabello2019",
+    "ref": null,
+    "stage": "development",
+    "text": "The graphs that allow contextuality are found.",
+    "status": "partial"
+   },
+   {
+    "year": 2020,
+    "paper": "tavakoli2020",
+    "ref": null,
+    "stage": "current",
+    "text": "Operational contextuality is shown to be equivalent to incompatibility.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A common framework should reproduce both results as special cases."
+ },
+ "incompatibility-channels": {
+  "overview": "Noise acts on states, or equally on measurements. A channel after which every set of measurements has a parent leaves nothing for quantum steering. Asking what survives a channel is asking how much of the quantum character of measurement is left.",
+  "steps": [
+   {
+    "year": 2016,
+    "paper": "heinosaari2016",
+    "ref": null,
+    "stage": "origin",
+    "text": "Channels that break incompatibility are reviewed.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "zhang2026unital",
+    "ref": null,
+    "stage": "development",
+    "text": "The unital qubit case is solved.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "chitambar2026",
+    "ref": null,
+    "stage": "development",
+    "text": "Activation is reported.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "zhang-chen2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Preservation is linked to noiseless codes.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "Independent checks of the claims are needed first."
+ },
+ "multicopy-compatibility": {
+  "overview": "With two copies one can measure one observable on each. A collective measurement can do better. If the second spin points the opposite way, the three components can be read without error. Incompatibility is therefore a relation between observables and the resources at hand.",
+  "steps": [
+   {
+    "year": 1999,
+    "paper": "gisin-popescu1999",
+    "ref": null,
+    "stage": "origin",
+    "text": "Antiparallel pairs are found to be better than parallel ones.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "patra2026",
+    "ref": null,
+    "stage": "development",
+    "text": "The advantage is extended to exact joint prediction.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "agarwal2026",
+    "ref": null,
+    "stage": "current",
+    "text": "A no-comparison theorem is claimed.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "sasmal2026",
+    "ref": null,
+    "stage": "current",
+    "text": "The advantage is applied to parameter estimation.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "An experiment with antiparallel pairs, which can be prepared when the state is known to the source, is within reach."
+ },
+ "preparation-vs-measurement": {
+  "overview": "Two statements are often confused. One is that no state has both a sharp position and a sharp momentum. The other is that no device measures both exactly. Both are true, but the first does not imply the second in a simple way.",
+  "steps": [
+   {
+    "year": 1927,
+    "paper": "heisenberg1927",
+    "ref": null,
+    "stage": "origin",
+    "text": "Heisenberg argues from thought experiments about measurement.",
+    "status": "conjectured"
+   },
+   {
+    "year": 1929,
+    "paper": "robertson1929",
+    "ref": null,
+    "stage": "development",
+    "text": "A general relation for spreads is proved.",
+    "status": "established"
+   },
+   {
+    "year": 2023,
+    "paper": "guhne2023",
+    "ref": null,
+    "stage": "current",
+    "text": "The theory of joint measurement is presented as a subject of its own.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Nothing remains to be proved. Teaching has some way to go."
+ },
+ "error-disturbance": {
+  "overview": "The debate made headlines as a violation of Heisenberg’s principle. It was about definitions: the error for one state, or the quality of a device for all states. The two answer different questions.",
+  "steps": [
+   {
+    "year": 2003,
+    "paper": "ozawa2003",
+    "ref": null,
+    "stage": "origin",
+    "text": "A relation valid for all measurements is derived.",
+    "status": "partial"
+   },
+   {
+    "year": 2012,
+    "paper": "erhart2012",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Neutron and photon experiments show violation of the simple form.",
+    "status": "partial"
+   },
+   {
+    "year": 2013,
+    "paper": "blw2013",
+    "ref": null,
+    "stage": "development",
+    "text": "The simple form is proved for other definitions.",
+    "status": "partial"
+   },
+   {
+    "year": 2014,
+    "paper": "ringbauer2014",
+    "ref": null,
+    "stage": "current",
+    "text": "Experiments reach the tight bound.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Relations for three or more observables are the main open part."
+ },
+ "arthurs-kelly": {
+  "overview": "This is the oldest quantitative example of a joint measurement of non-commuting observables. The price is one extra unit of vacuum noise, which every heterodyne receiver pays.",
+  "steps": [
+   {
+    "year": 1965,
+    "paper": "arthurs-kelly1965",
+    "ref": null,
+    "stage": "origin",
+    "text": "The model and its bound are published.",
+    "status": "established"
+   },
+   {
+    "year": 2013,
+    "paper": "blw2013",
+    "ref": null,
+    "stage": "development",
+    "text": "The bound is proved for all joint measurements.",
+    "status": "established"
+   },
+   {
+    "year": 2014,
+    "paper": "kechrimparis2014",
+    "ref": null,
+    "stage": "current",
+    "text": "Preparation uncertainty is extended to three canonical observables.",
+    "status": "established"
+   }
+  ],
+  "outlook": "More than two quadratures are the next step."
+ },
+ "binary-error-tradeoffs": {
+  "overview": "With several observables there is not one smallest error but a surface of best compromises. Knowing the surface tells a designer what must be given up. The results show that a second copy of a system block can help even when each error looks the same.",
+  "steps": [
+   {
+    "year": 2013,
+    "paper": "branciard2013",
+    "ref": null,
+    "stage": "precursor",
+    "text": "A tight relation is found for a pair on a given state.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "cai2026pair",
+    "ref": null,
+    "stage": "origin",
+    "text": "Pairs and anticommuting sets are solved.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "cai2026three",
+    "ref": null,
+    "stage": "current",
+    "text": "A first case of three observables that are not all anticommuting is solved.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "The general triple is the obvious next problem."
+ },
+ "entropic-many": {
+  "overview": "Two observables are described by one overlap. Three have relations among them that no pair reveals. The security of some cryptographic protocols and the detection of entanglement depend on bounds for whole sets.",
+  "steps": [
+   {
+    "year": 1988,
+    "paper": "maassen-uffink1988",
+    "ref": null,
+    "stage": "origin",
+    "text": "The two-observable bound is proved.",
+    "status": "partial"
+   },
+   {
+    "year": 2015,
+    "paper": "dammeier2015",
+    "ref": null,
+    "stage": "development",
+    "text": "Angular momentum is treated for preparation and measurement.",
+    "status": "partial"
+   },
+   {
+    "year": 2017,
+    "paper": "coles2017",
+    "ref": null,
+    "stage": "current",
+    "text": "The review lists the many-observable case among the less understood.",
+    "status": "open"
+   }
+  ],
+  "outlook": "Numerical methods with certified bounds may come first."
+ },
+ "holevo-bound": {
+  "overview": "A magnetic field has three components, and a spin that senses one best is blind to another. Estimation theory turns the incompatibility of observables into a loss of precision, with numbers attached.",
+  "steps": [
+   {
+    "year": 1973,
+    "paper": "holevo1973",
+    "ref": null,
+    "stage": "origin",
+    "text": "Estimation is formulated with generalised measurements.",
+    "status": "established"
+   },
+   {
+    "year": 1973,
+    "paper": "yuen-lax1973",
+    "ref": null,
+    "stage": "origin",
+    "text": "A bound for several parameters is derived.",
+    "status": "established"
+   },
+   {
+    "year": 2016,
+    "paper": "ragy2016",
+    "ref": null,
+    "stage": "development",
+    "text": "The conditions for compatibility are clarified.",
+    "status": "established"
+   },
+   {
+    "year": 2019,
+    "paper": "yang2019",
+    "ref": null,
+    "stage": "current",
+    "text": "The bound is shown to be attainable.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The asymptotic theory is complete for finite dimensions, apart from degenerate cases."
+ },
+ "finite-copy-gap": {
+  "overview": "Two bounds bracket every experiment. One holds for copies measured separately, the other for unlimited collective measurements. The distance between them says how much an entangling measurement can gain.",
+  "steps": [
+   {
+    "year": 2021,
+    "paper": "conlon2021",
+    "ref": null,
+    "stage": "origin",
+    "text": "The bound for separate measurements becomes computable.",
+    "status": "partial"
+   },
+   {
+    "year": 2021,
+    "paper": "lu-wang2021",
+    "ref": null,
+    "stage": "development",
+    "text": "Uncertainty relations give trade-offs that are tight for pure states.",
+    "status": "partial"
+   },
+   {
+    "year": 2022,
+    "paper": "conlon2022gap",
+    "ref": null,
+    "stage": "current",
+    "text": "The gap is shown to persist.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Sharp rates would tell how many copies are worth measuring together."
+ },
+ "optimal-estimation-measurements": {
+  "overview": "A bound tells an experimenter what is impossible. A measurement tells them what to build. Between the two lies a hard optimisation, which has been solved by hand in a few symmetric cases.",
+  "steps": [
+   {
+    "year": 2021,
+    "paper": "conlon2021",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bounds become computable.",
+    "status": "open"
+   },
+   {
+    "year": 2024,
+    "paper": "chen-yuan2024",
+    "ref": null,
+    "stage": "development",
+    "text": "Trade-offs are derived from the simultaneous measurement of many observables.",
+    "status": "open"
+   },
+   {
+    "year": 2025,
+    "paper": "yung2025",
+    "ref": null,
+    "stage": "development",
+    "text": "Prioritised estimation is studied and tested on an ion-trap computer.",
+    "status": "open"
+   },
+   {
+    "year": 2026,
+    "paper": "liu-nurdin2026",
+    "ref": null,
+    "stage": "current",
+    "text": "An algorithm for the measurement itself is proposed.",
+    "status": "open"
+   }
+  ],
+  "outlook": "Combined with circuit synthesis, such algorithms could be used directly on hardware."
+ },
+ "collective-measurements": {
+  "overview": "Two identical spins measured together reveal more about their common direction than the same spins measured one by one, although the spins are not entangled. The advantage lies in the measurement.",
+  "steps": [
+   {
+    "year": 1995,
+    "paper": "massar-popescu1995",
+    "ref": null,
+    "stage": "origin",
+    "text": "The advantage is predicted.",
+    "status": "established"
+   },
+   {
+    "year": 2018,
+    "paper": "hou2018",
+    "ref": null,
+    "stage": "evidence",
+    "text": "It is realised with photonic quantum walks.",
+    "status": "partial"
+   },
+   {
+    "year": 2023,
+    "paper": "conlon2023",
+    "ref": null,
+    "stage": "development",
+    "text": "Several platforms are compared.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "yung2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Three parameters are treated.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "More copies and a real sensing task are the next marks."
+ },
+ "simultaneous-monitoring": {
+  "overview": "If one observable is watched, the state settles on one of its eigenstates. If two that do not commute are watched with equal strength, neither wins and the state never settles. This is collapse without a final outcome, and a clear picture of what incompatibility does.",
+  "steps": [
+   {
+    "year": 2016,
+    "paper": "campagne2016",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Two quadratures of fluorescence are recorded.",
+    "status": "partial"
+   },
+   {
+    "year": 2016,
+    "paper": "hacohen2016",
+    "ref": null,
+    "stage": "origin",
+    "text": "Two spin components are monitored at once.",
+    "status": "partial"
+   },
+   {
+    "year": 2017,
+    "paper": "colangelo2017",
+    "ref": null,
+    "stage": "current",
+    "text": "Back-action is evaded for two spin variables.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A third channel is a matter of engineering."
+ },
+ "classical-shadows": {
+  "overview": "A random measurement followed by classical processing is a joint measurement of all the observables of interest, each with its own noise. The sample cost of the method is the noise in this joint measurement.",
+  "steps": [
+   {
+    "year": 2018,
+    "paper": "aaronson2018",
+    "ref": null,
+    "stage": "origin",
+    "text": "It is shown that few copies suffice in principle.",
+    "status": "established"
+   },
+   {
+    "year": 2020,
+    "paper": "huang2020",
+    "ref": null,
+    "stage": "current",
+    "text": "A practical method is given.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Connections with joint measurability can show which noise is unavoidable."
+ },
+ "two-copy-learning": {
+  "overview": "Every Pauli observable applied to two copies commutes with every other. A Bell measurement on the pair therefore reads the squares of all their expectation values at once. The signs are the difficult part.",
+  "steps": [
+   {
+    "year": 2022,
+    "paper": "chen2022memory",
+    "ref": null,
+    "stage": "origin",
+    "text": "The need for memory is proved.",
+    "status": "established"
+   },
+   {
+    "year": 2022,
+    "paper": "huang2022",
+    "ref": null,
+    "stage": "evidence",
+    "text": "An advantage is shown on hardware.",
+    "status": "established"
+   },
+   {
+    "year": 2025,
+    "paper": "king2025",
+    "ref": null,
+    "stage": "development",
+    "text": "Protocols efficient in time are found.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "stempin2026",
+    "ref": null,
+    "stage": "current",
+    "text": "A conjectured route to the general case is closed.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A new route to arbitrary subsets is needed."
+ },
+ "fermionic-joint": {
+  "overview": "The energy of a molecule is a sum of thousands of terms that do not commute. Measuring them in groups wastes copies. A single joint measurement of all terms, with noise that is corrected afterwards, can be competitive and needs no change of circuit.",
+  "steps": [
+   {
+    "year": 2023,
+    "paper": "mcnulty2023",
+    "ref": null,
+    "stage": "origin",
+    "text": "Joint measurability becomes a tool for energy estimation.",
+    "status": "partial"
+   },
+   {
+    "year": 2025,
+    "paper": "majsak2025",
+    "ref": null,
+    "stage": "development",
+    "text": "A simple fermionic scheme is found.",
+    "status": "partial"
+   },
+   {
+    "year": 2025,
+    "paper": "mcnulty2025",
+    "ref": null,
+    "stage": "current",
+    "text": "Optimality is studied.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Tests on hardware will decide whether the simplicity pays."
+ },
+ "tomography-tcopy": {
+  "overview": "Tomography is the extreme case of measuring several observables: all of them. The result says exactly what a quantum memory of a given size is worth for this task.",
+  "steps": [
+   {
+    "year": 2018,
+    "paper": "aaronson2018",
+    "ref": null,
+    "stage": "precursor",
+    "text": "The value of joint measurements for learning is recognised.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "nayak2026",
+    "ref": null,
+    "stage": "current",
+    "text": "The dependence on the number of copies is determined.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "The same question for estimating a chosen set of observables lies between this and shadow tomography."
+ },
+ "partial-joint-measurability": {
+  "overview": "Suppose a detector often reports nothing. The reports that remain may then have a classical explanation, even if the ideal measurements are incompatible. Incompatibility is thus a resource that loss uses up, and cryptography needs to know how much is left.",
+  "steps": [
+   {
+    "year": 2024,
+    "paper": "masini2024",
+    "ref": null,
+    "stage": "origin",
+    "text": "Loss thresholds are derived from joint measurability.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "lobo2026",
+    "ref": null,
+    "stage": "current",
+    "text": "The notion is generalised and connected with an adversary’s ability to guess.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "Tight thresholds for real protocols would affect how they are designed."
+ }
+}
