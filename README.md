@@ -9,7 +9,7 @@ Two questions run through it:
 
 They meet in the question of when a joint probability distribution exists for all the observables.
 
-Live site (once GitHub Pages is on): https://quantumresearch.center/measurement/
+Live site: https://quantumresearch.center/measurement/
 
 The repository is arranged like [quantumexperiments](https://github.com/Quantum-Research-Center/quantumexperiments).
 
