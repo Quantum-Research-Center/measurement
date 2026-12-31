@@ -1,0 +1,19 @@
+{
+ "title": "What a second copy buys",
+ "domain": "Joint measurability",
+ "question": "How much sharper can incompatible qubit observables be measured together when two identical copies are available?",
+ "why": "A measurement of one copy must blur observables that do not commute. Copies relax the conflict, and how fast they do so says what kind of conflict it was.",
+ "first": "Reduce the two-copy problem to a single spin 1, where the constraint on a parent measurement is geometric.",
+ "done": "Sharp general bounds on the gain with proofs, exact values for the symmetric sets, and a check in exact arithmetic of any example that decides a published question.",
+ "stage": "question",
+ "opened": "2026-12-31",
+ "updated": "2026-12-31",
+ "results": [],
+ "open": [],
+ "log": [
+  {
+   "date": "2026-12-31",
+   "text": "The question was chosen and the branch opened."
+  }
+ ]
+}
