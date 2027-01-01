@@ -45,5 +45,6 @@
   }
  ],
  "paper": "paper.pdf",
- "summary": "A second copy raises the common sharpness by a factor of at most 3/2, and at most √2 when the directions lie in a plane. Both factors are reached. Because they differ, a second copy can reverse which of two sets is the more incompatible."
+ "summary": "A second copy raises the common sharpness by a factor of at most 3/2, and at most √2 when the directions lie in a plane. Both factors are reached. Because they differ, a second copy can reverse which of two sets is the more incompatible.",
+ "ai": "The question, proofs, code and text were prepared by Claude, an AI system made by Anthropic. No person has checked the proofs yet."
 }
