@@ -77,6 +77,10 @@ Open `index.html` in a browser, or run `python3 -m http.server`.
 3. Add its entries to `trajectories.json` and `directions.json` under the same id.
 4. Run `python3 build_problems.py` and commit the data with the generated files.
 
+## Maths
+
+Formulas and variables in the JSON files are TeX between `\\(` and `\\)` (the backslash is doubled in JSON), and MathJax sets them on every page. The build stops at a symbol outside TeX. The `label` of a node is words only, since the map draws it as SVG text.
+
 ## Licence
 
 See [LICENSE](LICENSE).

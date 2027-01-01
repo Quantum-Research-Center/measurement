@@ -262,7 +262,7 @@
   },
   {
    "key": "aav1988",
-   "title": "How the result of a measurement of a component of the spin of a spin-1/2 particle can turn out to be 100",
+   "title": "How the result of a measurement of a component of the spin of a spin-\\(1/2\\) particle can turn out to be 100",
    "authors": "Aharonov, Albert & Vaidman",
    "year": 1988,
    "venue": "Physical Review Letters 60, 1351 (1988)",
@@ -1587,7 +1587,7 @@
    "year": 2026,
    "venue": "arXiv:2609.10514 (preprint, 2026)",
    "url": "https://arxiv.org/abs/2609.10514",
-   "summary": "Determined how the number of samples needed for tomography falls when up to t copies can be measured jointly.",
+   "summary": "Determined how the number of samples needed for tomography falls when up to \\(t\\) copies can be measured jointly.",
    "short": "Tomography with bounded joint measurements"
   },
   {
@@ -2334,7 +2334,7 @@
     "aav1988",
     "rozema2012"
    ],
-   "evidence": "Aharonov, Albert and Vaidman derive the pointer shift for a spin-1/2 particle.",
+   "evidence": "Aharonov, Albert and Vaidman derive the pointer shift for a spin-\\(1/2\\) particle.",
    "related": [
     "error-disturbance",
     "simultaneous-monitoring",
@@ -2449,7 +2449,7 @@
    "label": "Two observables of a qubit",
    "status": "established",
    "category": "joint",
-   "known": "For unbiased observables with Bloch vectors a and b, Busch’s condition is |a + b| + |a − b| ≤ 2. For orthogonal directions of equal sharpness η it gives η ≤ 1/√2. The general case with bias was solved around 2008 by several groups.",
+   "known": "For unbiased observables with Bloch vectors \\(\\vec a\\) and \\(\\vec b\\), Busch’s condition is \\(|\\vec a+\\vec b|+|\\vec a-\\vec b|\\le 2\\). For orthogonal directions of equal sharpness \\(\\eta\\) it gives \\(\\eta\\le 1/\\sqrt2\\). The general case with bias was solved around 2008 by several groups.",
    "unknown": "The pair of two-outcome observables is solved. Observables with more outcomes need numerical methods in general.",
    "papers": [
     "busch1986",
@@ -2473,7 +2473,7 @@
    "label": "Three observables of a qubit",
    "status": "partial",
    "category": "joint",
-   "known": "Yu and Oh gave the condition for unbiased observables. For three orthogonal directions with sharpness a, b and c it reads a² + b² + c² ≤ 1, so equal sharpness is limited to 1/√3. Pairs of the same observables are compatible up to 1/√2, so between the two values they are compatible in pairs but not all together.",
+   "known": "Yu and Oh gave the condition for unbiased observables. For three orthogonal directions with sharpness \\(a\\), \\(b\\) and \\(c\\) it reads \\(a^2+b^2+c^2\\le 1\\), so equal sharpness is limited to \\(1/\\sqrt3\\). Pairs of the same observables are compatible up to \\(1/\\sqrt2\\), so between the two values they are compatible in pairs but not all together.",
    "unknown": "A closed condition with bias is not known to us. For four or more observables outside a plane only bounds or numerical methods are available.",
    "papers": [
     "yu-oh2013",
@@ -2496,7 +2496,7 @@
    "label": "Any number of coplanar qubit measurements",
    "status": "claimed",
    "category": "joint",
-   "known": "The result is claimed in a 2026 preprint by Yoshino and co-workers. It holds for any number of measurements and also answers a conjecture of Andrejic and Kunjwal. It agrees with known cases: two orthogonal observables give 1/√2, and three at 60° give 2/3.",
+   "known": "The result is claimed in a 2026 preprint by Yoshino and co-workers. It holds for any number of measurements and also answers a conjecture of Andrejic and Kunjwal. It agrees with known cases: two orthogonal observables give \\(1/\\sqrt2\\), and three at \\(60^\\circ\\) give \\(2/3\\).",
    "unknown": "The proof has not been published in a journal as of December 2026. An analogous condition for vectors in three dimensions is not known.",
    "papers": [
     "yoshino2026",
@@ -2606,7 +2606,7 @@
    "label": "The most incompatible measurements",
    "status": "partial",
    "category": "joint",
-   "known": "For two and three measurements the best are orthogonal directions. A December 2026 preprint by Nechita and Laurent claims that for four they are three coplanar lines at 60° with the normal to their plane, and that for six they are the edge directions of a tetrahedron. Bavaresco and co-workers showed numerically that symmetric choices in higher dimensions are often not the best.",
+   "known": "For two and three measurements the best are orthogonal directions. A December 2026 preprint by Nechita and Laurent claims that for four they are three coplanar lines at \\(60^\\circ\\) with the normal to their plane, and that for six they are the edge directions of a tetrahedron. Bavaresco and co-workers showed numerically that symmetric choices in higher dimensions are often not the best.",
    "unknown": "The cases of five and of more than six measurements, and nearly everything beyond the qubit, are open.",
    "papers": [
     "nechita2026",
@@ -2627,14 +2627,14 @@
    "label": "Mutually unbiased bases",
    "status": "partial",
    "category": "joint",
-   "known": "Designolle and co-workers gave upper and lower bounds for k bases in dimension d, tight in several cases including complete sets in prime-power dimensions. For a pair in dimension d the critical visibility is (2 + √d) / (2(1 + √d)). They also found sets of the same size that differ in robustness.",
+   "known": "Designolle and co-workers gave upper and lower bounds for \\(k\\) bases in dimension \\(d\\), tight in several cases including complete sets in prime-power dimensions. For a pair in dimension \\(d\\) the critical visibility is \\(\\frac{2+\\sqrt d}{2(1+\\sqrt d)}\\). They also found sets of the same size that differ in robustness.",
    "unknown": "Intermediate numbers of bases are open in general. In dimensions such as six even the number of unbiased bases is unknown.",
    "papers": [
     "wootters-fields1989",
     "designolle-mub2019",
     "designolle2019"
    ],
-   "evidence": "Designolle et al. obtain tight bounds for complete sets when d is a prime power (Abstract).",
+   "evidence": "Designolle et al. obtain tight bounds for complete sets when \\(d\\) is a prime power (Abstract).",
    "related": [
     "robustness-measures",
     "most-incompatible",
@@ -2649,7 +2649,7 @@
    "status": "open",
    "category": "joint",
    "known": "The matrix diamond of Bluhm and Nechita gives the exact worst case when the dimension is exponential in the number of measurements. Estimation theory gives necessary conditions. Special families, such as unbiased bases, are solved in part.",
-   "unknown": "The worst-case robustness for g two-outcome measurements in dimension d is open in the range between small and exponentially large d.",
+   "unknown": "The worst-case robustness for \\(g\\) two-outcome measurements in dimension \\(d\\) is open in the range between small and exponentially large \\(d\\).",
    "papers": [
     "bluhm2018",
     "bluhm2020",
@@ -2762,7 +2762,7 @@
    "status": "partial",
    "category": "joint",
    "known": "Gisin and Popescu found in 1999 that antiparallel spins carry more information about a direction. Patra and co-workers showed that an antiparallel pair allows three orthogonal spin components to be predicted exactly, which a parallel pair does not. Agarwal and co-workers claim that no ranking of sets by incompatibility holds for all arrangements of copies.",
-   "unknown": "The general condition for joint measurability on n copies is not known. An antiparallel copy of an unknown state cannot be made from a single copy.",
+   "unknown": "The general condition for joint measurability on \\(n\\) copies is not known. An antiparallel copy of an unknown state cannot be made from a single copy.",
    "papers": [
     "gisin-popescu1999",
     "patra2026",
@@ -3065,11 +3065,11 @@
   },
   {
    "id": "tomography-tcopy",
-   "title": "Measuring t copies jointly is claimed to reduce the number of samples for tomography by at most a factor of the square root of t.",
-   "label": "Tomography with t copies at a time",
+   "title": "Measuring \\(t\\) copies jointly is claimed to reduce the number of samples for tomography by at most a factor of \\(\\sqrt t\\).",
+   "label": "Tomography with several copies at a time",
    "status": "claimed",
    "category": "several",
-   "known": "Nayak and Zhou give matching upper and lower bounds for states of rank r in dimension d: the number of samples scales as (dr/ε²) times the larger of 1 and r/√t. Measuring about r² copies together is then necessary and sufficient for the best rate.",
+   "known": "Nayak and Zhou give matching upper and lower bounds for states of rank \\(r\\) in dimension \\(d\\): the number of samples scales as \\(dr/\\varepsilon^2\\) times the larger of \\(1\\) and \\(r/\\sqrt t\\). Measuring about \\(r^2\\) copies together is then necessary and sufficient for the best rate.",
    "unknown": "The result is a preprint of 2026 and holds for small errors. Practical circuits for the measurement are not given in the abstract.",
    "papers": [
     "nayak2026",

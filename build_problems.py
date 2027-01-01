@@ -6,12 +6,17 @@ directions.json.
   problems/<branch>/index.html         the nodes of one branch
   problems/<branch>/<node-id>.html     problem, what is known, what is open, research directions
 
-The data is checked first (statuses, branches, paper keys, related ids); the build stops on an error.
+Maths in the JSON files is TeX between \\( and \\), set by MathJax on every page; plain() gives its text form for
+<title>. A node's label is words only, since the map draws it as SVG text.
+
+The data is checked first (statuses, branches, paper keys, related ids, maths outside TeX); the build stops on
+an error.
 
 Run from the repository root:  python3 build_problems.py
 """
 import html
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -66,8 +71,26 @@ STAGES = {
 }
 
 
+SIGNS = {"eta": "η", "pi": "π", "varepsilon": "ε", "le": "≤", "pm": "±", "circ": "°"}
+TEX = re.compile(r"\\\(.*?\\\)")
+# What must not stand outside TeX: mathematical symbols, Greek letters, raised and lowered digits, fractions, single-letter variables.
+BARE = re.compile(r"[√∑∏∫⊗⊕≤≥≠≈∈∞∂†±×°Α-ω²³¹⁰-₟⟨⟩‖]|\b\d/\d|(?<![\w’'.-])[b-hj-z](?![\w’'-])")
+# The maths setting of quantumresearch.center.
+MATHJAX = ('<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script>'
+           '<script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>')
+
+
 def esc(s):
     return html.escape(str(s if s is not None else ""), quote=True)
+
+
+def plain(s):
+    """Text form of a string with TeX in it, where HTML cannot go: \\(1/\\sqrt2\\) -> 1/√2. index.html has the same function."""
+    def math(m):
+        t = re.sub(r"\\sqrt ?", "√", m[1])
+        t = re.sub(r"\\(eta|pi|varepsilon|le|pm|circ)\b ?", lambda n: SIGNS[n[1]], t)
+        return re.sub(r"\\[a-z]+ ?|[{}^_]", "", t)
+    return re.sub(r"\\\((.*?)\\\)", math, str(s))
 
 
 def mark(status, r=5):
@@ -119,6 +142,7 @@ HEAD = """<!doctype html>
 <link rel="stylesheet" href="{css}">
 <link rel="icon" href="{root}assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}assets/logo.css">
+""" + MATHJAX + """
 </head>
 <body>
 """
@@ -129,7 +153,7 @@ def node_page(c, traj, dirs, papers, by_id):
     d = dirs.get(c["id"]) or {}
     folder = FOLDERS[c["category"]]
     cat = CATS.get(c["category"], c["category"])
-    out = [HEAD.format(title=esc(c["label"]) + " · Quantum measurement", css="../style.css", root="../../")]
+    out = [HEAD.format(title=esc(plain(c["label"])) + " · Quantum measurement", css="../style.css", root="../../")]
     out.append('<nav class="crumbs wrap">' + LOGO +
                f'<a href="../../index.html?node={esc(c["id"])}">← Show on the map</a>'
                '<a href="../index.html">All problems</a>'
@@ -364,6 +388,8 @@ footer{padding-block:20px 36px;color:var(--muted);font-size:12px}
 .list a b{color:var(--ink)}
 .list a:hover b{color:var(--accent)}
 @media (max-width:600px){.traj li{grid-template-columns:44px 18px minmax(0,1fr)}.traj li::before{left:61px}}
+/* A formula wider than a narrow screen scrolls in its own line (the class is set by the site's MathJax configuration) */
+.wide-inline{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden}
 /* Active branches with the roadmap in a side pane, and the roadmap page (build_branches.py) */
 .two .wrap{max-width:1100px}
 .pane{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px 20px;margin-block:22px}
@@ -399,6 +425,19 @@ footer{padding-block:20px 36px;color:var(--muted);font-size:12px}
 """
 
 
+def bare_maths(data, place=""):
+    """(where, the words around it) for each text with maths that MathJax would not set."""
+    if isinstance(data, str):
+        found = BARE.search(TEX.sub(lambda m: " " * len(m[0]), data))
+        if found:
+            yield place, data[max(0, found.start() - 25):found.end() + 25]
+    elif isinstance(data, (dict, list)):
+        for k, v in data.items() if isinstance(data, dict) else enumerate(data):
+            if k not in ("url", "venue", "authors", "key", "id", "paper"):
+                name = v.get("id") or v.get("key") or k if isinstance(v, dict) else k
+                yield from bare_maths(v, f"{place}/{name}")
+
+
 def validate(d, traj, dirs):
     """Return a list of problems with the data; an empty list means it is consistent."""
     errs = []
@@ -410,6 +449,8 @@ def validate(d, traj, dirs):
     for c in d["claims"]:
         w = c.get("id", "?")
         errs += [f"{w}: missing {f}" for f in ("id", "title", "label", "status", "category") if not c.get(f)]
+        if "\\(" in c.get("label", ""):
+            errs.append(f"{w}: TeX in the label, which the map draws as SVG text")
         if not c.get("papers"):
             errs.append(f"{w}: no paper; the map places a node by the year of its earliest one")
         if c.get("status") not in STATUS:
@@ -427,6 +468,9 @@ def validate(d, traj, dirs):
             errs += [f"{w}: direction builds on unknown paper {k}" for k in x.get("builds_on", []) if k not in keys]
     errs += [f"trajectory for unknown node {k}" for k in traj if k not in ids]
     errs += [f"directions for unknown node {k}" for k in dirs if k not in ids]
+    road = json.loads((ROOT / "roadmap.json").read_text())
+    for name, data in (("claims", d), ("trajectories", traj), ("directions", dirs), ("roadmap", road)):
+        errs += [f"{name}{where}: maths outside \\( \\): {text!r}" for where, text in bare_maths(data)]
     return errs
 
 

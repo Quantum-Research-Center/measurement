@@ -867,7 +867,7 @@
    },
    {
     "title": "Measure all three spin components at once",
-    "text": "Implement the eight-outcome joint measurement at the boundary value 1/√3, and compare its errors with separate measurements on split ensembles.",
+    "text": "Implement the eight-outcome joint measurement at the boundary value \\(1/\\sqrt3\\), and compare its errors with separate measurements on split ensembles.",
     "kind": "experiment",
     "builds_on": [
      "yu-oh2013",
@@ -890,7 +890,7 @@
    },
    {
     "title": "Look for the law in three dimensions",
-    "text": "The perimeter of a convex plane figure is π times its mean width. Test whether a mean width or a zonoid condition gives a necessary or sufficient criterion for Bloch vectors in space.",
+    "text": "The perimeter of a convex plane figure is \\(\\pi\\) times its mean width. Test whether a mean width or a zonoid condition gives a necessary or sufficient criterion for Bloch vectors in space.",
     "kind": "theory",
     "builds_on": [
      "yoshino2026",
@@ -1058,7 +1058,7 @@
    },
    {
     "title": "Explain the inequivalent sets",
-    "text": "Relate the robustness of k bases to the triple products of their vectors, and find which sets are extremal.",
+    "text": "Relate the robustness of \\(k\\) bases to the triple products of their vectors, and find which sets are extremal.",
     "kind": "theory",
     "builds_on": [
      "designolle-mub2019",
@@ -1071,7 +1071,7 @@
   "summary": "Structure is the key. General criteria can wait.",
   "directions": [
    {
-    "title": "Solve Pauli observables on n qubits",
+    "title": "Solve Pauli observables on \\(n\\) qubits",
     "text": "The commutation graph of a set of Pauli observables should determine much of its robustness. Express the critical noise through graph invariants, and test it on small graphs.",
     "kind": "theory",
     "builds_on": [
@@ -1091,7 +1091,7 @@
    },
    {
     "title": "Find the generic behaviour",
-    "text": "Determine the typical robustness of g random projective measurements in dimension d. Random matrix theory should give the limit of large d.",
+    "text": "Determine the typical robustness of \\(g\\) random projective measurements in dimension \\(d\\). Random matrix theory should give the limit of large \\(d\\).",
     "kind": "theory",
     "builds_on": [
      "bluhm2018"
@@ -1159,7 +1159,7 @@
    },
    {
     "title": "Relate the degree of contextuality to noise",
-    "text": "For three qubit observables, compute the violation as a function of sharpness between 1/√3 and 1/√2, and identify the best triple.",
+    "text": "For three qubit observables, compute the violation as a function of sharpness between \\(1/\\sqrt3\\) and \\(1/\\sqrt2\\), and identify the best triple.",
     "kind": "computation",
     "builds_on": [
      "yu-oh2013",
@@ -1195,8 +1195,8 @@
   "summary": "A young subject with clear small problems.",
   "directions": [
    {
-    "title": "Find the threshold for n parallel copies",
-    "text": "For three orthogonal spin components, find the largest common sharpness on n parallel copies. Symmetry reduces the problem to the symmetric subspace. Study how fast it approaches one.",
+    "title": "Find the threshold for \\(n\\) parallel copies",
+    "text": "For three orthogonal spin components, find the largest common sharpness on \\(n\\) parallel copies. Symmetry reduces the problem to the symmetric subspace. Study how fast it approaches one.",
     "kind": "theory",
     "builds_on": [
      "patra2026",
@@ -1205,7 +1205,7 @@
    },
    {
     "title": "Mix parallel and antiparallel copies",
-    "text": "For a total of n spins, compute which number of flipped spins allows the sharpest joint measurement of a given set of observables.",
+    "text": "For a total of \\(n\\) spins, compute which number of flipped spins allows the sharpest joint measurement of a given set of observables.",
     "kind": "computation",
     "builds_on": [
      "agarwal2026"
@@ -1281,7 +1281,7 @@
    },
    {
     "title": "Test it with light",
-    "text": "Split a coherent or squeezed state on a three-way splitter and measure three quadratures 120° apart.",
+    "text": "Split a coherent or squeezed state on a three-way splitter and measure three quadratures \\(120^\\circ\\) apart.",
     "kind": "experiment",
     "builds_on": [
      "kechrimparis2014"
@@ -1325,7 +1325,7 @@
   "directions": [
    {
     "title": "Relate entropic bounds to joint measurability",
-    "text": "If a set is compatible at noise level η, the entropies of its members are constrained by one parent. Derive the resulting bound and compare it with the best known ones.",
+    "text": "If a set is compatible at noise level \\(\\eta\\), the entropies of its members are constrained by one parent. Derive the resulting bound and compare it with the best known ones.",
     "kind": "theory",
     "builds_on": [
      "coles2017",
@@ -1347,7 +1347,7 @@
   "directions": [
    {
     "title": "Treat many parameters",
-    "text": "Trade-off relations are mostly for pairs of parameters. Derive one for n parameters that is not a sum over pairs, using joint measurability of n observables.",
+    "text": "Trade-off relations are mostly for pairs of parameters. Derive one for \\(n\\) parameters that is not a sum over pairs, using joint measurability of \\(n\\) observables.",
     "kind": "theory",
     "builds_on": [
      "lu-wang2021",
@@ -1447,7 +1447,7 @@
   "directions": [
    {
     "title": "Monitor all three spin components",
-    "text": "Add a third readout channel. At equal rates the state should diffuse evenly over the sphere. Check whether the integrated record reaches the optimal sharpness of 1/√3.",
+    "text": "Add a third readout channel. At equal rates the state should diffuse evenly over the sphere. Check whether the integrated record reaches the optimal sharpness of \\(1/\\sqrt3\\).",
     "kind": "experiment",
     "builds_on": [
      "hacohen2016",
@@ -1456,7 +1456,7 @@
    },
    {
     "title": "Derive the joint measurement of a long record",
-    "text": "Integrate the equations for n observables with given rates, and find the effective joint measurement as a function of time. Compare it with the compatibility bound.",
+    "text": "Integrate the equations for \\(n\\) observables with given rates, and find the effective joint measurement as a function of time. Compare it with the compatibility bound.",
     "kind": "theory",
     "builds_on": [
      "hacohen2016",
@@ -1555,7 +1555,7 @@
   "directions": [
    {
     "title": "Interpolate between tomography and shadows",
-    "text": "For M observables and t copies per measurement, find how the number of samples depends on both.",
+    "text": "For \\(M\\) observables and \\(t\\) copies per measurement, find how the number of samples depends on both.",
     "kind": "theory",
     "builds_on": [
      "nayak2026",
@@ -1565,7 +1565,7 @@
    },
    {
     "title": "Test the square-root law",
-    "text": "Simulate the proposed measurement for small d and t and compare the constant with that of separate measurements.",
+    "text": "Simulate the proposed measurement for small \\(d\\) and \\(t\\) and compare the constant with that of separate measurements.",
     "kind": "computation",
     "builds_on": [
      "nayak2026"
@@ -1578,7 +1578,7 @@
   "directions": [
    {
     "title": "Compute thresholds for coplanar measurements",
-    "text": "For n evenly spaced qubit measurements in a plane, find the efficiency at which they become partially jointly measurable, and compare it with the threshold for full joint measurability.",
+    "text": "For \\(n\\) evenly spaced qubit measurements in a plane, find the efficiency at which they become partially jointly measurable, and compare it with the threshold for full joint measurability.",
     "kind": "computation",
     "builds_on": [
      "lobo2026",

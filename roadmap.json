@@ -189,7 +189,7 @@
      "why": "It would show the optimal joint measurement as a continuous process.",
      "have": "Experiments with two components on a superconducting qubit.",
      "first": "Simulate three equal channels with realistic efficiency and predict the sharpness of the integrated record.",
-     "done": "The measured sharpness is compared with 1/√3.",
+     "done": "The measured sharpness is compared with \\(1/\\sqrt3\\).",
      "nodes": [
       "simultaneous-monitoring",
       "continuous-trajectories",

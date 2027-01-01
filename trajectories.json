@@ -984,7 +984,7 @@
   "outlook": "An experiment that shows the gap would be a clean demonstration."
  },
  "qubit-pairs": {
-  "overview": "This is the model case for the whole field. The condition says that the four vectors ±a ± b must fit into a figure of limited size, and it has an explicit joint measurement with four outcomes.",
+  "overview": "This is the model case for the whole field. The condition says that the four vectors \\(\\pm\\vec a\\pm\\vec b\\) must fit into a figure of limited size, and it has an explicit joint measurement with four outcomes.",
   "steps": [
    {
     "year": 1986,
@@ -1052,7 +1052,7 @@
   "outlook": "The biased case is a well-posed problem in geometry."
  },
  "coplanar-measurements": {
-  "overview": "One number decides the matter for an entire plane of measurements. In the limit of all directions the hull becomes a disc of circumference 2πη, which gives η ≤ 2/π. Such a simple law suggests that there is a geometric answer in three dimensions as well.",
+  "overview": "One number decides the matter for an entire plane of measurements. In the limit of all directions the hull becomes a disc of circumference \\(2\\pi\\eta\\), which gives \\(\\eta\\le 2/\\pi\\). Such a simple law suggests that there is a geometric answer in three dimensions as well.",
   "steps": [
    {
     "year": 2020,
