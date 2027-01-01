@@ -10,12 +10,12 @@
  "updated": "2027-01-01",
  "results": [
   {
-   "claim": "Two copies raise the sharpness by a factor of at most 3/2, and at most √2 for coplanar directions. Both constants are best possible.",
+   "claim": "Two copies raise the sharpness by a factor of at most \\(3/2\\), and at most \\(\\sqrt2\\) for coplanar directions. Both constants are best possible.",
    "status": "proved",
-   "evidence": "Theorems 3 and 4; checks/spin_one_bounds.py"
+   "evidence": "Theorems 3 and 4; lean/SecondCopy.lean; checks/spin_one_bounds.py"
   },
   {
-   "claim": "All spin directions can be measured together on two copies up to sharpness 3/4, and all directions of a plane up to 2√2/π.",
+   "claim": "All spin directions can be measured together on two copies up to sharpness \\(3/4\\), and all directions of a plane up to \\(2\\sqrt2/\\pi\\).",
    "status": "proved",
    "evidence": "Theorem 6; checks/symmetric_sets.py"
   },
@@ -25,14 +25,14 @@
    "evidence": "Theorem 7, exact arithmetic in checks/exact_counterexample.py"
   },
   {
-   "claim": "Three orthogonal directions reach √3/2 on two copies, and three at 60° reach 2√2/3.",
+   "claim": "Three orthogonal directions reach \\(\\sqrt3/2\\) on two copies, and three at \\(60^\\circ\\) reach \\(2\\sqrt2/3\\).",
    "status": "known",
    "evidence": "arXiv:1605.07551, arXiv:2602.22792; recovered in Corollary 5"
   }
  ],
  "open": [
   "A geometric formula for two copies and any set of directions.",
-  "The best sharpness for all directions on three or more copies. For three it lies between 3/4 and 9/10."
+  "The best sharpness for all directions on three or more copies. For three it lies between \\(3/4\\) and \\(9/10\\)."
  ],
  "log": [
   {
@@ -45,18 +45,24 @@
   },
   {
    "date": "2027-01-01",
-   "text": "The bounds of 3/2 and √2 are proved in Lean. The review is still to come."
+   "text": "The step from one copy to two, with its bounds \\(3/2\\) and \\(\\sqrt2\\), is proved in Lean."
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Lemma 1, Lemma 2 for two copies, and the theorem \\(\\eta_1\\le\\eta_2\\le\\tfrac32\\eta_1\\) are proved in Lean from the definitions. The review is still to come."
   }
  ],
  "paper": "paper.pdf",
- "summary": "A second copy raises the common sharpness by a factor of at most 3/2, and at most √2 when the directions lie in a plane. Both factors are reached. Because they differ, a second copy can reverse which of two sets is the more incompatible.",
+ "summary": "A second copy raises the common sharpness by a factor of at most \\(3/2\\), and at most \\(\\sqrt2\\) when the directions lie in a plane. Both factors are reached. Because they differ, a second copy can reverse which of two sets is the more incompatible.",
  "ai": "The question, proofs, code and text were prepared by Claude, an AI system made by Anthropic. No person has checked the proofs yet.",
  "lean": {
   "file": "lean/SecondCopy.lean",
   "theorems": {
-   "SecondCopy.gain_le": "On two copies the sharpness is at most 3/2 times any bound c for one copy that comes from vectors as in Lemma 1.",
-   "SecondCopy.gain_le_of_plane": "If those vectors lie in a plane, it is at most √2 times c."
+   "SecondCopy.lemma_one": "Lemma 1: \\(\\eta_1\\) is the least \\(c\\) for which there are vectors \\(y_v\\) with \\(\\sum_v v\\cdot y_v=1\\) and \\(|\\sum_v\\pm y_v|\\le c\\) for all signs.",
+   "SecondCopy.lemma_two": "Lemma 2 for two copies: sharpness \\(\\eta\\) is attainable if and only if there are positive operators on spin 1 that sum to \\(\\mathbf 1\\) and have the signed sums \\(\\eta\\,v\\cdot J\\).",
+   "SecondCopy.second_copy": "Theorem 3 for two copies: \\(\\eta_1\\le\\eta_2\\le\\tfrac32\\,\\eta_1\\).",
+   "SecondCopy.second_copy_of_plane": "Theorem 3 for directions in the plane \\(z=0\\): \\(\\eta_2\\le\\sqrt2\\,\\eta_1\\)."
   },
-  "open": "Lemmas 1 and 2, which connect these statements to the sharpness on one and two copies; that the bounds are reached; the bound for N copies; the counterexample of Theorem 7."
+  "open": "Lemma 2 and the bound for more than two copies, that the bounds are reached, and the counterexample of Theorem 7."
  }
 }
