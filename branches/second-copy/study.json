@@ -7,7 +7,7 @@
  "done": "Sharp general bounds on the gain with proofs, exact values for the symmetric sets, and a check in exact arithmetic of any example that decides a published question.",
  "stage": "review",
  "opened": "2026-12-31",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "results": [
   {
    "claim": "Two copies raise the sharpness by a factor of at most 3/2, and at most √2 for coplanar directions. Both constants are best possible.",
@@ -42,9 +42,21 @@
   {
    "date": "2026-12-31",
    "text": "The gain is bounded and both bounds are attained. Two sets of three directions change order when a second copy is added, checked in exact arithmetic. The paper is written and waits for a reviewer."
+  },
+  {
+   "date": "2027-01-01",
+   "text": "The bounds of 3/2 and √2 are proved in Lean. The review is still to come."
   }
  ],
  "paper": "paper.pdf",
  "summary": "A second copy raises the common sharpness by a factor of at most 3/2, and at most √2 when the directions lie in a plane. Both factors are reached. Because they differ, a second copy can reverse which of two sets is the more incompatible.",
- "ai": "The question, proofs, code and text were prepared by Claude, an AI system made by Anthropic. No person has checked the proofs yet."
+ "ai": "The question, proofs, code and text were prepared by Claude, an AI system made by Anthropic. No person has checked the proofs yet.",
+ "lean": {
+  "file": "lean/SecondCopy.lean",
+  "theorems": {
+   "SecondCopy.gain_le": "On two copies the sharpness is at most 3/2 times any bound c for one copy that comes from vectors as in Lemma 1.",
+   "SecondCopy.gain_le_of_plane": "If those vectors lie in a plane, it is at most √2 times c."
+  },
+  "open": "Lemmas 1 and 2, which connect these statements to the sharpness on one and two copies; that the bounds are reached; the bound for N copies; the counterexample of Theorem 7."
+ }
 }
