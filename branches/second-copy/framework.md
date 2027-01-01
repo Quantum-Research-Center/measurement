@@ -4,7 +4,8 @@ How much sharper can incompatible qubit observables be measured together when tw
 
 ## What is known
 
-Read in full on 31 December 2026 where marked *.
+Sources marked * were opened on 31 December 2026: arXiv:2602.22792 was read in large part, the other three were searched for the
+statements given here and not read through. The rest are cited from what these papers and search results say of them.
 
 - Two and three orthogonal directions on one copy: sharpness 1/√2 and 1/√3 (Busch 1986; Yu and Oh 2013).
 - Coplanar directions on one copy: decided by the perimeter of the hull of the Bloch vectors (Yoshino et al., arXiv:2609.38836, preprint).
