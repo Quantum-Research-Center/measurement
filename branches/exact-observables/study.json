@@ -1,0 +1,20 @@
+{
+ "title": "Which observables can be measured exactly",
+ "domain": "Theory of measurement",
+ "question": "Which observables can be measured exactly and repeatably when conservation laws and finite resources limit the apparatus?",
+ "why": "An observable that does not commute with a conserved quantity cannot be measured exactly and repeatably, and an ideal projective measurement needs unbounded resources. Where exactly the line falls fixes what the framework may call a measurement.",
+ "first": "State the conservation-law limit and the resource cost of an ideal measurement in one setting, and compare how each bounds the accuracy of a spin measurement with a finite apparatus.",
+ "done": "A bound links the best accuracy to the apparatus's size and the conserved quantity, with the cases where it is tight.",
+ "fixes": "Instrument, POVM, pointer and repeatability, with unitary interaction between system and apparatus as the assumption.",
+ "stage": "question",
+ "opened": "2027-01-02",
+ "updated": "2027-01-02",
+ "results": [],
+ "open": [],
+ "log": [
+  {
+   "date": "2027-01-02",
+   "text": "The question was chosen and the branch opened."
+  }
+ ]
+}
